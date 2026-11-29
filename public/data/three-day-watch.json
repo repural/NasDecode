@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-11-29T15:05:26Z",
+  "updated": "2026-11-29T16:17:05Z",
   "horizon": [
     "2026-11-30",
     "2026-12-01",
@@ -16,22 +16,23 @@
   "entries": [
     {
       "date": "2026-11-29",
-      "timeET": "10:05",
-      "bias": "Neutral — Broad Relief Rally, Macro Risk",
+      "timeET": "11:17",
+      "bias": "Cautiously Bearish — Relief Rally Losing Model Confirmation",
       "previousBias": "Neutral — Broad Relief Rally, Macro Risk",
-      "materialChange": false,
+      "materialChange": true,
       "confidence": "Moderate",
       "eventRisk": "Very High",
-      "summary": "Neutral retained; 09:00 ET repository score -12 and consolidation risk 16. Sunday research confirms OPEC+ rollover remains expected, not verified final. No fresh synchronized prices or new curated events.",
+      "summary": "Model deteriorated from -12 to -25, semiconductor confirmation moved from positive to mixed, breadth remains positive. Weekend OPEC reporting indicates no new production plan from seven members and continuing shipping risks. No fresh synchronized US quotes; downgrade is conditional, not observed selling.",
       "bullish": [
         "Friday SOX +4.7%, Nasdaq +2.31%, QQQ approximately +2.7%; broad participation including Russell 2000 +1.7%.",
         "Dashboard VXN 33.34 and VIX 23.81, lower than prior session readings; exact underlying timestamps unavailable.",
-        "09:00 ET model retains positive semiconductor leadership and breadth, mixed mega-caps; score -12."
+        "Breadth remains positive in the 10:07 ET model; Friday chip outperformance remains historical evidence."
       ],
       "bearish": [
         "Historical 10Y 4.936%, 2Y 4.710%; rates remain a valuation headwind despite model improvement.",
         "AI financing and policy risks persist; holiday liquidity limits inference.",
-        "Brent $95.44 settlement and unresolved supply risk; December Fed hike widely priced."
+        "Brent $95.44 settlement and unresolved supply risk; December Fed hike widely priced.",
+        "Model score fell 13 points to -25; chips and mega-caps now mixed. OPEC+ shipping and infrastructure risks remain elevated."
       ],
       "observations": [
         {
@@ -324,32 +325,32 @@
         },
         {
           "metric": "Nasdaq score latest",
-          "value": -12,
+          "value": -25,
           "unit": "score points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-11-29 09:00 ET",
+          "sourceTime": "2026-11-29 10:07 ET",
           "quality": "Model output, not live price"
         },
         {
           "metric": "Consolidation risk",
-          "value": 16,
+          "value": 17,
           "unit": "score points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-11-29 09:00 ET",
+          "sourceTime": "2026-11-29 10:07 ET",
           "quality": "Model output"
         }
       ],
       "conditions": {
         "bullishConfirmation": "SOX leadership and broad participation persist Monday with cooling VXN/VIX and stable yields.",
         "bearishConfirmation": "SOX relative strength reverses and breadth contracts, especially if 10Y exceeds 5%.",
-        "invalidation": "Renewed broad selling invalidates neutral recovery; sustained broad leadership with easing rates supports bullish upgrade."
+        "invalidation": "Sustained semiconductor outperformance, positive breadth and easing yields/volatility in synchronized Monday trading would invalidate the cautious bearish tilt."
       },
       "upcomingEvents": [
         {
           "date": "2026-11-29",
           "event": "OPEC+ meeting",
-          "status": "November 29 Reuters preview: unchanged Q1 targets expected; Iraq and Kazakhstan dispute capacity estimates; final outcome not verified.",
-          "source": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+          "status": "WSJ November 29 reports seven members announced no January or 2027 production plan; full-group quota outcome not independently verified.",
+          "source": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed"
         },
         {
           "date": "2026-11-30",
@@ -436,12 +437,12 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-11-29T15:05:26Z",
-        "repositorySnapshotUpdated": "2026-11-29 09:00 ET",
+        "assessmentTime": "2026-11-29T16:17:05Z",
+        "repositorySnapshotUpdated": "2026-11-29 10:07 ET",
         "openWatchUpdated": "2026-11-28T02:31:23+00:00",
-        "sourceQuality": "Fresh November 29 Reuters OPEC preview, FXEmpire weekly calendar and FinanceFeeds settlement recap reviewed. No verified final OPEC decision or synchronized weekend quotes. Open Watch unchanged; historical quote quality retained.",
+        "sourceQuality": "Latest repository model and November 29 WSJ, Reuters and FT reports reviewed; historical quotes retained with original timestamps. No synchronized Sunday US prices.",
         "yieldScaling": "Repository yields already percent; (4.936-4.710)*100=22.6 bp.",
-        "marketVsCatalyst": "Friday rally observed; Sunday quota disputes and governance commentary are risk factors, not observed market reactions.",
+        "marketVsCatalyst": "Model deterioration is not an observed weekend price move. OPEC shipping warning is a prospective inflation risk.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/",
@@ -496,16 +497,18 @@
           "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
           "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
           "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
-          "https://financefeeds.com/brent-crude-oil-price-95-44-sunday-opec-plus-set-to-hold-q1-2027-output-bull-98-bear-92-57/"
+          "https://financefeeds.com/brent-crude-oil-price-95-44-sunday-opec-plus-set-to-hold-q1-2027-output-bull-98-bear-92-57/",
+          "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed",
+          "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261"
         ]
       },
       "editorial": {
-        "marketOverview": "Friday's reported Nasdaq gain of 2.31% and SOX gain near 4.7% indicate semiconductor outperformance; QQQ historical repository gain 2.69% versus secondary close 2.66%. Breadth was constructive, but mixed mega-cap confirmation and holiday liquidity limit confidence in a lasting reversal. Sunday cash markets are closed; no synchronized new prices established.",
-        "whatChanged": "The 09:00 ET model refresh retains score -12 and consolidation risk 16, positive chips and breadth, mixed mega-caps. Open Watch remains unchanged at November 28 02:31 UTC. Fresh Sunday Reuters reporting still describes expected OPEC+ rollover rather than a final decision. FXEmpire's November 29 calendar corroborates Tuesday Marvell and Friday payrolls as key tests. No material change.",
-        "marketInterpretation": "The broad rebound is constructive but rates and volatility remain headwinds. Historical 10Y 4.936% and 2Y 4.710% imply 22.6 bp without further scaling. VXN 33.34 and VIX 23.81 are timestamp-unverified dashboard readings; Brent 95.44 and WTI 83.08 are prior settlements. Friday hike pricing is corroborated by weekend reporting but is not live. No weekend market reaction is established.",
+        "marketOverview": "Friday's Nasdaq +2.31% and SOX near +4.7% remain constructive historical evidence, but the latest model no longer confirms semiconductor leadership. Breadth remains positive and mega-caps mixed. Sunday US cash markets are closed; no synchronized new quotes are established.",
+        "whatChanged": "The 10:07 ET repository refresh lowered Nasdaq score from -12 to -25 and raised consolidation risk from 16 to 17. Semiconductor confirmation is now mixed rather than positive, while breadth remains positive and mega-caps mixed. WSJ reports seven OPEC+ members did not announce new production plans and warned of war-related supply disruptions. Open Watch timestamp unchanged. The combination warrants a conditional cautious bearish downgrade, not a claim of fresh market selling.",
+        "marketInterpretation": "The model deterioration weakens the relief-rally thesis without establishing a new traded price trend. Historical 10Y 4.936% and 2Y 4.710% imply 22.6 bp; VXN 33.34 and VIX 23.81 are timestamp-unverified historical dashboard values. Brent 95.44 and WTI 83.08 are prior settlements. FT reports a December hike remains widely expected; current pricing is unavailable.",
         "threeDayPath": "Monday tests the rebound with normal liquidity, month-end flows, Chicago business barometer and the Sunday OPEC+ outcome. Tuesday ISM, JOLTS and Marvell earnings test demand and rate expectations; Wednesday ADP and Marvell guidance can shift leadership. Salesforce and Snowflake after-close reports mainly affect the following session. Friday payrolls and December 8–9 Fed meeting are outside the horizon but may constrain risk appetite. China manufacturing PMI before Monday US trading adds a global demand check; compare like-for-like Brent contracts around expiry. BOJ remarks Monday and euro-area inflation Tuesday may influence global yields; reported Tuesday Huang House interviews remain unconfirmed independently. Tuesday Marvell results and Wednesday follow-through are particularly important for distinguishing an AI demand recovery from a liquidity-driven bounce.",
-        "bullCase": "Positive chip leadership and improved breadth could extend the relief rally if confirmed in Monday cash trading with stable or falling yields and volatility. Constructive AI infrastructure guidance would reinforce the move.",
-        "bearCase": "Mixed mega-cap confirmation, elevated yields and unresolved oil and AI financing risks leave the rebound vulnerable. A reversal in semiconductor relative strength, narrowing breadth or 10Y above 5% would undermine recovery. None is a newly observed weekend move.",
+        "bullCase": "Friday's broad rebound can resume if chips regain relative leadership, breadth stays positive and yields and volatility ease in normal liquidity. Strong Marvell guidance could reinforce this.",
+        "bearCase": "Mixed chip and mega-cap confirmation alongside a lower model score increases the risk of a failed rebound. Oil supply uncertainty and elevated rates constrain valuations. A broad selloff or 10Y above 5% would strengthen the bearish case; neither is a verified Sunday move.",
         "watchNext": "Verify official OPEC+ outcome and Sunday futures, then compare matched-time Monday rates, QQQ, SOX, breadth and volatility. Watch Tuesday JOLTS, ISM and Marvell, Wednesday ADP and labor tightness; Credo timing remains unverified. Track February Brent against its own Friday settlement rather than the expiring January contract. Monitor BOJ remarks and European inflation for spillover into US yields. Sunday reporting reinforces the need to distinguish a quota announcement from actual supply changes and the subsequent futures response. Fresh Sunday calendar coverage also reinforces the importance of AI revenue guidance and Friday payrolls, outside the three-session horizon."
       }
     }
