@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-11-30T05:23:16Z",
+  "updated": "2026-11-30T05:37:21Z",
   "horizon": [
     "2026-11-30",
     "2026-12-01",
@@ -16,20 +16,22 @@
   "entries": [
     {
       "date": "2026-11-30",
-      "timeET": "00:23",
+      "timeET": "00:37",
       "bias": "Neutral — Fragile Relief Rally, Awaiting Cash Confirmation",
-      "previousBias": "Neutral — Improving Relief Rally, Awaiting Cash Confirmation",
+      "previousBias": "Neutral — Fragile Relief Rally, Awaiting Cash Confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "Very High",
-      "summary": "Model deteriorates from -6 to -25 and breadth turns mixed, but positive semiconductor leadership and overnight Asian gains offset the deterioration. Retain neutral with downside skew until US cash confirmation.",
+      "summary": "Neutral with downside skew remains appropriate: Asian chip rally persists, but the repository model remains -25 and hawkish Fed and BOJ signals constrain valuation. US cash confirmation remains absent.",
       "bullish": [
         "Asian chip shares advance; WSJ reports SK Hynix +6.4%, Samsung +3.1%.",
-        "Repository semiconductor leadership remains positive; Friday SOX outperformed Nasdaq."
+        "Repository semiconductor leadership remains positive; Friday SOX outperformed Nasdaq.",
+        "WSJ reports Japanese chip-led gains, with Nikkei +1.5% at 00:15 UTC; AP reports positive US futures without a verified synchronized quote."
       ],
       "bearish": [
         "Model score falls to -25, breadth mixed; 10Y model 4.944%.",
-        "Elevated volatility, near-certain December tightening and unresolved AI governance and oil risks."
+        "Elevated volatility, near-certain December tightening and unresolved AI governance and oil risks.",
+        "Reuters reports hawkish BOJ remarks and near-certain December Fed tightening; potential global rates spillover, not an established US equity reaction."
       ],
       "observations": [
         {
@@ -263,6 +265,30 @@
           "source": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99",
           "sourceTime": "2026-11-30 Asian session",
           "quality": "Reported; not synchronized"
+        },
+        {
+          "metric": "Nikkei",
+          "value": 1.5,
+          "unit": "percent change",
+          "source": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce",
+          "sourceTime": "2026-11-30 00:15 UTC",
+          "quality": "Reported intraday, not synchronized with US markets"
+        },
+        {
+          "metric": "Kioxia",
+          "value": 6.3,
+          "unit": "percent change",
+          "source": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce",
+          "sourceTime": "2026-11-30 Asian session; exact quote time unavailable",
+          "quality": "Reported intraday"
+        },
+        {
+          "metric": "Dollar index",
+          "value": 104.08,
+          "unit": "index points",
+          "source": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/",
+          "sourceTime": "2026-11-30 report; exact quote time unavailable",
+          "quality": "Reported, not synchronized"
         }
       ],
       "conditions": {
@@ -362,10 +388,10 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-11-30T05:23:16Z",
+        "assessmentTime": "2026-11-30T05:37:21Z",
         "repositorySnapshotUpdated": "2026-11-29 23:07 ET",
         "openWatchUpdated": "2026-11-28T02:31:23+00:00",
-        "sourceQuality": "Fresh repository model and November 30 Reuters, WSJ and bank research; no synchronized US cash observations. Open Watch unchanged.",
+        "sourceQuality": "Repository model unchanged since 23:07 ET; Open Watch unchanged. Fresh Reuters, AP and WSJ reporting corroborates Asian strength and hawkish policy risk; no synchronized US cash or current matched Treasury pair.",
         "yieldScaling": "4.936 minus 4.710 = 22.6 bp; bank rounded pair 4.93 minus 4.70 = 23 bp. No current matched pair.",
         "marketVsCatalyst": "Asian rally is reported market response; Fed, oil and earnings risks are prospective, not isolated causal effects.",
         "sources": [
@@ -373,17 +399,20 @@
           "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99",
           "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Global_Markets/daily-market-watch/2026/30-11-2026.pdf",
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+          "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
+          "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/",
+          "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce",
+          "https://apnews.com/article/8957deb2d799308d1aeada9f4f2dd158"
         ]
       },
       "editorial": {
-        "marketOverview": "The model has reverted to a cautiously negative score of -25, but Asian chip gains and positive US futures reporting argue against immediately reversing the neutral assessment. Cash confirmation remains absent; downside skew increases.",
-        "whatChanged": "The score declined 19 points, consolidation risk fell to 12 and breadth became mixed. Semiconductor leadership remains positive. Open Watch has not changed. WSJ reports Asian chip gains, while oil quotations differ across sources and contract timing.",
-        "marketInterpretation": "Friday's QQQ and SOX gains remain historical. The bank's rounded Friday yields imply a 23 bp curve, corroborating the earlier 22.6 bp calculation. The model 10Y of 4.944% has no matched current 2Y. VXN 33.34 and VIX 23.81 remain historical model inputs. Reuters reports near-certain December tightening, while oil supply uncertainty remains a prospective inflation risk.",
-        "threeDayPath": "Monday relief rally faces normal liquidity and month-end flows; Nvidia developer conference adds headline risk. Tuesday ISM, JOLTS and Marvell earnings test demand and rates. Wednesday ADP and Marvell guidance reaction may determine direction; after-close software earnings primarily affect Thursday.",
-        "bullCase": "Asian semiconductor strength translates into sustained US SOX relative outperformance and broader cash participation, with yields and volatility easing. Constructive AI demand guidance would support continuation.",
-        "bearCase": "The weaker model and mixed breadth foreshadow a failed relief rally if cash chip leadership rolls over, yields approach 5%, or energy and governance risks intensify. Strong labor data could reinforce tightening expectations.",
-        "watchNext": "Check synchronized QQQ, SOX, breadth, 10Y/2Y and volatility after cash open. Monitor Nvidia conference, Tuesday ISM/JOLTS and Marvell, Wednesday ADP. Do not infer a current curve from unmatched yields."
+        "marketOverview": "The neutral outlook retains a downside skew. The unchanged repository score of -25 and mixed breadth contrast with continued Asian chip strength and positive US futures reporting. The cash session has not opened, so the relief rally is not yet confirmed.",
+        "whatChanged": "The repository model and curated Open Watch timestamp are unchanged since the prior assessment. WSJ reports a Japanese chip-led advance, and Reuters reports hawkish BOJ remarks and a firm dollar. These reinforce existing opposing forces rather than establish a new directional regime.",
+        "marketInterpretation": "Friday QQQ and SOX gains are historical, with SOX outperforming Nasdaq by 2.38 percentage points. The matched historical Treasury pair 4.936% and 4.710% implies 22.6 bp; the model 10Y of 4.944% lacks a current matched 2Y. VXN and VIX remain elevated historical inputs. Reuters reports December Fed tightening is nearly certain; oil quotations differ by timing and contract and cannot establish a synchronized move. BOJ tightening risk is prospective, not a demonstrated cause of US equity moves.",
+        "threeDayPath": "Monday's relief rally faces normal cash liquidity and month-end flows. Tuesday ISM, JOLTS and Marvell earnings test demand and the rate outlook. Wednesday ADP and the response to Marvell guidance could determine continuation; after-close software earnings mainly affect Thursday. Friday payrolls and Thursday Huang testimony remain outside the horizon but may influence positioning.",
+        "bullCase": "Asian chip gains translate into sustained US semiconductor outperformance and broader participation, while Treasury yields and implied volatility ease. Strong AI demand guidance could sustain the rebound.",
+        "bearCase": "Mixed breadth and the negative model score foreshadow a failed rally if chip leadership reverses or yields approach 5%. Hawkish global central banks and oil supply risks may amplify valuation pressure, especially if US labor data surprise upward.",
+        "watchNext": "Obtain synchronized QQQ, SOX, breadth, 10Y/2Y and volatility after the cash open. Watch month-end flows, ISM and JOLTS Tuesday, Marvell guidance and Wednesday ADP. Do not treat stale quotes or unmatched yields as current market confirmation."
       }
     }
   ]
