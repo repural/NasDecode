@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-01T17:24:06Z",
+  "updated": "2026-12-01T22:12:26Z",
   "horizon": [
-    "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "archive": {
     "legacyPath": "data/history/three-day-watch/legacy-through-2026-11-10.json",
@@ -16,61 +16,133 @@
   "entries": [
     {
       "date": "2026-12-01",
-      "timeET": "12:24",
+      "timeET": "18:12",
       "bias": "Neutral — Fragile Relief Rally, Awaiting Sustained Cash Confirmation",
       "previousBias": "Neutral — Fragile Relief Rally, Awaiting Sustained Cash Confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "Very High",
-      "summary": "Cash AI rally is stronger than overnight baseline, but oil shock and 10Y near 5.05% offset the improvement. Neutral remains appropriate pending broader confirmation.",
+      "summary": "Chip-led cash rebound confirmed, but rates remain restrictive and early Marvell after-hours weakness tempers follow-through. Rolling horizon now includes Friday payrolls.",
       "bullish": [
-        "Reported Nasdaq +0.9% versus S&P +0.7%; Nvidia above +3%.",
-        "Premarket model score improves to -26 from -32."
+        "SOX +5.23% versus Nasdaq +1.39% at repository checkpoint; breadth positive.",
+        "Nasdaq outperformed S&P at reported close; model score improved to -23."
       ],
       "bearish": [
-        "Reported 10Y 5.05% and oil near $86.30 amid Hormuz attacks.",
-        "Fed hike expected; current breadth and SOX index confirmation unavailable."
+        "10Y 5.052% and 2Y 4.833% at repository checkpoint; rate headwind persists.",
+        "Marvell fell 2.59% in early after-hours trading after a 6.03% cash gain; Fed tightening expectations remain elevated."
       ],
       "observations": [
         {
+          "metric": "QQQ",
+          "value": 1.81,
+          "unit": "percent change",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
+        },
+        {
+          "metric": "SOX",
+          "value": 5.23,
+          "unit": "percent change",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
+        },
+        {
           "metric": "Nasdaq",
-          "value": 0.9,
+          "value": 1.39,
           "unit": "percent change",
-          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
-          "sourceTime": "2026-12-01 intraday report",
-          "quality": "Reported, exact quote time unavailable"
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
         },
         {
-          "metric": "S&P 500",
-          "value": 0.7,
-          "unit": "percent change",
-          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
-          "sourceTime": "2026-12-01 intraday report",
-          "quality": "Reported, exact quote time unavailable"
-        },
-        {
-          "metric": "NVDA",
-          "value": 3,
-          "unit": "percent change lower bound",
-          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
-          "sourceTime": "2026-12-01 intraday report",
-          "quality": "Reported more than 3%; not SOX proxy measurement"
+          "metric": "SOX minus Nasdaq",
+          "value": 3.84,
+          "unit": "percentage points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
         },
         {
           "metric": "10Y",
-          "value": 5.05,
+          "value": 5.052,
           "unit": "percent yield",
-          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
-          "sourceTime": "2026-12-01 intraday report",
-          "quality": "Already percent; not synchronized with 2Y"
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
         },
         {
-          "metric": "Oil futures",
-          "value": 86.3,
-          "unit": "USD/barrel",
-          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
-          "sourceTime": "2026-12-01 intraday report",
-          "quality": "Approximate; contract unspecified"
+          "metric": "2Y",
+          "value": 4.833,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
+        },
+        {
+          "metric": "10Y minus 2Y",
+          "value": 21.9,
+          "unit": "basis points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Derived from same report; underlying quote synchronization unverified"
+        },
+        {
+          "metric": "Breadth",
+          "value": "positive",
+          "unit": "qualitative",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
+        },
+        {
+          "metric": "Nasdaq score",
+          "value": -23,
+          "unit": "score points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-01 15:02 ET",
+          "quality": "Repository intraday snapshot; not independently synchronized"
+        },
+        {
+          "metric": "Nasdaq close",
+          "value": 1.31,
+          "unit": "percent change",
+          "source": "https://www.fool.com/investing/2026/12/01/why-intel-stock-is-up-today/",
+          "sourceTime": "2026-12-01 close",
+          "quality": "Secondary reported close"
+        },
+        {
+          "metric": "S&P close",
+          "value": 0.81,
+          "unit": "percent change",
+          "source": "https://www.fool.com/investing/2026/12/01/why-intel-stock-is-up-today/",
+          "sourceTime": "2026-12-01 close",
+          "quality": "Secondary reported close"
+        },
+        {
+          "metric": "MRVL close",
+          "value": 6.03,
+          "unit": "percent change",
+          "source": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/",
+          "sourceTime": "2026-12-01 close",
+          "quality": "Reported"
+        },
+        {
+          "metric": "MRVL after hours",
+          "value": -2.59,
+          "unit": "percent change",
+          "source": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/",
+          "sourceTime": "2026-12-01 16:55 ET report",
+          "quality": "Early after-hours, exact quote time unavailable"
+        },
+        {
+          "metric": "Fed December hike probability",
+          "value": 96,
+          "unit": "percent",
+          "source": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/",
+          "sourceTime": "2026-12-01 10:08 ET report",
+          "quality": "Secondary report, not live CME reading"
         },
         {
           "metric": "WTI",
@@ -78,7 +150,7 @@
           "unit": "USD/barrel",
           "source": "https://wiseview.ai/news/pre-market-report-2026-12-01",
           "sourceTime": "2026-12-01 08:31 ET",
-          "quality": "Premarket secondary quote, stale"
+          "quality": "Stale prior assessment; no refreshed quote verified"
         },
         {
           "metric": "VIX",
@@ -86,7 +158,7 @@
           "unit": "index points",
           "source": "https://wiseview.ai/news/pre-market-report-2026-12-01",
           "sourceTime": "2026-12-01 08:31 ET",
-          "quality": "Premarket secondary quote, stale"
+          "quality": "Stale prior assessment; no refreshed quote verified"
         },
         {
           "metric": "VXN",
@@ -94,15 +166,7 @@
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-01 04:26 ET",
-          "quality": "Model, stale"
-        },
-        {
-          "metric": "Nasdaq score",
-          "value": -26,
-          "unit": "score points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-01 04:26 ET",
-          "quality": "Model"
+          "quality": "Stale prior assessment; no refreshed quote verified"
         },
         {
           "metric": "Brent",
@@ -110,71 +174,7 @@
           "unit": "USD/barrel",
           "source": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-dollar-stock-market-updates-4397901/",
           "sourceTime": "2026-12-01 report",
-          "quality": "Approximate, exact time and contract unknown"
-        },
-        {
-          "metric": "QQQ",
-          "value": 1.1,
-          "unit": "percent change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-11-30 17:17 ET report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "SOX",
-          "value": 2.74,
-          "unit": "percent change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-11-30 16:25 ET report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "SOX minus Nasdaq",
-          "value": 1.29,
-          "unit": "percentage points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-11-30 16:25 ET report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "Breadth",
-          "value": "S&P decliners outnumber advancers",
-          "unit": "qualitative",
-          "source": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
-          "sourceTime": "2026-11-30 close",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "2Y",
-          "value": 4.771,
-          "unit": "percent yield",
-          "source": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93",
-          "sourceTime": "2026-12-01 Asian session report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "10Y minus 2Y",
-          "value": 20.8,
-          "unit": "basis points",
-          "source": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93",
-          "sourceTime": "2026-12-01 Asian session report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "Fed hike 25 bp probability",
-          "value": 95,
-          "unit": "percent",
-          "source": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-jobs-data-2026-12-01/",
-          "sourceTime": "2026-12-01 report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
-        },
-        {
-          "metric": "Fed hike 50 bp probability",
-          "value": 5,
-          "unit": "percent",
-          "source": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-jobs-data-2026-12-01/",
-          "sourceTime": "2026-12-01 report",
-          "quality": "Historical baseline only; not refreshed or synchronized"
+          "quality": "Stale prior assessment; no refreshed quote verified"
         }
       ],
       "conditions": {
@@ -184,22 +184,10 @@
       },
       "upcomingEvents": [
         {
-          "date": "2026-12-01",
-          "event": "ISM manufacturing and JOLTS 10:00 ET; CRDO earnings repository-listed",
-          "status": "JOLTS official; ISM TD calendar; earnings not issuer verified",
-          "source": "https://www.bls.gov/schedule/2026/"
-        },
-        {
           "date": "2026-12-02",
           "event": "ADP employment 08:15 ET",
           "status": "TD calendar",
           "source": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "Marvell earnings call 16:30 ET; Credo timing unconfirmed; Okta, NetApp, MongoDB secondary calendar",
-          "source": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
-          "status": "Marvell issuer confirmed; others not independently verified"
         },
         {
           "date": "2026-12-02",
@@ -214,33 +202,15 @@
           "source": "https://www.reuters.com/business/take-five/global-markets-themes-takealook-graphics-2026-11-27/"
         },
         {
-          "date": "2026-12-01",
-          "event": "Construction spending 10:00 ET; S&P manufacturing PMI 09:45 ET",
-          "status": "NY Fed and TD calendars; scheduled time may have passed; fresh actual not verified",
-          "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
-        },
-        {
           "date": "2026-12-02",
           "event": "Labor Market Tightness Index 09:00 ET",
           "status": "NY Fed calendar",
           "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
         },
         {
-          "date": "2026-12-01",
-          "event": "South Korea November trade figures",
-          "status": "Released: total exports +100.2%, chips +264.9% YoY; scheduled time may have passed; fresh actual not verified",
-          "source": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "Euro area flash inflation; reported Huang closed-door House interviews",
-          "status": "Secondary calendar; interview timing not independently confirmed; scheduled time may have passed; fresh actual not verified",
-          "source": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-30-november-4-december-2026"
-        },
-        {
           "date": "2026-12-04",
           "event": "November US payrolls",
-          "status": "Outside horizon; anticipatory positioning relevant",
+          "status": "Inside updated horizon; scheduled 08:30 ET",
           "source": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
         },
         {
@@ -257,28 +227,29 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-01T17:24:06Z",
-        "repositorySnapshotUpdated": "2026-12-01 04:26 ET",
+        "assessmentTime": "2026-12-01T22:12:26Z",
+        "repositorySnapshotUpdated": "2026-12-01 15:02 ET",
         "openWatchUpdated": "2026-12-01T15:22:41Z",
-        "sourceQuality": "Intraday press reports, not synchronized live tape. Current QQQ, SOX, 2Y, curve, VXN and breadth unavailable; historical values explicitly marked. ISM/JOLTS actuals not verified.",
-        "yieldScaling": "10Y reported directly in percent; no current paired 2Y, so no fresh curve calculated.",
-        "marketVsCatalyst": "Open Watch latest visible events predate previous checkpoint. IBD reports Nvidia gains and oil shock; causal attribution not established. Reuters reports expected Fed hike, not a live probability.",
+        "sourceQuality": "Repository intraday data and secondary close reports; no synchronized closing tape, fresh oil or volatility quotes, official Marvell results or ISM/JOLTS actuals verified.",
+        "yieldScaling": "Repository narrative already expresses yields in percent; curve calculated as difference times 100, not independently synchronized.",
+        "marketVsCatalyst": "No new curated event since prior assessment. Marvell early after-hours move observed; earnings causality and guidance not verified.",
         "sources": [
-          "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
-          "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "https://wiseview.ai/news/pre-market-report-2026-12-01",
-          "https://github.com/repural/NasDecode/blob/main/data/history/market-watch-events.json"
+          "https://www.fool.com/investing/2026/12/01/why-intel-stock-is-up-today/",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/",
+          "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/",
+          "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026",
+          "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
         ]
       },
       "editorial": {
-        "marketOverview": "The cash market has extended the AI rebound, with IBD reporting Nasdaq up 0.9% and S&P up 0.7%. Nvidia is reported up more than 3%. The 10Y near 5.05% and higher oil prices complicate the rally; quotes are not synchronized.",
-        "whatChanged": "Compared with the saved overnight assessment, cash strength is now reported and the model score has improved six points. Oil and yields have also risen. The visible curated Open Watch headlines are older than the previous checkpoint; the oil shock is a fresh risk but has not yet reversed reported equity gains.",
-        "marketInterpretation": "AI leadership is constructive but cannot establish broad participation without fresh SOX and breadth data. Rising energy prices could reinforce tightening expectations, while the equity rally suggests investors are still willing to take selective technology risk. Neither catalyst impact nor a durable breakout is confirmed.",
-        "threeDayPath": "December 1 remaining session: watch whether gains survive elevated yields, then Marvell guidance. December 2: ADP and earnings reaction test breadth, followed by software earnings. December 3: services data and reported Nvidia testimony may increase dispersion ahead of Friday payrolls. Base case remains a volatile neutral path.",
-        "bullCase": "If oil stabilizes and yields retreat while chip earnings confirm demand, the cash rebound could extend. Broad participation and sustained SOX relative strength would strengthen the case.",
-        "bearCase": "If yields sustain above 5.05% and oil rises further while chip leadership reverses, the rally could fail. A volatility rebound would strengthen downside confirmation.",
-        "watchNext": "Verify ISM and JOLTS actuals, current QQQ/SOX, breadth, paired Treasury yields and volatility. Monitor Marvell guidance and the energy supply situation. Do not infer current curve from mismatched timestamps."
+        "marketOverview": "The December 1 cash session strengthened the chip-led rebound. The repository's 15:02 ET report shows QQQ up 1.81%, SOX up 5.23% and positive breadth. Secondary closing reports show Nasdaq outperforming the S&P. Rates remain a headwind, with the repository 10Y at 5.052%.",
+        "whatChanged": "Compared with the midday saved assessment, semiconductor relative strength and positive breadth are now documented, and the model score improved three points. Marvell's early after-hours decline tempers the cash rally. The horizon rolls forward to include Friday payrolls; no new curated Open Watch event was found.",
+        "marketInterpretation": "The improvement is more credible than a narrow mega-cap bounce, but one session does not establish durability. Elevated yields and tightening expectations remain opposing forces. Oil and volatility observations are stale and cannot confirm a fresh regime shift. Marvell's price response is observed, not proof of disappointing guidance.",
+        "threeDayPath": "December 2: ADP and the reaction to Marvell results test chip leadership, followed by software earnings. December 3: services data and reported Nvidia testimony may drive dispersion; software earnings reaction matters. December 4: payrolls bring direct rate repricing risk. The base case remains volatile and neutral.",
+        "bullCase": "Sustained chip leadership and broad participation alongside a retreat in yields would favor continuation. Stable energy prices and supportive earnings guidance would reinforce this scenario.",
+        "bearCase": "A sustained 10Y above 5.05% combined with a semiconductor reversal and rising volatility would favor downside. Strong employment data could reinforce tightening expectations; weak data could also raise growth concerns.",
+        "watchNext": "Verify official Marvell results, fresh paired yields, closing QQQ and SOX, VIX/VXN, Brent and WTI, and ISM/JOLTS actuals. Watch ADP, software guidance and Friday payrolls. Do not infer catalyst causality from price moves alone."
       }
     }
   ]
