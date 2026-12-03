@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-02T17:12:41Z",
+  "updated": "2026-12-03T00:33:43Z",
   "horizon": [
-    "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "archive": {
     "legacyPath": "data/history/three-day-watch/legacy-through-2026-11-10.json",
@@ -16,77 +16,117 @@
   "entries": [
     {
       "date": "2026-12-02",
-      "timeET": "12:12",
+      "timeET": "19:33",
       "bias": "Moderately Bearish — Semiconductor Reversal",
-      "previousBias": "Neutral — Fragile Relief Rally, Awaiting Sustained Cash Confirmation",
-      "materialChange": true,
+      "previousBias": "Moderately Bearish — Semiconductor Reversal",
+      "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "Very High",
-      "summary": "Cash-session chip reversal and negative Nasdaq internals invalidate the earlier neutral relief-rally thesis; softer ADP and mixed broad-market volatility temper downside conviction.",
+      "summary": "Closing chip weakness confirms the existing bearish tilt; divergent software earnings add dispersion, not a new directional regime.",
       "bullish": [
-        "ADP below expectations; broad-market rotation rather than universal liquidation.",
-        "VIX down 3.22% in repository report; AI networking guidance remains constructive."
+        "Dow +0.63% and healthcare strength indicate rotation rather than broad liquidation.",
+        "Snowflake +7.07% after hours; ADP 76k below 80k consensus."
       ],
       "bearish": [
-        "SOX -2.23% versus Nasdaq -0.46%; score -61 versus prior -9.",
-        "Treasury yields above 5% in Reuters morning reporting; oil elevated and Fed hike nearly priced."
+        "SMH -2.51% at close versus Nasdaq -0.45%; Nvidia approximately -3%.",
+        "10Y above 5%; December hike nearly priced; Salesforce and C3 AI sharply lower after hours."
       ],
       "observations": [
         {
-          "metric": "QQQ",
-          "value": -0.51,
+          "metric": "Nasdaq",
+          "value": -0.45,
           "unit": "percent change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "source": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+          "sourceTime": "2026-12-02 16:00 ET",
+          "quality": "reported close"
         },
         {
-          "metric": "Nasdaq",
-          "value": -0.46,
+          "metric": "SMH",
+          "value": -2.51,
+          "unit": "percent change",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "sourceTime": "2026-12-02 16:00 ET",
+          "quality": "reported close"
+        },
+        {
+          "metric": "SMH minus Nasdaq",
+          "value": -2.06,
+          "unit": "percentage points",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026 ; https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+          "sourceTime": "2026-12-02 16:00 ET",
+          "quality": "derived from same session closes"
+        },
+        {
+          "metric": "Dow",
+          "value": 0.63,
+          "unit": "percent change",
+          "source": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+          "sourceTime": "2026-12-02 16:00 ET",
+          "quality": "reported close"
+        },
+        {
+          "metric": "QQQ",
+          "value": -0.64,
           "unit": "percent change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "stale intraday; closing quote not verified"
         },
         {
           "metric": "SOX",
-          "value": -2.23,
+          "value": -2.36,
           "unit": "percent change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "stale intraday"
         },
         {
           "metric": "SOX minus Nasdaq",
-          "value": -1.77,
+          "value": -1.74,
           "unit": "percentage points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
-        },
-        {
-          "metric": "Nasdaq score",
-          "value": -61,
-          "unit": "score points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "repository reported"
         },
         {
           "metric": "VXN",
-          "value": 27.63,
+          "value": 27.09,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "stale intraday"
         },
         {
           "metric": "VIX",
-          "value": 18.64,
+          "value": 18.74,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "stale intraday"
+        },
+        {
+          "metric": "2Y",
+          "value": 4.856,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "stale intraday; already percent"
+        },
+        {
+          "metric": "10Y",
+          "value": 5.09,
+          "unit": "percent yield",
+          "source": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+          "sourceTime": "2026-12-02 intraday",
+          "quality": "reported intraday level, not synchronized"
+        },
+        {
+          "metric": "10Y minus 2Y",
+          "value": null,
+          "unit": "basis points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "no synchronized pair"
         },
         {
           "metric": "Brent",
@@ -94,7 +134,7 @@
           "unit": "USD/barrel",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
+          "quality": "stale intraday; no verified settlement"
         },
         {
           "metric": "WTI",
@@ -102,63 +142,47 @@
           "unit": "USD/barrel",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Repository reported; underlying quote timestamps not independently verified"
-        },
-        {
-          "metric": "Nasdaq",
-          "value": -0.72,
-          "unit": "percent change",
-          "source": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
-          "sourceTime": "2026-12-02 09:45 ET",
-          "quality": "Reuters cash snapshot"
-        },
-        {
-          "metric": "SOX",
-          "value": -2.5,
-          "unit": "percent change",
-          "source": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
-          "sourceTime": "2026-12-02 morning report",
-          "quality": "Reuters reported"
-        },
-        {
-          "metric": "ADP payrolls",
-          "value": 76000,
-          "unit": "jobs",
-          "source": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/",
-          "sourceTime": "2026-12-02 08:15 ET release",
-          "quality": "Reported; consensus 80000"
-        },
-        {
-          "metric": "10Y",
-          "value": 5.0764,
-          "unit": "percent yield",
-          "source": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-          "sourceTime": "2026-12-02 report",
-          "quality": "Stale prior assessment; no new synchronized pair"
-        },
-        {
-          "metric": "2Y",
-          "value": 4.849,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-01 17:13 ET report",
-          "quality": "Stale prior assessment; no new synchronized pair"
-        },
-        {
-          "metric": "10Y minus 2Y",
-          "value": 21.7,
-          "unit": "basis points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-01 17:13 ET report",
-          "quality": "Stale prior assessment; no new synchronized pair"
+          "quality": "stale intraday; no verified settlement"
         },
         {
           "metric": "Nasdaq breadth",
           "value": null,
           "unit": "advancing stocks",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-02 11:15 ET report",
-          "quality": "Qualitatively mixed; count unavailable"
+          "sourceTime": "2026-12-02 12:13 ET report",
+          "quality": "mixed qualitatively; closing count unavailable"
+        },
+        {
+          "metric": "Salesforce",
+          "value": -10.34,
+          "unit": "percent change",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "sourceTime": "2026-12-02 18:04 ET",
+          "quality": "after hours"
+        },
+        {
+          "metric": "Snowflake",
+          "value": 7.07,
+          "unit": "percent change",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "sourceTime": "2026-12-02 18:04 ET",
+          "quality": "after hours"
+        },
+        {
+          "metric": "C3 AI",
+          "value": -18.33,
+          "unit": "percent change",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "sourceTime": "2026-12-02 18:03 ET",
+          "quality": "after hours"
+        },
+        {
+          "metric": "Fed 50bp hike probability",
+          "value": 8.5,
+          "unit": "percent",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+          "sourceTime": "2026-12-02 report",
+          "quality": "reported FedWatch; exact quote time unavailable"
         }
       ],
       "conditions": {
@@ -168,59 +192,54 @@
       },
       "upcomingEvents": [
         {
-          "date": "2026-12-02",
-          "event": "Salesforce and Snowflake after close",
-          "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026",
-          "status": "Secondary calendar; direct reaction likely next session"
-        },
-        {
           "date": "2026-12-03",
-          "event": "Huang Senate testimony",
-          "status": "Reuters reported date; within horizon, committee confirmation not obtained",
-          "source": "https://www.reuters.com/business/take-five/global-markets-themes-takealook-graphics-2026-11-27/"
+          "event": "Factory orders 10:00 ET; reported Huang Senate hearing and ISM services",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "status": "Factory orders reported; hearing and ISM timing not independently confirmed"
         },
         {
           "date": "2026-12-04",
-          "event": "November US payrolls",
-          "status": "Inside updated horizon; scheduled 08:30 ET",
-          "source": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+          "event": "November payrolls 08:30 ET",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "status": "reported BLS calendar"
         },
         {
-          "date": "2026-12-02",
-          "event": "Nvidia general counsel Tim Teter testimony",
-          "status": "Reported by IBD; committee schedule not independently verified",
-          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/"
+          "date": "2026-12-07",
+          "event": "Credo earnings",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "status": "repository calendar; issuer confirmation unavailable"
         },
         {
-          "date": "2026-12-03",
-          "event": "US ISM services",
-          "status": "Reported calendar",
-          "source": "https://www.forex.com/ie/news-and-analysis/weekly-market-outlook-30-november-4-december-2026/"
+          "date": "2026-12-09",
+          "event": "FOMC decision",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "status": "outside horizon; policy expectations relevant"
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-02T17:12:41Z",
-        "repositorySnapshotUpdated": "2026-12-02 11:15 ET",
-        "openWatchUpdated": "2026-12-02T08:36:20+00:00",
-        "sourceQuality": "Repository observations share report time, not independently verified quote timestamps. Reuters independently confirms early cash chip weakness. Exact fresh paired yields and breadth count unavailable.",
-        "yieldScaling": "Prior yields explicitly percent; prior curve in bp; no new curve calculated.",
-        "marketVsCatalyst": "AWS accelerator and financing announcements have no isolated market confirmation. Marvell guidance positive but after-hours reaction negative; sector weakness now observed, causation not isolated.",
+        "assessmentTime": "2026-12-03T00:33:43Z",
+        "repositorySnapshotUpdated": "2026-12-02 12:13 ET report",
+        "openWatchUpdated": "2026-12-02T21:00:07+00:00",
+        "sourceQuality": "Closing Nasdaq and SMH reported separately for same cash close. No synchronized rates, closing SOX, QQQ, VXN/VIX, oil settlements or Nasdaq breadth verified. No overnight futures quote verified.",
+        "yieldScaling": "2Y and 10Y explicitly percent; no curve computed from mismatched times.",
+        "marketVsCatalyst": "Open Watch latest listed catalysts remain Marvell, AWS accelerators and financing; no new event dated after baseline observed. Software after-hours moves observed, next-session index impact uncertain.",
         "sources": [
-          "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
-          "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://github.com/repural/NasDecode/blob/main/data/history/market-watch-events.json",
-          "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/"
+          "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+          "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
         ]
       },
       "editorial": {
-        "marketOverview": "The cash session has reversed semiconductor leadership. The 11:15 ET repository report shows QQQ down 0.51%, SOX down 2.23% and Nasdaq down 0.46%. Reuters independently reported Nasdaq down 0.72% at 09:45 ET and chip weakness. VXN rose while VIX fell, indicating technology-specific stress rather than uniform panic.",
-        "whatChanged": "The Nasdaq score fell from -9 in the saved assessment to -61. SOX relative performance swung from +3.40 to -1.77 percentage points across different sessions. ADP reported 76,000 jobs versus 80,000 expected, with October revised lower. Open Watch added AWS custom accelerators, proposed convertible financing and Marvell guidance.",
-        "marketInterpretation": "The earlier neutral thesis depended on sustained cash confirmation, which has failed so far. Softer employment may reduce rate pressure, but Reuters reports yields above 5% and a quarter-point hike nearly fully priced. Oil remains elevated. Mixed breadth and falling VIX argue against extrapolating chip selling into a broad crash.",
-        "threeDayPath": "December 2: downside tilt while chips lag; monitor closing recovery and software earnings. December 3: software guidance, reported Nvidia testimony and services data may alter leadership and rates. December 4: payrolls is the key policy repricing catalyst; a soft print could reverse the bearish tilt, while stronger employment may reinforce it.",
-        "bullCase": "Softer labor data, easing yields and a recovery in chip relative strength could restore the relief rally. Positive AI infrastructure guidance and falling broad volatility provide potential support, but price confirmation is needed.",
-        "bearCase": "Persistent semiconductor underperformance and elevated yields could extend technology selling through Friday. Oil inflation risk and negative earnings reactions add vulnerability. A rising VXN with deteriorating breadth would strengthen this case.",
-        "watchNext": "Monitor cash close, SOX versus Nasdaq, QQQ prior-close recovery, synchronized 10Y/2Y and VXN/VIX, oil and Fed pricing. Verify software earnings and testimony timing; Friday payrolls remains the principal scheduled risk."
+        "marketOverview": "December 2 closed with technology lagging the broader market. Nasdaq lost 0.45% and SMH 2.51%, while the Dow gained 0.63%. The semiconductor ETF underperformed Nasdaq by 2.06 percentage points at the cash close. This confirms the earlier sector reversal, though it does not establish broad liquidation.",
+        "whatChanged": "Since the saved 12:12 assessment, the cash close confirmed chip weakness and software results produced sharply divergent after-hours reactions. Salesforce fell 10.34% and C3 AI 18.33%, while Snowflake gained 7.07%. The updated Open Watch file still lists the previously assessed Marvell and AWS catalysts at the top. No new curated catalyst was identified that changes the directional regime.",
+        "marketInterpretation": "Rates remain a constraint: Reuters reports the ten-year above 5% and a quarter-point December hike nearly priced. The intraday 2Y and 10Y readings are not synchronized, so a new curve estimate would be misleading. Mixed intraday volatility and defensive rotation temper the bearish conviction. Elevated earlier oil quotes remain an inflation risk but are not current settlements.",
+        "threeDayPath": "December 3: bearish tilt while chips lag, with software earnings reactions and reported congressional scrutiny creating dispersion. December 4: payrolls is the dominant policy repricing risk; a soft report could ease yields, while a strong report could reinforce selling. December 7: follow-through depends on Friday's rates and breadth response, with Credo earnings a further potential semiconductor catalyst.",
+        "bullCase": "A sustained recovery in semiconductor relative strength and falling yields could restore the relief rally. Positive Snowflake reaction and prior AI infrastructure demand guidance suggest selective growth demand persists. Broad-market resilience offers a possible base for recovery, conditional on Nasdaq participation.",
+        "bearCase": "Persistent chip weakness alongside elevated yields and negative software reactions could extend technology selling. A strong payroll report or further oil inflation pressure could raise expected policy rates. Rising technology volatility and deteriorating breadth would confirm broader downside rather than isolated rotation.",
+        "watchNext": "Verify overnight futures and next cash-session QQQ/SOX relative strength, synchronized Treasury yields, VXN/VIX, breadth and oil. Monitor software earnings follow-through, congressional developments and Friday payrolls. A sustained QQQ recovery with chip leadership and ten-year yield below roughly 5.05% would challenge the bearish view."
       }
     }
   ]
