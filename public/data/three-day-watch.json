@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-06T21:08:45Z",
+  "updated": "2026-12-06T23:29:45Z",
   "horizon": [
     "2026-12-07",
     "2026-12-08",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2026-12-06",
-      "timeET": "16:08",
+      "timeET": "18:29",
       "bias": "Bearish — confirmed AI selloff and FOMC risk",
       "previousBias": "Bearish — confirmed AI selloff and FOMC risk",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "Very High",
-      "summary": "Bearish December 7–9 unchanged. Dashboard score -40; Sunday reporting adds a reported 96.6% hike probability and corroborates Friday weakness, not a fresh session.",
+      "summary": "Bearish December 7–9 unchanged; dashboard score fell from -40 to -47 before futures reopened. No verified post-reopen quote or new curated catalyst.",
       "bullish": [
         "Lower yields and crude; Nasdaq still positive on the week.",
         "Small caps held up relative to technology; broader S&P breadth reportedly positive.",
@@ -30,7 +30,7 @@
       ],
       "bearish": [
         "SOX reported -6.40%, Nasdaq -2.37%; chip leadership reversed.",
-        "QQQ -2.64% in prior report, tracked breadth 19/69 advancing; latest dashboard score -40 and VXN 30.33.",
+        "QQQ -2.64% in Friday report, tracked breadth 19/69 advancing; Sunday dashboard score -47 and VXN 30.33, not live.",
         "Payroll contraction and elevated volatility increase growth and policy uncertainty."
       ],
       "observations": [
@@ -132,11 +132,11 @@
         },
         {
           "metric": "Nasdaq Score",
-          "value": -40,
+          "value": -47,
           "unit": "score points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-06 13:34 ET dashboard report",
-          "quality": "Sunday recalculation; not fresh market prices"
+          "sourceTime": "2026-12-06 16:09 ET dashboard report",
+          "quality": "Pre-reopen Sunday recalculation, not fresh market selling"
         },
         {
           "metric": "2Y",
@@ -209,6 +209,14 @@
           "source": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0",
           "sourceTime": "2026-12-06 publication; quote time unspecified",
           "quality": "Secondary quote; settlement unverified"
+        },
+        {
+          "metric": "Nasdaq futures",
+          "value": null,
+          "unit": "percent change",
+          "source": "https://marketsunrise.com/economic-calendar/",
+          "sourceTime": "2026-12-06 18:29 ET assessment",
+          "quality": "Reopening scheduled 18:00 ET; no timestamped post-reopen quote verified"
         }
       ],
       "conditions": {
@@ -285,10 +293,10 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-06T21:08:45Z",
-        "repositorySnapshotUpdated": "2026-12-06 13:34 ET",
+        "assessmentTime": "2026-12-06T23:29:45Z",
+        "repositorySnapshotUpdated": "2026-12-06 16:09 ET",
         "openWatchUpdated": "2026-12-05T02:17:36+00:00",
-        "sourceQuality": "Weekend carry-forward; no synchronized fresh quotes before futures reopen. Score unchanged at -40; Open Watch unchanged. VIX 21.67 corroborated by Market Sunrise, conflicting 20.06 remains unresolved. Barron's reports 96.6% hike probability without exact quote timestamp; crude quotes conflict and settlements remain unverified. Primary Nvidia filing not verified.",
+        "sourceQuality": "Friday carry-forward; futures scheduled to reopen at 18:00 ET but no verified post-reopen quote retrieved. Score -47 is pre-reopen recalculation. Open Watch unchanged. VIX and crude discrepancies remain unresolved; live Fed probability and Nvidia primary filing unverified.",
         "yieldScaling": "5.015 and 4.797 already percent; spread 21.8 bp. Dashboard 5.016 corroborates 10Y.",
         "marketVsCatalyst": "Payrolls -6,000 versus +90,000 expected, revisions -78,000, curated event reports partial bond/futures reaction; no isolated SOX attribution. AI monetization concerns are reported sentiment, not confirmed order cancellations.",
         "sources": [
@@ -324,17 +332,19 @@
           "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6",
           "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0",
           "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6",
-          "https://marketsunrise.com/editions/2026-12-06/"
+          "https://marketsunrise.com/editions/2026-12-06/",
+          "https://marketsunrise.com/economic-calendar/",
+          "https://sundaygap.com/economic-calendar/week-of-2026-12-07"
         ]
       },
       "editorial": {
-        "marketOverview": "Friday remains the latest trading session: Nasdaq fell 2.37%, SOX 6.4% and repository QQQ 2.64%. SOX lagged Nasdaq by 4.03 percentage points. Dashboard volatility and score remain elevated/negative, while the prior tracked breadth of 19/69 advancers is stale. Saturday reporting corroborates Friday weakness rather than supplying a new session. Stock Titan independently reports QQQ down 2.64%; AP reports Nasdaq down about 2.4% and Russell 2000 down 0.2%. The relative weakness remains technology concentrated. The latest Sunday dashboard describes semiconductor, mega-cap and breadth signals as mixed; this is not a new session. Barchart separately reports Nasdaq-100 down 2.59% Friday; this is an index return, not a replacement for the ETF quote.",
-        "whatChanged": "Dashboard at 13:34 ET remains -40, with VXN 30.33, VIX 21.67 and 10Y 5.016% unchanged. Open Watch timestamp remains December 5 02:17 UTC. Sunday Barron's reports 96.6% odds of a quarter-point hike and alternative Brent/WTI quotes of 90.86/83.09; quote timestamps and settlements are not independently established. Market Sunrise corroborates Friday VIX 21.67. No material new catalyst or fresh synchronized market response.",
-        "marketInterpretation": "Mortgage News Daily reports Friday daily closes of 5.015% for 10Y and 4.797% for 2Y, a positive 21.8 bp curve. These are same-date provider closes, not proven simultaneous ticks. Lower yields alongside severe chip losses suggest risk aversion and AI valuation concerns outweighed discount-rate relief. Crude quotes remain secondary and unverified; Fed hike expectations are carried forward without a fresh probability. No isolated causal market response is asserted. Reuters' December 2 survey found all 93 economists expected a quarter-point hike; this is not a live market probability. No new synchronized rates, oil or breadth observations are available. Sunday secondary coverage reiterates Nvidia filing concerns already present in the prior watch; primary filing not verified, so no new causal claim or precise return is added. Barron's Sunday report supplies a secondary 96.6% hike probability, distinct from the economist survey and not a live verified quote. The policy surprise risk is increasingly about the 2027 projections rather than the expected hike itself. Alternative crude quotes conflict, so no incremental oil signal is inferred.",
+        "marketOverview": "Friday remains the latest trading session: Nasdaq fell 2.37%, SOX 6.4% and repository QQQ 2.64%. SOX lagged Nasdaq by 4.03 percentage points. Dashboard volatility and score remain elevated/negative, while the prior tracked breadth of 19/69 advancers is stale. Saturday reporting corroborates Friday weakness rather than supplying a new session. Stock Titan independently reports QQQ down 2.64%; AP reports Nasdaq down about 2.4% and Russell 2000 down 0.2%. The relative weakness remains technology concentrated. The latest Sunday dashboard describes semiconductor, mega-cap and breadth signals as mixed; this is not a new session. Barchart separately reports Nasdaq-100 down 2.59% Friday; this is an index return, not a replacement for the ETF quote. The latest pre-reopen dashboard score is -47, but no fresh synchronized prices were verified after the scheduled 18:00 ET futures reopening.",
+        "whatChanged": "The latest repository dashboard at 16:09 ET lowered its score from -40 to -47, with negative semiconductor and mega-cap signals and mixed breadth. This preceded the scheduled futures reopening and cannot establish new selling. Open Watch remains unchanged at December 5 02:17 UTC. Sunday coverage reiterates the expected hike and Wednesday projections; no timestamped post-reopen futures quote was verified. No material directional change.",
+        "marketInterpretation": "Mortgage News Daily reports Friday daily closes of 5.015% for 10Y and 4.797% for 2Y, a positive 21.8 bp curve. These are same-date provider closes, not proven simultaneous ticks. Lower yields alongside severe chip losses suggest risk aversion and AI valuation concerns outweighed discount-rate relief. Crude quotes remain secondary and unverified; Fed hike expectations are carried forward without a fresh probability. No isolated causal market response is asserted. Reuters' December 2 survey found all 93 economists expected a quarter-point hike; this is not a live market probability. No new synchronized rates, oil or breadth observations are available. Sunday secondary coverage reiterates Nvidia filing concerns already present in the prior watch; primary filing not verified, so no new causal claim or precise return is added. Barron's Sunday report supplies a secondary 96.6% hike probability, distinct from the economist survey and not a live verified quote. The policy surprise risk is increasingly about the 2027 projections rather than the expected hike itself. Alternative crude quotes conflict, so no incremental oil signal is inferred. The score deterioration is a model update rather than observed market response; the absence of a verified reopening quote is not evidence of unchanged futures.",
         "threeDayPath": "Monday: test whether Friday chip weakness persists after liquidity returns; consumer credit is a secondary input. Credo earnings already occurred December 1. Tuesday: productivity, labor costs and trade balance may affect yields; Synopsys after-close guidance may influence Wednesday chips. Wednesday: FOMC decision and projections at 14:00 ET and press conference at 14:30 dominate; Credo conference adds a networking watch, while Broadcom and Adobe after-close results primarily affect subsequent trading. Thursday CPI is outside the horizon. US Bank's calendar adds Monday consumer credit at 15:00 ET and Wednesday housing and inventories at 10:00 ET; neither displaces the Fed as the primary catalyst.",
         "bullCase": "Lower yields, lower crude and comparatively resilient non-tech equities leave room for a relief rally. A broad chip recovery and constructive networking guidance would challenge the bearish view, especially if policy guidance softens. Credo's December 1 release showed revenue up 101.5% year over year, a counterpoint to generalized AI demand fears, but already public before Friday's selloff.",
         "bearCase": "Friday's severe chip underperformance and weak tracked breadth indicate fragile technology demand for risk. Weak labor data may intensify growth fears, while elevated yields and potential tightening constrain valuations. Further AI monetization concerns could extend selling.",
-        "watchNext": "Watch futures reopening Sunday 18:00 ET and Nasdaq extended trading 21:00 ET; thin liquidity is not regular-session confirmation. Monitor synchronized QQQ/SOX relative strength, breadth, volatility and yields, especially 4.95% and 5.05% 10Y markers. Verify crude settlements, Fed futures pricing and Nvidia filing directly; monitor Synopsys guidance and Credo conference. Reconcile conflicting VIX reports against official Cboe data when available."
+        "watchNext": "Obtain timestamped Nasdaq futures quotes after the scheduled 18:00 ET reopening and equity quotes after 21:00 ET; thin liquidity is not regular-session confirmation. Monitor synchronized QQQ/SOX relative strength, breadth, volatility and yields, especially 4.95% and 5.05% 10Y markers. Verify crude settlements, Fed futures pricing and Nvidia filing directly; monitor Synopsys guidance and Credo conference."
       }
     }
   ]
