@@ -4,7 +4,7 @@
   "engineVersion": "directional-engine-v3.0",
   "specSha256": "cf7ede6ff6312720f2b31d0c9a557c484039bb533fa7e04c3a078cc5583157c3",
   "holdoutStart": "2026-07-01",
-  "through": "2026-12-09",
+  "through": "2026-12-10",
   "assumptions": [
     "Completed T-close signal; enter T+1 SOXL open; exit T+5 SOXL close.",
     "SetupResults: five-session lock per category (independent setup studies).",
@@ -16,9 +16,9 @@
     "Missing entry or exit price excludes that signal without assuming a price."
   ],
   "skippedSignals": {
-    "not_mature": 5,
+    "not_mature": 0,
     "missing_entry_or_exit": 0,
-    "overlap": 90
+    "overlap": 95
   },
   "setupSkippedSignals": {
     "washout_rebound": {
@@ -33,22 +33,22 @@
     },
     "continuation": {
       "overlap": 7,
-      "not_mature": 1,
+      "not_mature": 0,
       "missing_entry_or_exit": 0
     },
     "neutral_other": {
       "overlap": 28,
-      "not_mature": 0,
+      "not_mature": 1,
       "missing_entry_or_exit": 0
     }
   },
   "overall": {
-    "n": 18,
-    "meanPct": 0.212,
-    "medianPct": -6.941,
-    "positivePct": 44.4,
-    "drawdownObserved": 18,
-    "meanMaxDrawdownPct": -18.143,
+    "n": 19,
+    "meanPct": -1.074,
+    "medianPct": -10.64,
+    "positivePct": 42.1,
+    "drawdownObserved": 19,
+    "meanMaxDrawdownPct": -18.478,
     "worstDrawdownPct": -50.3729
   },
   "setupResults": {
@@ -71,13 +71,13 @@
       "worstDrawdownPct": -41.9693
     },
     "continuation": {
-      "n": 4,
-      "meanPct": -6.143,
-      "medianPct": -6.161,
-      "positivePct": 50.0,
-      "drawdownObserved": 4,
-      "meanMaxDrawdownPct": -11.488,
-      "worstDrawdownPct": -17.6262
+      "n": 5,
+      "meanPct": -9.759,
+      "medianPct": -13.828,
+      "positivePct": 40.0,
+      "drawdownObserved": 5,
+      "meanMaxDrawdownPct": -14.09,
+      "worstDrawdownPct": -24.4979
     },
     "neutral_other": {
       "n": 15,
@@ -269,6 +269,16 @@
       "exitClose": 42.1,
       "returnPct": 55.9259,
       "maxIntratradeDrawdownPct": -8.8704
+    },
+    {
+      "signalDate": "2026-12-03",
+      "setup": "continuation",
+      "entryDate": "2026-12-04",
+      "exitDate": "2026-12-10",
+      "entryOpen": 40.33,
+      "exitClose": 30.56,
+      "returnPct": -24.2251,
+      "maxIntratradeDrawdownPct": -24.4979
     }
   ],
   "setupTrades": {
@@ -476,6 +486,16 @@
         "exitClose": 142.52,
         "returnPct": -13.8279,
         "maxIntratradeDrawdownPct": -17.5766
+      },
+      {
+        "signalDate": "2026-12-03",
+        "setup": "continuation",
+        "entryDate": "2026-12-04",
+        "exitDate": "2026-12-10",
+        "entryOpen": 40.33,
+        "exitClose": 30.56,
+        "returnPct": -24.2251,
+        "maxIntratradeDrawdownPct": -24.4979
       }
     ],
     "neutral_other": [
