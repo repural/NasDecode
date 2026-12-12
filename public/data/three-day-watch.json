@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-12T02:28:01Z",
+  "updated": "2026-12-12T04:28:00Z",
   "horizon": [
     "2026-12-14",
     "2026-12-15",
@@ -16,20 +16,20 @@
   "entries": [
     {
       "date": "2026-12-11",
-      "timeET": "21:28",
+      "timeET": "23:28",
       "bias": "Neutral — chip-led relief rally, restrictive macro",
       "previousBias": "Neutral — chip-led relief rally, restrictive macro",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Neutral for December 14–16. Friday chip leadership and lower yields support stabilization, but restrictive policy and weak weekly performance constrain upside.",
+      "summary": "Neutral for December 14–16: Friday semiconductor rebound remains intact, but closing exchange breadth is only marginally positive and hawkish policy expectations constrain upside.",
       "bullish": [
         "Closing SOX +4.24% and QQQ +1.26% in repository; Reuters corroborates chip rebound.",
         "Lower crude and easing long yields reduce immediate pressure."
       ],
       "bearish": [
-        "Nasdaq weekly loss 2.5%; small caps lagged Friday.",
-        "Further tightening priced in; AI funding concerns persist."
+        "Nasdaq weekly loss 2.5%; closing exchange breadth only 1.06 advancers per decliner and new lows greatly exceed new highs.",
+        "Hawkish Fed commentary and AI financing concerns persist; neocloud stocks lagged."
       ],
       "observations": [
         {
@@ -70,7 +70,7 @@
           "unit": "count",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-11 13:46 ET",
-          "quality": "Carried forward; stale, not closing observation"
+          "quality": "Stale intraday Friday observation, not closing or live"
         },
         {
           "metric": "Nasdaq-100 declining",
@@ -78,7 +78,7 @@
           "unit": "count",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-11 13:46 ET",
-          "quality": "Carried forward; stale, not closing observation"
+          "quality": "Stale intraday Friday observation, not closing or live"
         },
         {
           "metric": "VXN",
@@ -86,7 +86,7 @@
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-11 13:46 ET",
-          "quality": "Carried forward; stale, not closing observation"
+          "quality": "Stale intraday Friday observation, not closing or live"
         },
         {
           "metric": "QQQ",
@@ -167,6 +167,46 @@
           "source": "https://hooks.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
           "sourceTime": "2026-12-11 daily par yield observation",
           "quality": "Same-date daily benchmark pair corroborated by Treasury-data aggregators; not live or synchronized with equity close"
+        },
+        {
+          "metric": "Nasdaq exchange advancing",
+          "value": 2517,
+          "unit": "count",
+          "source": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil",
+          "sourceTime": "2026-12-11 regular close",
+          "quality": "Reuters closing report via Business Times; exchange-wide, not Nasdaq-100"
+        },
+        {
+          "metric": "Nasdaq exchange declining",
+          "value": 2375,
+          "unit": "count",
+          "source": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil",
+          "sourceTime": "2026-12-11 regular close",
+          "quality": "Reuters closing report via Business Times; exchange-wide, not Nasdaq-100"
+        },
+        {
+          "metric": "Nasdaq exchange new highs",
+          "value": 41,
+          "unit": "count",
+          "source": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil",
+          "sourceTime": "2026-12-11 regular close",
+          "quality": "Reuters closing report via Business Times; exchange-wide, not Nasdaq-100"
+        },
+        {
+          "metric": "Nasdaq exchange new lows",
+          "value": 331,
+          "unit": "count",
+          "source": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil",
+          "sourceTime": "2026-12-11 regular close",
+          "quality": "Reuters closing report via Business Times; exchange-wide, not Nasdaq-100"
+        },
+        {
+          "metric": "Nasdaq exchange advance/decline",
+          "value": 1.06,
+          "unit": "ratio",
+          "source": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil",
+          "sourceTime": "2026-12-11 regular close",
+          "quality": "Reuters closing report via Business Times; exchange-wide, not Nasdaq-100"
         }
       ],
       "conditions": {
@@ -197,9 +237,9 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-12T02:28:01Z",
-        "repositorySnapshotUpdated": "2026-12-11 19:28 ET",
-        "openWatchUpdated": "2026-12-12T02:15:24+00:00",
+        "assessmentTime": "2026-12-12T04:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-11 21:28 ET",
+        "openWatchUpdated": "2026-12-12T03:58:02+00:00",
         "curatedEvents": [
           "2026-12-11-iran-war-deescalation-oil-risk-premium",
           "2026-12-10-us-november-cpi-sticky-core",
@@ -407,7 +447,7 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newCuratedEvents": [],
-        "sourceQuality": "Friday closing equities corroborated by Reuters and AP; daily Treasury pair corroborated by secondary sources, official page returned only through Dec 10. VXN and numeric breadth stale; Fed odds underlying timestamp unknown. No new cash session.",
+        "sourceQuality": "Friday close only; no new cash session. Reuters closing exchange breadth newly obtained, not interchangeable with Nasdaq-100 breadth. VXN and Nasdaq-100 counts stale; Fed odds underlying timestamp unknown. Daily Treasury pair carried forward from secondary sources.",
         "yieldScaling": "Daily yields explicitly in percent; no scaling required. Same-date spread +14 bp.",
         "marketVsCatalyst": "Oil decline coincided with rebound; causation not isolated.",
         "sources": [
@@ -421,17 +461,18 @@
           "https://www.bls.gov/schedule/2026/",
           "https://hooks.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
           "https://yieldcurvestoday.com/",
-          "https://factanker.com/live"
+          "https://factanker.com/live",
+          "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
         ]
       },
       "editorial": {
-        "marketOverview": "Friday closed with QQQ up 1.26% and SOX up 4.24% in repository data, a 2.98 percentage point relative gain. Reuters confirms Nasdaq rose 1.09% while broader indexes were mixed. Daily Treasury benchmarks are 4.74% for 2Y and 4.88% for 10Y; the curve is positive by 14 bp. Brent settled at $84.77.",
-        "whatChanged": "The latest repository refresh retains the closing equity returns and 76% January hike probability. Open Watch was refreshed but contains no new event IDs relative to the prior assessment. Newly corroborated daily Treasury benchmarks replace asynchronous intraday yield readings without changing the directional view.",
-        "marketInterpretation": "The chip rebound and lower oil prices reduce immediate pressure, but the Nasdaq weekly decline and weak small-cap performance argue against declaring a broad reversal. Reuters reports continuing hawkish Fed commentary and AI financing concerns. Lower oil and equities rising are observed together, not proof of isolated causation.",
-        "threeDayPath": "Monday December 14 depends on weekend headlines and whether chip leadership persists. Tuesday producer inflation and manufacturing data could reprice policy expectations. Wednesday demand and activity releases can reinforce or reverse that move. Calendar times are carried forward from the previous assessment, not independently reconfirmed this hour.",
-        "bullCase": "If the oil risk premium stays lower and semiconductor gains broaden, lower discount rates and better risk appetite could support a more durable recovery. Softer producer inflation would strengthen that scenario.",
-        "bearCase": "A renewed oil shock, hot inflation or AI financing setbacks could reverse the rebound. Restrictive Fed expectations and Friday's mixed broader participation leave the market vulnerable to renewed selling.",
-        "watchNext": "Monitor Monday synchronized SOX/QQQ, breadth and VXN/VIX, alongside Treasury yields and oil. A return of the 10Y above 5.00–5.05% or loss of chip leadership would weaken the neutral outlook. Micron calendar discrepancy remains unresolved in the repository; prior IR verification indicates December 17."
+        "marketOverview": "Friday QQQ gained 1.26% and SOX 4.24% according to the latest repository, a 2.98 percentage point spread. Reuters corroborates the chip rebound and Nasdaq gain of 1.09%. Exchange breadth was only marginally positive (2,517 advances versus 2,375 declines), with 331 new lows against 41 highs. Brent closed at $84.77; the prior daily Treasury pair remains 4.74% and 4.88%.",
+        "whatChanged": "The latest repository snapshot retains Friday closing returns and the reported 76% January hike probability. Closing exchange-wide breadth now provides a more complete picture than the earlier intraday Nasdaq-100 counts. Open Watch contains no new IDs. No new trading session has occurred.",
+        "marketInterpretation": "The rebound is concentrated rather than a confirmed broad reversal. Reuters reports late-session pressure from hawkish Fed comments and continuing weakness in AI infrastructure financing names. Falling oil coincided with the recovery but does not establish causality. The new breadth evidence reinforces the existing neutral stance.",
+        "threeDayPath": "Monday December 14 is contingent on weekend geopolitical developments and chip follow-through, with Musalem remarks at 08:30 ET per TD. Tuesday PPI and Empire manufacturing at 08:30 ET are confirmed by BLS and New York Fed calendars; Fed remarks add risk. Wednesday retail sales at 08:30 and industrial production at 09:15 are confirmed by New York Fed, with flash PMI at 09:45 per TD. Micron remains a potential positioning catalyst; prior IR verification indicates December 17, outside the horizon.",
+        "bullCase": "Persistent semiconductor relative strength, lower energy costs and softer producer inflation could support broader participation and reduce rate pressure. Confirmation requires fresh Monday breadth and volatility rather than extrapolating Friday's rally.",
+        "bearCase": "Renewed oil risk, inflation surprises or AI financing stress could reverse the chip rebound. Weak new-high/new-low balance and restrictive policy leave the market exposed to renewed liquidation.",
+        "watchNext": "Monitor Sunday futures reopening and Monday synchronized QQQ/SOX, exchange and Nasdaq-100 breadth, VXN/VIX, yields and crude. A reversal in chip leadership or 10Y above 5.00–5.05% would weaken the neutral thesis. The repository Micron date discrepancy remains; prior IR date is December 17."
       }
     }
   ]
