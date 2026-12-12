@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "symbol": "SOXL",
-  "checkedAtET": "2026-12-11T09:42:26.541369-05:00",
+  "checkedAtET": "2026-12-11T20:26:54.008639-05:00",
   "researchOnly": true,
   "publicationAllowed": false,
   "canonicalArchiveModified": false,
@@ -11,20 +11,7 @@
   "validationStatus": "shadow_unverified",
   "timeframes": {
     "4h": {
-      "developingCandle": {
-        "startET": "2026-12-11T08:00:00-05:00",
-        "endET": "2026-12-11T12:00:00-05:00",
-        "asOfET": "2026-12-11T09:42:26.541369-05:00",
-        "lastSourceBarET": "2026-12-11T09:40:00-05:00",
-        "checkedAtET": "2026-12-11T09:42:26.541369-05:00",
-        "underlying5mBars": 21,
-        "open": 31.4,
-        "high": 32.06999969482422,
-        "low": 30.600000381469727,
-        "close": 30.719900131225586,
-        "provider": "Yahoo developing",
-        "isConfirmed": false
-      },
+      "developingCandle": null,
       "massiveLastEndET": "2026-11-25T20:00:00-05:00",
       "shadowLastEndET": "2026-11-25T20:00:00-05:00",
       "newYahooCandles": 0,
@@ -87,8 +74,10 @@
         },
         {
           "startET": "2026-12-11T08:00:00-05:00",
-          "reason": "not_yet_confirmed",
-          "available5m": 21
+          "reason": "missing_5m_intervals",
+          "available5m": 45,
+          "missingCount": 3,
+          "firstMissingET": "2026-12-11T09:15:00-05:00"
         },
         {
           "startET": "2026-12-07T04:00:00-05:00",
@@ -128,20 +117,7 @@
       "yahooCandles": []
     },
     "8h": {
-      "developingCandle": {
-        "startET": "2026-12-11T04:00:00-05:00",
-        "endET": "2026-12-11T12:00:00-05:00",
-        "asOfET": "2026-12-11T09:42:26.541369-05:00",
-        "lastSourceBarET": "2026-12-11T09:40:00-05:00",
-        "checkedAtET": "2026-12-11T09:42:26.541369-05:00",
-        "underlying5mBars": 69,
-        "open": 28.85,
-        "high": 32.27,
-        "low": 28.54,
-        "close": 30.719900131225586,
-        "provider": "Yahoo developing",
-        "isConfirmed": false
-      },
+      "developingCandle": null,
       "massiveLastEndET": "2026-11-25T20:00:00-05:00",
       "shadowLastEndET": "2026-11-25T20:00:00-05:00",
       "newYahooCandles": 0,
@@ -204,8 +180,16 @@
         },
         {
           "startET": "2026-12-11T04:00:00-05:00",
-          "reason": "not_yet_confirmed",
-          "available5m": 69
+          "reason": "missing_5m_intervals",
+          "available5m": 93,
+          "missingCount": 3,
+          "firstMissingET": "2026-12-11T09:15:00-05:00"
+        },
+        {
+          "startET": "2026-12-11T12:00:00-05:00",
+          "reason": "gap_since_baseline",
+          "expectedStartET": "2026-11-25T20:00:00-05:00",
+          "nextTradingSessionET": "2026-11-26T04:00:00-05:00"
         }
       ],
       "overlappingMassiveCandles": 0,
@@ -240,7 +224,7 @@
     }
   },
   "status": "ok",
-  "retrievedYahoo5m": 777,
+  "retrievedYahoo5m": 897,
   "malformedYahoo5m": 1,
   "fetchErrors": [],
   "observations": {
@@ -560,6 +544,6 @@
       "unmatchedYahooCandles": 0
     }
   },
-  "reconciliationCheckedAtET": "2026-12-11T09:43:27.626476-05:00",
+  "reconciliationCheckedAtET": "2026-12-11T20:27:19.955030-05:00",
   "reconciliationMassiveGeneratedET": "2026-11-26T02:54:22.539418-05:00"
 }
