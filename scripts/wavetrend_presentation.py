@@ -28,7 +28,7 @@ def developing_preview(rows, candle, hours, now):
             day = previous.date() + dt.timedelta(days=1)
             while day.weekday() >= 5:
                 day += dt.timedelta(days=1)
-            if previous.hour != 20 or start != dt.datetime.combine(day, dt.time(4), NY):
+            if (previous.hour != 20 and not (previous.hour == 17 and rows[-1].get('shortSession'))) or start != dt.datetime.combine(day, dt.time(4), NY):
                 return None
         if last_bar.minute % 5 or last_bar.second:
             return None
@@ -83,7 +83,7 @@ def presentation(source, shadow_path=None, now=None):
                 day = end.date() + dt.timedelta(days=1)
                 while day.weekday() >= 5:
                     day += dt.timedelta(days=1)
-                if end.hour != 20 or start != dt.datetime.combine(day, dt.time(4), NY):
+                if (end.hour != 20 and not (end.hour == 17 and history[-1].get('shortSession'))) or start != dt.datetime.combine(day, dt.time(4), NY):
                     break  # Never bridge missing candles.
             close_time = start + dt.timedelta(hours=hours)
             if (candle.get('endET') != close_time.isoformat()

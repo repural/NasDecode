@@ -7,7 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 from scripts import research_nvda_wavetrend as research
-from scripts.refresh_nvda_wavetrend import refresh
+from scripts.qqq_session_candles import refresh_qqq_history
 from scripts.wavetrend_presentation import presentation
 
 SOURCE = Path('data/research/qqq-wavetrend.json')
@@ -118,7 +118,7 @@ def main():
             bars, errors = research.load_extended_bars(max(3,(now.date()-last).days+3),now.date(),key)
             if not errors:
                 try:
-                    candidate, advanced = refresh(original,bars,now,symbol='QQQ')
+                    candidate, advanced = refresh_qqq_history(original,bars,now)
                     if advanced:
                         SOURCE.write_text(json.dumps(candidate,separators=(',', ':'))+'\n')
                 except ValueError as exc:
@@ -133,6 +133,11 @@ def main():
         # Continue publishing WT, but the SMA freshness gate hides outdated values.
         print('QQQ daily retry failed:', type(exc).__name__, str(exc)[:160], flush=True)
     result = publish(now=dt.datetime.now(research.NY))
+    daily = json.loads(DAILY.read_text())
+    expected = max((b['date'] for b in daily.get('bars', [])
+                    if b['date'] < now.date().isoformat()), default='')
+    if any(series['latest']['endET'][:10] < expected for series in result['timeframes'].values()):
+        raise RuntimeError('QQQ WT publication remains behind completed daily session '+expected)
     print('QQQ published:', {tf:s['latest']['endET'] for tf,s in result['timeframes'].items()},
           'daily SMA as of', (result.get('movingAverages') or {}).get('throughDate'))
 

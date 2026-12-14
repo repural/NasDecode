@@ -2,7 +2,7 @@ import datetime as dt
 import json
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import patch, Mock
 from pathlib import Path
 from scripts.update_qqq_wavetrend import daily_averages, publish, refresh_daily_if_needed, expected_daily_session
 from scripts.research_nvda_wavetrend import NY, wavetrend, crossover_records
@@ -89,6 +89,32 @@ class QQQTests(unittest.TestCase):
             result=publish(self.now,src,dst,daily,shadow)
             self.assertEqual(result['movingAveragesStatus']['status'],'current')
             self.assertEqual(result['movingAverages']['throughDate'],'2026-11-04')
+
+    def test_shortened_session_is_complete_but_missing_interval_is_not(self):
+        from scripts.qqq_session_candles import refresh_qqq_history
+        source={'symbol':'QQQ','fetchErrors':[],'timeframes':{}}
+        for tf in ('4h','8h'):
+            rows=wavetrend([{'startET':self.now.isoformat(),'endET':self.now.isoformat(),
+                            'open':100,'high':101,'low':99,'close':100} for i in range(150)])
+            source['timeframes'][tf]={'candles':rows,'lastEndET':'2026-11-05T20:00:00-05:00'}
+        bars=[]
+        start=dt.datetime(2026,11,27,4,tzinfo=NY)
+        for i in range(13*12):
+            t=start+dt.timedelta(minutes=5*i)
+            bars.append({'timestampET':t.isoformat(),'dateET':t.date().isoformat(),'hourET':t.hour,
+                         'open':100,'high':101,'low':99,'close':100})
+        calendar=Mock()
+        calendar.sessions_in_range.return_value=[dt.datetime(2026,11,27)]
+        calendar.session_close.return_value.to_pydatetime.return_value=dt.datetime(2026,11,27,13,tzinfo=NY)
+        candidate,advanced=refresh_qqq_history(source,bars,self.now,calendar=calendar)
+        self.assertTrue(advanced)
+        for tf,count in [('4h',12),('8h',60)]:
+            last=candidate['timeframes'][tf]['candles'][-1]
+            self.assertEqual(last['endET'],'2026-11-27T17:00:00-05:00')
+            self.assertEqual(last['underlying5mBars'],count)
+            self.assertTrue(last['shortSession'])
+        with self.assertRaises(ValueError):
+            refresh_qqq_history(source,bars[:40]+bars[41:],self.now,calendar=calendar)
 
 
 if __name__=='__main__':unittest.main()
