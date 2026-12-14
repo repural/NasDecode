@@ -25,7 +25,12 @@ vm.runInNewContext(fs.readFileSync('public/nvda-wavetrend.js','utf8'),context);
  data.movingAveragesStatus={status:'current'};
  data.movingAverages=null;await context.window.NDWaveTrend.load();
  assert(nodes['.nd-wt-moving-averages'].innerHTML.includes('unavailable'));
- const html=fs.readFileSync('index.html','utf8');
- assert(html.includes("rowCards.slice(5).join('')+qqqWaveTrendCard+"));
+ for(const page of ['index.html','public/index.html']){
+   const html=fs.readFileSync(page,'utf8');
+   const indicators=html.indexOf("categoryHeading('Market Indicators'");
+   const assessment=html.indexOf("categoryHeading('Market Assessment'",indicators);
+   const qqq=html.indexOf('qqqWaveTrendCard',indicators);
+   assert(indicators>=0&&qqq>indicators&&assessment>qqq,'QQQ must render in Overview indicators before Assessment: '+page);
+ }
  console.log('QQQ Overview placement, 4H/8H selector and daily SMA display passed');
 })().catch(e=>{console.error(e);process.exitCode=1});
