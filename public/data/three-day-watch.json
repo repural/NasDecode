@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-14T00:28:00Z",
+  "updated": "2026-12-14T03:28:00Z",
   "horizon": [
     "2026-12-14",
     "2026-12-15",
@@ -16,22 +16,22 @@
   "entries": [
     {
       "date": "2026-12-13",
-      "timeET": "19:28",
+      "timeET": "22:28",
       "bias": "Neutral — chip-led relief rally, restrictive macro",
       "previousBias": "Neutral — chip-led relief rally, restrictive macro",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Neutral December 14–16, with modest positive Sunday index futures but a weaker repository early-outlook score. Neither establishes broad cash-market confirmation; Oracle and inflation remain decisive.",
+      "summary": "Neutral December 14–16. Asian relief and a better repository model score are offset by modest Nasdaq futures underperformance and restrictive yields; Oracle and PPI remain decisive.",
       "bullish": [
         "Closing SOX +4.24% and QQQ +1.26% in repository; Reuters corroborates chip rebound.",
         "Lower crude and easing long yields reduce immediate pressure.",
-        "Barron's reports early Sunday Nasdaq-100 futures +0.3%, S&P futures +0.4%; modest risk appetite, not cash confirmation."
+        "Reuters reports Asian equity rebound; Sunday US futures remain modestly positive. Repository model score improved to -3."
       ],
       "bearish": [
         "Nasdaq weekly loss 2.5%; closing exchange breadth only 1.06 advancers per decliner and new lows greatly exceed new highs.",
         "Hawkish Fed commentary and AI financing concerns persist; neocloud stocks lagged.",
-        "Repository score fell from -5 to -31, but unsynchronized weekend inputs prevent treating this as a verified market deterioration."
+        "Nasdaq futures +0.12% versus S&P +0.43% at 20:59 ET in a secondary report; Treasury yields near 4.9% and no cash confirmation."
       ],
       "observations": [
         {
@@ -291,28 +291,84 @@
           "quality": "Reported early futures indication"
         },
         {
+          "metric": "Nasdaq-100 futures",
+          "value": 0.12,
+          "unit": "percent change",
+          "source": "https://www.stl.news/stock-market-today-update-december-13-2026-930-pm-et/",
+          "sourceTime": "2026-12-13 20:59 ET",
+          "quality": "Secondary report citing CME via InsiderFinance; not independently verified; not cash prices"
+        },
+        {
+          "metric": "S&P 500 futures",
+          "value": 0.43,
+          "unit": "percent change",
+          "source": "https://www.stl.news/stock-market-today-update-december-13-2026-930-pm-et/",
+          "sourceTime": "2026-12-13 20:59 ET",
+          "quality": "Secondary report citing CME via InsiderFinance; not independently verified; not cash prices"
+        },
+        {
+          "metric": "Russell 2000 futures",
+          "value": 0.32,
+          "unit": "percent change",
+          "source": "https://www.stl.news/stock-market-today-update-december-13-2026-930-pm-et/",
+          "sourceTime": "2026-12-13 20:59 ET",
+          "quality": "Secondary report citing CME via InsiderFinance; not independently verified; not cash prices"
+        },
+        {
+          "metric": "Nikkei",
+          "value": 2,
+          "unit": "percent change",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+          "sourceTime": "2026-12-14 Asian morning; exact quote time unspecified",
+          "quality": "Reuters rounded intraday indication"
+        },
+        {
+          "metric": "KOSPI",
+          "value": 1.9,
+          "unit": "percent change",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+          "sourceTime": "2026-12-14 Asian morning; exact quote time unspecified",
+          "quality": "Reuters rounded intraday indication"
+        },
+        {
+          "metric": "10Y Reuters indication",
+          "value": 4.9,
+          "unit": "percent yield",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+          "sourceTime": "2026-12-14 Asian morning; exact quote time unspecified",
+          "quality": "Approximate; no synchronized 2Y"
+        },
+        {
           "metric": "Nasdaq Score",
-          "value": -31,
+          "value": -3,
           "unit": "score out of 100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-13 14:29 ET",
-          "quality": "Model output, not traded price; underlying quote timestamps unspecified"
+          "sourceTime": "2026-12-13 19:29 ET",
+          "quality": "Repository snapshot; underlying quote times unspecified; model score is not a traded price"
         },
         {
           "metric": "10Y repository indication",
-          "value": 4.895,
+          "value": 4.905,
           "unit": "percent yield",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-13 14:29 ET snapshot",
-          "quality": "Underlying quote time unspecified; not synchronized with 2Y"
+          "sourceTime": "2026-12-13 19:29 ET",
+          "quality": "Repository snapshot; underlying quote times unspecified; model score is not a traded price"
         },
         {
           "metric": "VXN repository indication",
           "value": 31.02,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-13 14:29 ET snapshot",
-          "quality": "Underlying quote time unspecified; not live Sunday cash volatility"
+          "sourceTime": "2026-12-13 19:29 ET",
+          "quality": "Repository snapshot; underlying quote times unspecified; model score is not a traded price"
+        },
+        {
+          "metric": "VIX repository indication",
+          "value": 23.25,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-13 19:29 ET",
+          "quality": "Repository snapshot; underlying quote times unspecified; model score is not a traded price"
         }
       ],
       "conditions": {
@@ -365,11 +421,21 @@
           "date": "2026-12-17",
           "event": "Lutnick export-control testimony outside horizon; anticipatory risk only",
           "source": "https://www.fidelity.com/news/article/us-markets/202612130900RTRSNEWSCOMBINED_L6N47M16A_1"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Reported Trump–Xi G20 dinner; outcome and precise timing unconfirmed",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "ECB and BoE decisions outside horizon; anticipatory global rates risk",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-14T00:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-13 14:29 ET",
+        "assessmentTime": "2026-12-14T03:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-13 19:29 ET",
         "openWatchUpdated": "2026-12-12T03:58:02+00:00",
         "curatedEvents": [
           "2026-12-11-iran-war-deescalation-oil-risk-premium",
@@ -578,9 +644,9 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newCuratedEvents": [],
-        "sourceQuality": "Friday cash observations retained with original timestamps. Sunday futures reported by Barron's, exact quote time unavailable; no synchronized Sunday yields, oil, breadth or volatility verified. Repository score -31 is a model indication, not market return.",
-        "yieldScaling": "Daily par yields 4.74% and 4.88%, spread +14 bp; secondary market report 4.883% corroborates magnitude. No scaling applied.",
-        "marketVsCatalyst": "Early futures positive; Oracle and macro outcomes pending. No new curated events.",
+        "sourceQuality": "Friday cash data retained with original timestamps; Sunday futures secondary report at 20:59 ET, Asian indices Reuters rounded indications. No synchronized fresh 2Y, cash SOX/QQQ, breadth, VXN/VIX, oil prices or Fed probabilities. Reuters reports oil little changed qualitatively. Repository score improved but inputs unsynchronized.",
+        "yieldScaling": "Friday benchmark 2Y 4.74%, 10Y 4.88%, +14 bp; new repository 10Y 4.905% plausible and Reuters near 4.9%; no scaling applied and no fresh curve computed.",
+        "marketVsCatalyst": "Asian rebound and modest positive US futures observed; G20, Oracle and PPI outcomes pending. No new curated events.",
         "sources": [
           "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
@@ -607,17 +673,20 @@
           "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-11-26.pdf#page=7",
           "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899",
           "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214",
-          "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+          "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+          "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+          "https://www.stl.news/stock-market-today-update-december-13-2026-930-pm-et/",
+          "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/"
         ]
       },
       "editorial": {
-        "marketOverview": "Friday Nasdaq gained 1.09% and SOX about 4.2% (Reuters); repository QQQ +1.26%, SOX +4.24%, relative spread +2.98 pp. Nasdaq exchange breadth 1.06 and 331 new lows versus 41 highs qualify the rebound. Friday daily 2Y 4.74%, 10Y 4.88%, curve +14 bp; Reuters late 10Y 4.881% corroborates magnitude. VIX 23.25–23.54 disputed; VXN 30.72 stale intraday. Brent $84.77 and WTI $77.20 Friday settlement. No Sunday live cash prices. Sunday evening Barron's reports Nasdaq-100 futures +0.3% and S&P futures +0.4%; exact quote timestamps are unavailable. No fresh synchronized cash breadth, oil, rates or volatility readings were established.",
-        "whatChanged": "Sunday futures have reopened with a modest positive indication. The repository early-outlook score fell from -5 to -31 at 14:29 ET, with 10Y 4.895% and VXN 31.02 but unspecified underlying quote times. Open Watch is unchanged. Barron's reports a Senate stopgap funding measure and continued inflation concern from Kashkari; neither establishes a new directional regime.",
-        "marketInterpretation": "The modest futures bounce is consistent with Friday's relief, but S&P futures slightly outperform Nasdaq futures and cash semiconductor leadership is untested. The weaker repository score is a caution rather than a synchronized sell signal. Restrictive policy, weak Friday breadth and AI financing risk balance the positive opening indication.",
-        "threeDayPath": "Monday cash follow-through and Musalem remarks precede Oracle after close. Tuesday PPI, Empire manufacturing, Fed commentary and Oracle read-through can determine direction. Wednesday Jabil, retail sales, industrial production and flash PMI test demand and discount rates. Thursday Micron remains outside the horizon but may influence positioning.",
-        "bullCase": "Credible Oracle financing and cloud demand, cooler producer inflation and sustained crude relief could broaden the rebound. Confirmation requires sustained SOX leadership, stronger breadth and lower volatility.",
-        "bearCase": "Oracle financing disappointment, hotter core PPI or renewed oil premium could reverse the rebound. A 10Y move above 5.00–5.05% and expanding volatility would reinforce downside risk.",
-        "watchNext": "Verify Sunday futures follow-through and Monday cash QQQ/SOX relative strength, synchronized Treasury yields, VXN/VIX and breadth. Check oil and Fed pricing before attributing any move to geopolitical relief. Oracle funding and cloud guidance remain the principal company-specific test."
+        "marketOverview": "Friday QQQ +1.26% and SOX +4.24% (repository), a 2.98 percentage-point spread, contrasted with Nasdaq exchange advance/decline 1.06 and 331 new lows versus 41 highs. Friday 2Y 4.74%, 10Y 4.88%, curve +14 bp; VIX conflicting 23.25–23.54 and VXN 30.72 stale intraday. Brent $84.77 and WTI $77.20 Friday settlement. Reuters reports Asian stocks rebounding and oil little changed, with Treasury yields near 4.9%. Secondary futures report at 20:59 ET shows NQ +0.12%, ES +0.43%; no fresh US cash breadth or semiconductor prices.",
+        "whatChanged": "Repository early outlook improved from -31 to -3 at 19:29 ET, with constructive internals but unverified quote timing. Reuters reports Nikkei about +2% and Korea +1.9%, and a prospective Tuesday Trump–Xi dinner. No new curated Open Watch IDs. Modest Nasdaq futures gains have not established leadership; the new diplomatic event is a watch item rather than a confirmed policy shift.",
+        "marketInterpretation": "Asian relief and improved model readings reduce immediate downside pressure, but Nasdaq futures lag S&P futures in the latest secondary snapshot. High yields, weak Friday breadth and AI funding uncertainty still constrain duration-sensitive equities. No synchronized fresh cross-asset set or Fed repricing is verified, so the neutral bias remains appropriate.",
+        "threeDayPath": "Monday cash follow-through and Musalem remarks precede Oracle after close. Tuesday PPI, Empire manufacturing, Fed commentary and Oracle reaction may determine direction; G20 dinner headlines introduce two-sided risk. Wednesday Jabil, retail sales, industrial production and flash PMI test demand and discount rates. Thursday Micron and overseas central-bank decisions may affect positioning but are outside the horizon.",
+        "bullCase": "Oracle demonstrates credible funding and cloud demand, PPI cools, crude stays contained and Asian relief translates into broad US buying. Sustained SOX leadership and falling volatility would confirm a stronger recovery.",
+        "bearCase": "Oracle financing disappointment, hot producer inflation, adverse diplomatic headlines or renewed crude premium could reverse relief. A 10Y move above 5.00–5.05% alongside widening volatility and weak breadth would reinforce downside.",
+        "watchNext": "Check Monday cash SOX versus QQQ, exchange breadth and synchronized yields, volatility and oil. Verify Fed pricing with timestamped data. Monitor G20 headlines without assuming an agreement, and prioritize Oracle funding, capex and cloud guidance."
       }
     }
   ]
