@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-15T07:28:00Z",
+  "updated": "2026-12-15T08:28:00Z",
   "horizon": [
     "2026-12-15",
     "2026-12-16",
@@ -16,21 +16,21 @@
   "entries": [
     {
       "date": "2026-12-15",
-      "timeET": "02:28",
+      "timeET": "03:28",
       "bias": "Bearish — failed relief rally, semiconductor weakness",
       "previousBias": "Bearish — failed relief rally, semiconductor weakness",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Bearish tilt persists; overnight futures rebound contrasts with Asian tech weakness and a newly reported Nvidia China shipment suspension. PPI remains pending.",
+      "summary": "Bearish tilt unchanged before PPI; Asian technology weakness persists while earlier US futures and QQQ after-hours gains suggest rebound risk. Dashboard score unchanged at -51; 10Y edged higher.",
       "bullish": [
-        "Nasdaq-100 futures rose 0.57% at 09:36 KST (Dec 14 19:36 ET), not a live quote.",
-        "Oracle cloud demand remains strong; Treasury safe-haven demand reported by Reuters."
+        "QQQ rose 0.46% after hours on Dec 14, a delayed historical quote.",
+        "Oracle infrastructure demand and earlier positive US futures provide a counterweight."
       ],
       "bearish": [
-        "SOX lagged Nasdaq by 1.89 pp Monday; breadth 29%.",
-        "Reuters reports Nvidia suspending several export-compliant AI chip shipments to China, adding revenue and policy uncertainty.",
-        "Oracle cash burn and elevated volatility remain headwinds."
+        "Monday SOX underperformed Nasdaq by 1.89 percentage points; closing breadth 29%.",
+        "Asian technology weakness and previously reported Nvidia China shipment suspension remain headwinds.",
+        "Elevated volatility and 10Y yield constrain valuation relief."
       ],
       "observations": [
         {
@@ -126,32 +126,32 @@
           "value": -51,
           "unit": "score out of 100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-15 01:28 ET",
-          "quality": "Repository dashboard score, not live"
+          "sourceTime": "2026-12-15 02:29 ET",
+          "quality": "Repository snapshot; underlying quote timestamp unspecified"
         },
         {
           "metric": "10Y",
-          "value": 4.859,
+          "value": 4.867,
           "unit": "percent yield",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-15 01:28 ET",
-          "quality": "Repository reported percent, already scaled; underlying quote time unspecified"
+          "sourceTime": "2026-12-15 02:29 ET",
+          "quality": "Repository snapshot; underlying quote timestamp unspecified"
         },
         {
           "metric": "10Y minus 2Y",
-          "value": 15.1,
+          "value": 15.9,
           "unit": "basis points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Asynchronous Dec 14 22:28 and Dec 15 01:28 ET snapshots",
-          "quality": "Estimated from 4.859% minus 4.708%"
+          "sourceTime": "Asynchronous Dec 14 22:28 and Dec 15 02:29 ET",
+          "quality": "Estimated from 4.867% minus 4.708%"
         },
         {
           "metric": "VXN",
           "value": 31.72,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-15 01:28 ET",
-          "quality": "Repository reported, underlying quote time unspecified"
+          "sourceTime": "2026-12-15 02:29 ET",
+          "quality": "Repository snapshot; underlying quote timestamp unspecified"
         },
         {
           "metric": "VIX",
@@ -168,6 +168,14 @@
           "source": "https://en.infomaxai.com/news/articleView.html?idxno=153053",
           "sourceTime": "Dec 15 09:36 KST",
           "quality": "Historical overnight quote; not live"
+        },
+        {
+          "metric": "QQQ after hours",
+          "value": 0.46,
+          "unit": "percent change",
+          "source": "https://squawkflow.com/premarket",
+          "sourceTime": "2026-12-14 19:59 ET",
+          "quality": "Delayed historical extended-hours quote, not cash breadth"
         }
       ],
       "conditions": {
@@ -223,9 +231,9 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-15T07:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-15 01:28 ET",
-        "openWatchUpdated": "2026-12-15T06:27:01Z",
+        "assessmentTime": "2026-12-15T08:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-15 02:29 ET",
+        "openWatchUpdated": "2026-12-15T08:19:18+00:00",
         "curatedEvents": [
           "2026-12-14-oracle-q2-cloud-growth-backlog-cash-burn",
           "2026-12-11-iran-war-deescalation-oil-risk-premium",
@@ -434,30 +442,31 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newCuratedEvents": [],
-        "sourceQuality": "Prior cash close and oil quotes historical; current synchronized yields, live breadth, oil and Fed probabilities unavailable. VXN/VIX recovered from repository; underlying timestamps not supplied. Micron timing disputed.",
-        "yieldScaling": "10Y and 2Y already percent; asynchronous spread 15.1 bp.",
-        "marketVsCatalyst": "Asian weakness and earlier futures rebound observed; US cash response to Nvidia report and PPI not yet observed.",
+        "sourceQuality": "Cash close, earlier futures, oil and 2Y historical; no synchronized rates, current oil, live breadth or timestamp-verified Fed probabilities. Micron timing disputed. Reuters current report corroborates prior catalyst, not a new event.",
+        "yieldScaling": "Both yields already percent; asynchronous spread estimated 15.9 bp.",
+        "marketVsCatalyst": "Asian weakness and prior extended-hours gains observed; US cash reaction to Nvidia and PPI pending.",
         "sources": [
           "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-15/",
+          "https://squawkflow.com/premarket",
+          "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-11-26.pdf#page=7",
+          "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://en.infomaxai.com/news/articleView.html?idxno=153053",
           "https://www.uobgroup.com/assets/web-resources/research/pdf/MO_261215.pdf#page=1",
-          "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
           "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
           "https://www.morningstar.com/markets/whats-happening-markets-this-week-36",
           "https://www.newyorkfed.org/research/calendars/i-dec26",
-          "https://www.bls.gov/ppi/",
-          "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
+          "https://www.bls.gov/ppi/"
         ]
       },
       "editorial": {
-        "marketOverview": "Monday's semiconductor underperformance and weak breadth remain the cash-session anchor. The dashboard score slipped to -51, with VXN 31.72 and VIX 24.61. Overnight futures rose earlier, while Reuters reports Asian technology weakness.",
-        "whatChanged": "Reuters now reports Nvidia suspending shipments of several export-compliant AI chips to China. This adds a specific revenue and policy risk to the existing Oracle financing concern. Open Watch new IDs: 0.",
-        "marketInterpretation": "The earlier futures rebound is not proof of a durable reversal. Nvidia's reported shipment decision may weigh on chip sentiment, but its US cash-market impact is not yet observed. Elevated volatility and the 4.859% repository 10Y reading constrain valuation relief.",
-        "threeDayPath": "Tuesday PPI at 08:30 ET tests inflation sensitivity; headline consensus -0.2% and core +0.2% monthly. Wednesday retail sales, industrial production and flash PMI test demand. Thursday claims, housing and regional manufacturing plus potential Micron earnings and global central bank decisions add risk. Micron date remains disputed.",
-        "bullCase": "A benign PPI and falling yields could extend the overnight rebound if chips regain leadership and breadth improves. Oracle demand growth remains a positive counterweight.",
-        "bearCase": "A hot PPI or additional China shipment restrictions could reinforce chip weakness. Failure of the overnight rebound with rising volatility and weak breadth would confirm continuation.",
-        "watchNext": "Watch PPI at 08:30 ET, Nvidia confirmation and cash reaction, SOX relative strength, breadth and synchronized rates. Verify Micron timing. Sustained broad recovery with contained yields invalidates the bearish tilt."
+        "marketOverview": "Monday's cash-session weakness remains the anchor: chips lagged and breadth was poor. The 02:29 ET dashboard remains at -51 with 10Y 4.867% and VXN 31.72. Reuters reports Asian technology weakness; delayed QQQ after-hours gains suggest a possible countertrend rebound.",
+        "whatChanged": "The score is unchanged and the repository 10Y rose 0.8 basis points from the previous snapshot. Open Watch comparison found 0 new IDs. Reuters reiterates the Nvidia shipment and Oracle financing concerns already considered; no fresh confirmed reversal.",
+        "marketInterpretation": "The divergence between Asian weakness and earlier US futures strength indicates uncertainty rather than a confirmed turn. The modest yield rise is not synchronized with the historical 2Y. PPI is pending and US cash response to the shipment report remains unknown.",
+        "threeDayPath": "Tuesday PPI and Empire manufacturing at 08:30 ET are the first tests, with headline PPI consensus -0.2% and core +0.2% monthly. Wednesday retail sales, industrial production and PMI test demand. Thursday claims, housing, central bank decisions and possible Micron earnings maintain high event risk; earnings timing is disputed.",
+        "bullCase": "A softer inflation print and easing yields could extend the earlier rebound, especially if chips regain relative strength and breadth expands. Oracle demand supports this scenario but does not establish it.",
+        "bearCase": "Sticky inflation or renewed export restrictions could pressure valuations and chip leadership. Failure of the rebound with elevated volatility and weak breadth would reinforce continuation.",
+        "watchNext": "Monitor PPI at 08:30 ET, cash-session SOX relative strength and breadth, synchronized Treasury yields and Nvidia reaction. Verify Micron timing. Sustained broad recovery with positive chip relative strength and contained yields invalidates the bearish tilt."
       }
     }
   ]
