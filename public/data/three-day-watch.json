@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-16T18:28:00Z",
+  "updated": "2026-12-16T20:28:00Z",
   "horizon": [
     "2026-12-16",
     "2026-12-17",
@@ -16,39 +16,95 @@
   "entries": [
     {
       "date": "2026-12-16",
-      "timeET": "13:28",
-      "bias": "Bearish — failed relief rally, elevated event risk",
+      "timeET": "15:28",
+      "bias": "Neutral — broadening relief rally, elevated event risk",
       "previousBias": "Bearish — failed relief rally, elevated event risk",
-      "materialChange": false,
+      "materialChange": true,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Bearish tilt retained but score improves to −27 from −47; chip leadership remains positive while Nasdaq is near flat and mega-cap participation weak. Higher yields and oil constrain the recovery.",
+      "summary": "QQQ +2.37% and 75% Nasdaq-100 breadth at 15:22 ET invalidate the narrow failed-rally premise; score remains negative at −21 and rates remain restrictive, limiting conviction.",
       "bullish": [
-        "Repository score improves 20 points; SOX +2.63% versus Nasdaq −0.06% at 11:29 ET.",
-        "Micron remains supported by reported Apple memory agreement; already identified in prior assessment.",
-        "VIX secondary midday reading 24.46, below prior reported close."
+        "QQQ +2.37%, breadth 76/101 advancing at 15:22 ET.",
+        "Mega-cap basket +1.22%, 5/7 positive; semiconductor leadership positive.",
+        "SOXX +4.26% versus QQQ +1.14% at 13:01 ET, a 3.12 percentage-point ETF proxy spread."
       ],
       "bearish": [
-        "Mega-cap basket −0.60%, only 1/7 advancing at repository checkpoint.",
-        "Nasdaq near flat at 11:37 ET despite strong morning chip gains; recovery remains fragile.",
-        "10Y 4.883% and WTI $78.02 at noon secondary checkpoint; sticky inflation and weaker activity constrain policy flexibility."
+        "Nasdaq score remains −21; 2Y yield 4.713%, +2.2 bp.",
+        "Mega-cap basket trails QQQ by 1.15 percentage points.",
+        "Sticky inflation, oil strength and AI financing risks remain; earnings and expiration can reverse gains."
       ],
       "observations": [
         {
           "metric": "Nasdaq Score",
-          "value": -27,
+          "value": -21,
           "unit": "score out of 100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
         },
         {
           "metric": "QQQ",
-          "value": 0.39,
+          "value": 2.37,
           "unit": "percent change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
+        },
+        {
+          "metric": "Mega-cap basket",
+          "value": 1.22,
+          "unit": "percent change",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
+        },
+        {
+          "metric": "Mega-cap breadth",
+          "value": 5,
+          "unit": "advancing out of 7",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
+        },
+        {
+          "metric": "Cash breadth",
+          "value": 75,
+          "unit": "percent advancing",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
+        },
+        {
+          "metric": "2Y",
+          "value": 4.713,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
+        },
+        {
+          "metric": "2Y change",
+          "value": 2.2,
+          "unit": "basis points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Repository checkpoint; underlying quote timestamps not independently verified"
+        },
+        {
+          "metric": "SOXX",
+          "value": 4.26,
+          "unit": "percent change",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-16-2026",
+          "sourceTime": "2026-12-16 13:01 ET",
+          "quality": "Delayed reported ETF quote"
+        },
+        {
+          "metric": "SOXX minus QQQ",
+          "value": 3.12,
+          "unit": "percentage points",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-16-2026",
+          "sourceTime": "2026-12-16 13:01 ET",
+          "quality": "Calculated ETF proxy, not SOX index"
         },
         {
           "metric": "SOX",
@@ -56,7 +112,7 @@
           "unit": "percent change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "Nasdaq",
@@ -64,7 +120,7 @@
           "unit": "percent change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "SOX relative strength",
@@ -72,31 +128,7 @@
           "unit": "percentage points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
-        },
-        {
-          "metric": "Mega-cap basket",
-          "value": -0.6,
-          "unit": "percent change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
-        },
-        {
-          "metric": "Mega-cap breadth",
-          "value": 1,
-          "unit": "advancing out of 7",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
-        },
-        {
-          "metric": "2Y",
-          "value": 4.67,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Delayed repository checkpoint; underlying quote times unverified"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "10Y",
@@ -104,15 +136,7 @@
           "unit": "percent yield",
           "source": "https://spxset.com/index.php?days=all&type=structure",
           "sourceTime": "2026-12-16 12:00 ET",
-          "quality": "Delayed secondary quote"
-        },
-        {
-          "metric": "10Y minus 2Y",
-          "value": null,
-          "unit": "basis points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "No synchronized yields; not calculated"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "Nasdaq",
@@ -120,23 +144,7 @@
           "unit": "percent change",
           "source": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/",
           "sourceTime": "2026-12-16 11:37 ET",
-          "quality": "Delayed reported cash quote"
-        },
-        {
-          "metric": "S&P 500",
-          "value": 0.15,
-          "unit": "percent change",
-          "source": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/",
-          "sourceTime": "2026-12-16 11:37 ET",
-          "quality": "Delayed reported cash quote"
-        },
-        {
-          "metric": "QQQ",
-          "value": 1.1,
-          "unit": "percent change",
-          "source": "https://raspberrytrades.com/stock-market-today",
-          "sourceTime": "2026-12-16 12:03 ET report",
-          "quality": "Secondary report; exact quote cutoff unknown"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "VIX",
@@ -144,7 +152,7 @@
           "unit": "index points",
           "source": "https://raspberrytrades.com/stock-market-today",
           "sourceTime": "2026-12-16 12:03 ET report",
-          "quality": "Secondary delayed"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "WTI",
@@ -152,7 +160,7 @@
           "unit": "USD/barrel",
           "source": "https://spxset.com/index.php?days=all&type=structure",
           "sourceTime": "2026-12-16 12:00 ET",
-          "quality": "Secondary delayed"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "Brent",
@@ -160,7 +168,7 @@
           "unit": "USD/barrel",
           "source": "https://www.theclosingprint.net/2026/12/pre-market-summary-2026-12-16/",
           "sourceTime": "2026-12-16 09:05 ET",
-          "quality": "Stale premarket"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "January Fed hike probability",
@@ -168,7 +176,7 @@
           "unit": "percent",
           "source": "https://www.marketscreener.com/news/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ce7850dfde80f421",
           "sourceTime": "2026-12-16 04:28 ET report",
-          "quality": "Historical; not refreshed"
+          "quality": "Historical; not refreshed this run"
         },
         {
           "metric": "VXN",
@@ -176,21 +184,21 @@
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-16 09:29 ET",
-          "quality": "Historical; not refreshed"
+          "quality": "Historical; not refreshed this run"
         },
         {
-          "metric": "Cash breadth",
+          "metric": "10Y minus 2Y",
           "value": null,
-          "unit": "percent advancing",
+          "unit": "basis points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-16 11:29 ET",
-          "quality": "Mixed qualitative signal; numerical breadth unavailable"
+          "sourceTime": "2026-12-16 15:22 ET",
+          "quality": "Missing synchronized 10Y; not calculated"
         }
       ],
       "conditions": {
-        "bullishConfirmation": "QQQ holds gains into close with broad mega-cap and breadth improvement, easing yields and volatility.",
-        "bearishConfirmation": "SOX relative strength fades and QQQ loses gains while yields remain elevated.",
-        "invalidation": "Sustained broad recovery with easing yields and volatility."
+        "bullishConfirmation": "QQQ holds gains into close and next session, breadth stays broad, SOX leadership persists and volatility cools.",
+        "bearishConfirmation": "QQQ reverses gains, breadth narrows and yields rise.",
+        "invalidation": "Loss of broad participation and reversal of afternoon recovery would invalidate neutral upgrade."
       },
       "upcomingEvents": [
         {
@@ -225,12 +233,12 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-16T18:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-16 11:29 ET",
-        "openWatchUpdated": "2026-12-16T13:27:02+00:00",
+        "assessmentTime": "2026-12-16T20:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-16 15:22 ET",
+        "openWatchUpdated": "2026-12-16T20:09:45+00:00",
         "curatedEvents": [
-          "2026-12-15-tsmc-texas-brazos-226b-campus",
           "2026-12-16-stm-aws-optical-infrastructure-almae",
+          "2026-12-15-tsmc-texas-brazos-226b-campus",
           "2026-12-15-us-november-ppi-sticky-underlying-inflation",
           "2026-12-14-cloudflare-ai-cpu-infrastructure-agreement",
           "2026-12-14-oracle-q2-cloud-growth-backlog-cash-burn",
@@ -441,26 +449,25 @@
         ],
         "newCuratedEvents": [],
         "newOpenWatchEvents": [],
-        "sourceQuality": "Repository 119 minutes old; midday secondary quotes delayed; Reuters cross-asset direction corroborates but exact cutoff not established.",
-        "yieldScaling": "2Y and 10Y expressed directly in percent; unsynchronized, no curve calculated.",
-        "marketVsCatalyst": "Observed chip leadership and Micron gains; isolated causal contribution not established.",
+        "sourceQuality": "Repository six minutes old; ETF proxy delayed; Reuters corroborates chip recovery and oil strength.",
+        "yieldScaling": "2Y directly in percent; no synchronized 10Y, curve not calculated.",
+        "marketVsCatalyst": "Observed broadening rally; causal attribution to Apple agreement or export reports not established.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-16-2026",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
-          "https://spxset.com/index.php?days=all&type=structure",
-          "https://raspberrytrades.com/stock-market-today"
+          "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
         ],
-        "dataQuality": "VXN, Brent and Fed probability stale; numerical breadth and synchronized curve missing; Micron earnings date conflict. No fresh curated IDs unless listed."
+        "dataQuality": "10Y, VXN, VIX, oil and Fed probability historical; exact SOX relative strength not refreshed. Micron earnings date disputed."
       },
       "editorial": {
-        "marketOverview": "The chip rebound remains visible but has not translated into broad index strength. The 11:29 ET repository checkpoint shows SOX outperforming the Nasdaq by 2.69 percentage points, while the mega-cap basket is negative. A separate 11:37 report puts the Nasdaq near unchanged.",
-        "whatChanged": "The repository score improves from −47 to −27 compared with the prior published assessment. Semiconductor leadership is still positive but the earlier 4.4% SOX gain has moderated in the later repository reading. The Apple memory deal is not a new catalyst relative to the published assessment.",
-        "marketInterpretation": "The improvement reduces immediate downside pressure without confirming a durable reversal. Higher long yields and oil reinforce inflation and valuation risks; weak mega-cap participation limits the strength of the chip-led bounce.",
-        "threeDayPath": "Wednesday's close is the first test of whether the rebound broadens. Thursday's claims, housing and central-bank decisions may reprice rates, with Micron earnings timing disputed. Friday's sentiment release and quarterly expiration may amplify moves.",
-        "bullCase": "If chip demand optimism spreads to mega-caps and breadth improves while yields cool, the recovery could persist through Friday. The improved score supports this possibility but does not establish it.",
-        "bearCase": "If chip gains fade against higher yields and weak demand, the index could revisit recent lows. Persistent inflation and AI financing concerns remain risks even if individual suppliers report strong demand.",
-        "watchNext": "Check closing QQQ and SOX performance, advancing shares, synchronized Treasury quotes, VXN and oil. Confirm Micron earnings with issuer and watch Thursday policy decisions and Friday expiration."
+        "marketOverview": "The afternoon rally has broadened substantially: QQQ gains 2.37%, 76 of 101 Nasdaq-100 constituents advance and five of seven mega-caps are positive. Semiconductor leadership remains supportive, although the score is still negative.",
+        "whatChanged": "Compared with the 13:28 publication, the score improves from −27 to −21 and breadth moves from mixed to positive. Mega-cap participation improves from one to five advancing names. No new curated event is assumed without an ID comparison; 0 new IDs were found.",
+        "marketInterpretation": "The broadening undermines the failed-relief-rally thesis and warrants a neutral rather than bearish bias. Higher short yields and persistent inflation constrain the upside; a single afternoon does not establish a durable trend.",
+        "threeDayPath": "Wednesday close tests whether gains hold. Thursday policy decisions, claims and earnings risk can reprice the recovery; Friday sentiment and quarterly expiration may amplify volatility.",
+        "bullCase": "Sustained breadth and semiconductor leadership with cooling volatility would support follow-through. The improvement in mega-cap participation reduces dependence on a narrow chip rally.",
+        "bearCase": "If yields climb further or earnings disappoint, the rally may reverse. Oil strength and sticky inflation complicate the policy outlook; the negative score remains a warning.",
+        "watchNext": "Check closing QQQ and SOX, breadth, synchronized yields and VXN/VIX. Confirm Micron timing with issuer; watch Thursday policy and Friday expiration."
       }
     }
   ]
