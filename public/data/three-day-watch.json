@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-18T06:28:00Z",
+  "updated": "2026-12-18T07:28:00Z",
   "horizon": [
     "2026-12-18",
     "2026-12-21",
@@ -16,20 +16,20 @@
   "entries": [
     {
       "date": "2026-12-18",
-      "timeET": "01:28",
-      "bias": "Neutral — improving dashboard score, negative overnight futures and high event risk",
-      "previousBias": "Neutral — strong prior close, negative overnight futures and high event risk",
+      "timeET": "02:28",
+      "bias": "Neutral — constructive prior-session internals, negative futures and high event risk",
+      "previousBias": "Neutral — improving dashboard score, negative overnight futures and high event risk",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Dashboard score +12 versus +3, with constructive internal confirmation; overnight Nasdaq futures remain negative. BOJ expected hike corroborated; cash-session follow-through untested.",
+      "summary": "Nasdaq Score +11 versus +12; overnight futures remain negative following Micron, while the expected BOJ hike is confirmed in Reuters reporting. No new curated events.",
       "bullish": [
         "Prior cash SOX +8.65% versus Nasdaq +4.14%; broad participation.",
-        "Dashboard score improved to +12; 10Y eased to 4.977% at repository checkpoint."
+        "Dashboard score remains positive at +11; constructive internal confirmation, consolidation risk 29/100."
       ],
       "bearish": [
-        "Nasdaq futures remained negative in timestamped Asian trading after Micron.",
-        "Restrictive yields, elevated oil and further Fed tightening outlook."
+        "Reuters reports Micron down about 7% after hours; Nasdaq futures weakness persists.",
+        "10Y 4.979% at dashboard checkpoint; restrictive Fed outlook and elevated oil."
       ],
       "observations": [
         {
@@ -265,22 +265,6 @@
           "quality": "Historical, not live; Reported policy outlook, not market-implied odds"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": 12,
-          "unit": "score out of 100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 00:34 ET",
-          "quality": "54-minute-old checkpoint"
-        },
-        {
-          "metric": "10Y overnight",
-          "value": 4.977,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 00:34 ET",
-          "quality": "Checkpoint; underlying quote time unknown; no synchronized 2Y"
-        },
-        {
           "metric": "Nasdaq futures",
           "value": -0.8,
           "unit": "percent",
@@ -313,12 +297,76 @@
           "quality": "Historical secondary report"
         },
         {
+          "metric": "Nasdaq Score",
+          "value": 11,
+          "unit": "score out of 100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "59-minute-old checkpoint"
+        },
+        {
+          "metric": "10Y overnight",
+          "value": 4.979,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "Checkpoint; underlying quote time unknown"
+        },
+        {
+          "metric": "Micron extended-hours reaction latest report",
+          "value": -7,
+          "unit": "percent approximate",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+          "sourceTime": "December 18 report; exact publication and quote time uncertain",
+          "quality": "Provisional; not a live quote or confirmed cutoff observation"
+        },
+        {
+          "metric": "Nasdaq futures Reuters",
+          "value": -0.9,
+          "unit": "percent",
+          "source": "https://live.euronext.com/en/financial-news/asian-stocks-rise-after-us-tech-rally-yen-frail-boj",
+          "sourceTime": "2026-12-18 02:50 published, timezone unspecified",
+          "quality": "Historical early Asian quote"
+        },
+        {
+          "metric": "Fresh 2Y",
+          "value": null,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "Unavailable; previous observations retained as historical"
+        },
+        {
+          "metric": "Fresh VIX/VXN",
+          "value": null,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "Unavailable; previous observations retained as historical"
+        },
+        {
+          "metric": "Fresh breadth",
+          "value": null,
+          "unit": "issues",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "Unavailable; previous observations retained as historical"
+        },
+        {
           "metric": "Fresh Fed implied probabilities",
           "value": null,
           "unit": "percent",
-          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-          "sourceTime": "2026-12-18 report",
-          "quality": "Missing; policy projections are not implied odds"
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "Unavailable; previous observations retained as historical"
+        },
+        {
+          "metric": "Fresh Brent/WTI",
+          "value": null,
+          "unit": "USD/barrel",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 01:29 ET",
+          "quality": "Unavailable; previous observations retained as historical"
         }
       ],
       "conditions": {
@@ -329,7 +377,7 @@
       "upcomingEvents": [
         {
           "date": "2026-12-18",
-          "event": "Micron cash-session reaction, BoJ decision, quarterly expiration, US current account, leading index and final Michigan sentiment.",
+          "event": "Micron cash-session reaction, BOJ governor guidance following expected hike, quarterly expiration, US leading index and final Michigan sentiment; current account timing not independently verified.",
           "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-11-26.pdf#page=7"
         },
         {
@@ -344,8 +392,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-18T01:28:00-05:00",
-        "repositorySnapshotUpdated": "2026-12-18 00:34 ET",
+        "assessmentTime": "2026-12-18T02:28:00-05:00",
+        "repositorySnapshotUpdated": "2026-12-18 01:29 ET",
         "openWatchUpdated": "2026-12-18T05:17:28+00:00",
         "curatedEvents": [
           "2026-12-16-stm-aws-optical-infrastructure-almae",
@@ -562,9 +610,9 @@
         ],
         "newCuratedEvents": [],
         "newOpenWatchEvents": [],
-        "sourceQuality": "Timestamped Asian futures and secondary oil quotes; repository checkpoint not synchronized with cash data.",
-        "yieldScaling": "Historical 4.99 minus 4.81 percent = 18 bp; no synchronized overnight curve.",
-        "marketVsCatalyst": "Negative futures observed; cash spillover conditional. BOJ expected hike corroborated, precise release time not established.",
+        "sourceQuality": "Reuters and repository checkpoint; exact updated Reuters publication cutoff uncertain.",
+        "yieldScaling": "10Y 4.979 percent directly reported; historical curve 18 bp from 4.99 minus 4.81 percent; no synchronized overnight curve.",
+        "marketVsCatalyst": "Prior cash rally and negative Asian futures observed; cash spillover conditional. BOJ hike expected and reported; exact publication cutoff uncertain.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
@@ -587,18 +635,20 @@
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
           "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Global_Markets/daily-market-watch/2026/18-12-2026.pdf#page=1",
           "https://squawknews.com/news/1095666-asian-session-market-picture-s-and-p-500-0-43-nasdaq-100-0-83-usd-jpy-0-18-wti-0-25-99",
-          "https://en.infomaxai.com/news/articleView.html?idxno=153764"
+          "https://en.infomaxai.com/news/articleView.html?idxno=153764",
+          "https://live.euronext.com/en/financial-news/asian-stocks-rise-after-us-tech-rally-yen-frail-boj",
+          "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
         ],
-        "dataQuality": "Fresh synchronized 2Y, VIX/VXN, breadth and Fed probabilities unavailable. Previous history matches snapshot; full directory reconciliation not performed."
+        "dataQuality": "Fresh synchronized 2Y, volatility, breadth, oil and Fed probabilities missing. Full directory reconciliation not performed; prior exact history checked."
       },
       "editorial": {
-        "marketOverview": "The prior broad cash rally remains the baseline. The dashboard score has improved from +3 to +12, with constructive internal confirmation, but underlying cash breadth and volatility are not fresh overnight observations.",
-        "whatChanged": "The 00:34 ET repository checkpoint reports a 4.977% ten-year yield and stronger score. Timestamped Asian futures reports remain negative, around 0.8%; the BOJ expected hike is corroborated. New Open Watch IDs: 0.",
-        "marketInterpretation": "The improving score suggests less internal stress but cannot override the negative overnight futures response to Micron. Strong AI demand and weaker consumer demand can coexist; cash-session sector breadth is needed to establish whether the earnings reaction spreads.",
-        "threeDayPath": "Friday tests Micron spillover, BOJ communication, sentiment and expiration flows. Monday tests post-expiration discretionary demand. Tuesday consumer confidence and thinner holiday liquidity may amplify moves.",
-        "bullCase": "Micron stabilizes and SOX retains leadership while yields ease toward 4.95%; broad cash participation would strengthen the recovery case.",
-        "bearCase": "Persistent futures weakness translating into cash semiconductor selling, narrower breadth and yields above 5.05% would undermine the rally. Elevated oil adds inflation risk.",
-        "watchNext": "Watch fresh futures, MU, Ueda guidance and synchronized rates and volatility. Separate expiration flows from durable demand."
+        "marketOverview": "Thursday's broad cash rally remains the baseline, with semiconductor outperformance and a positive dashboard score. Overnight futures weakness indicates the recovery is not yet confirmed for Friday; cash volatility and breadth are historical.",
+        "whatChanged": "The 01:29 ET checkpoint slipped one point to +11 and the ten-year yield edged to 4.979%. Reuters reports a deeper Micron extended-hours decline around 7%, but exact report timing is uncertain. No new curated event IDs.",
+        "marketInterpretation": "The contrast between strong prior cash participation and weaker overnight futures suggests a fragile recovery. Micron guidance can exceed analyst consensus yet disappoint elevated investor expectations; export and consumer demand concerns may spill over into memory stocks, but wider cash-session impact is unconfirmed.",
+        "threeDayPath": "Friday tests earnings spillover, BOJ communication, sentiment and expiration flows. Monday tests whether discretionary demand survives expiration. Tuesday consumer confidence and holiday liquidity may amplify moves; Wednesday PCE is outside the horizon but could influence positioning.",
+        "bullCase": "Micron stabilizes, SOX retains relative leadership and breadth confirms the rally while yields ease toward 4.95%. This would make the recovery more credible than a short-covering move alone.",
+        "bearCase": "Negative futures translate into sustained cash semiconductor selling, breadth narrows and yields move above 5.05%. Elevated oil and restrictive policy could compound valuation pressure.",
+        "watchNext": "Monitor MU and SOX cash-session response, fresh synchronized rates and volatility, BOJ guidance and expiration-related flows. Do not interpret stale cash breadth as overnight confirmation."
       }
     }
   ]
