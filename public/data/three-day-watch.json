@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-18T07:28:00Z",
+  "updated": "2026-12-18T08:28:00Z",
   "horizon": [
     "2026-12-18",
     "2026-12-21",
@@ -16,20 +16,20 @@
   "entries": [
     {
       "date": "2026-12-18",
-      "timeET": "02:28",
-      "bias": "Neutral — constructive prior-session internals, negative futures and high event risk",
-      "previousBias": "Neutral — improving dashboard score, negative overnight futures and high event risk",
-      "materialChange": false,
+      "timeET": "03:28",
+      "bias": "Neutral — broad prior cash rally, negative overnight futures and high event risk",
+      "previousBias": "Neutral — constructive prior-session internals, negative futures and high event risk",
+      "materialChange": true,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Nasdaq Score +11 versus +12; overnight futures remain negative following Micron, while the expected BOJ hike is confirmed in Reuters reporting. No new curated events.",
+      "summary": "Nasdaq Score 10 versus +11; Reuters confirms negative overnight futures and expected BOJ hike. Independent prior-close Nasdaq breadth 3779 advances versus 1223 declines. 2 new curated events.",
       "bullish": [
-        "Prior cash SOX +8.65% versus Nasdaq +4.14%; broad participation.",
-        "Dashboard score remains positive at +11; constructive internal confirmation, consolidation risk 29/100."
+        "Prior cash SOX +8.65% versus Nasdaq +4.14%; independent exchange breadth 3779 advances versus 1223 declines.",
+        "Dashboard score +10; constructive internal confirmation and low consolidation risk."
       ],
       "bearish": [
-        "Reuters reports Micron down about 7% after hours; Nasdaq futures weakness persists.",
-        "10Y 4.979% at dashboard checkpoint; restrictive Fed outlook and elevated oil."
+        "Micron approximately 7% lower after hours; Reuters reports AMD and Intel also lower, with Nasdaq futures down 0.9%.",
+        "10Y near 4.98%; restrictive Fed outlook and elevated oil."
       ],
       "observations": [
         {
@@ -297,28 +297,12 @@
           "quality": "Historical secondary report"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": 11,
-          "unit": "score out of 100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "59-minute-old checkpoint"
-        },
-        {
-          "metric": "10Y overnight",
-          "value": 4.979,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "Checkpoint; underlying quote time unknown"
-        },
-        {
           "metric": "Micron extended-hours reaction latest report",
           "value": -7,
           "unit": "percent approximate",
           "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
           "sourceTime": "December 18 report; exact publication and quote time uncertain",
-          "quality": "Provisional; not a live quote or confirmed cutoff observation"
+          "quality": "Historical; Provisional; not a live quote or confirmed cutoff observation"
         },
         {
           "metric": "Nasdaq futures Reuters",
@@ -329,44 +313,92 @@
           "quality": "Historical early Asian quote"
         },
         {
-          "metric": "Fresh 2Y",
+          "metric": "Nasdaq Score",
+          "value": 10,
+          "unit": "score out of 100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 02:29 ET",
+          "quality": "59-minute-old checkpoint"
+        },
+        {
+          "metric": "10Y overnight",
+          "value": 4.979,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-18 02:29 ET",
+          "quality": "checkpoint; quote time unknown"
+        },
+        {
+          "metric": "Nasdaq futures updated Reuters",
+          "value": -0.9,
+          "unit": "percent",
+          "source": "https://live.euronext.com/en/financial-news/asian-stocks-rise-ai-worries-linger-yen-firms-after-boj-hike",
+          "sourceTime": "2026-12-18 07:53 publication; timezone unspecified",
+          "quality": "reported overnight, not live"
+        },
+        {
+          "metric": "Nasdaq advancing",
+          "value": 3779,
+          "unit": "issues",
+          "source": "https://www.investech.com/daily-data/",
+          "sourceTime": "2026-12-17 close",
+          "quality": "historical"
+        },
+        {
+          "metric": "Nasdaq declining",
+          "value": 1223,
+          "unit": "issues",
+          "source": "https://www.investech.com/daily-data/",
+          "sourceTime": "2026-12-17 close",
+          "quality": "historical"
+        },
+        {
+          "metric": "Brent indicative",
+          "value": 89.35,
+          "unit": "USD/barrel",
+          "source": "https://www.samuelandcotrading.com/morning-market-brief-18-december-2026-boj-third-rate-rise-wall-street-rally/",
+          "sourceTime": "2026-12-18 before London open; exact time unknown",
+          "quality": "indicative, cutoff uncertain"
+        },
+        {
+          "metric": "Fresh synchronized 2Y",
           "value": null,
           "unit": "percent yield",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "Unavailable; previous observations retained as historical"
+          "sourceTime": "2026-12-18 02:29 ET",
+          "quality": "missing"
         },
         {
-          "metric": "Fresh VIX/VXN",
+          "metric": "Fresh volatility",
           "value": null,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "Unavailable; previous observations retained as historical"
+          "sourceTime": "2026-12-18 02:29 ET",
+          "quality": "missing"
         },
         {
-          "metric": "Fresh breadth",
+          "metric": "Fresh overnight breadth",
           "value": null,
           "unit": "issues",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "Unavailable; previous observations retained as historical"
+          "sourceTime": "2026-12-18 02:29 ET",
+          "quality": "missing"
         },
         {
-          "metric": "Fresh Fed implied probabilities",
+          "metric": "Fresh Fed probabilities",
           "value": null,
           "unit": "percent",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "Unavailable; previous observations retained as historical"
+          "source": "https://live.euronext.com/en/financial-news/asian-stocks-rise-ai-worries-linger-yen-firms-after-boj-hike",
+          "sourceTime": "2026-12-18",
+          "quality": "missing"
         },
         {
-          "metric": "Fresh Brent/WTI",
+          "metric": "Fresh WTI",
           "value": null,
           "unit": "USD/barrel",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-18 01:29 ET",
-          "quality": "Unavailable; previous observations retained as historical"
+          "source": "https://www.samuelandcotrading.com/morning-market-brief-18-december-2026-boj-third-rate-rise-wall-street-rally/",
+          "sourceTime": "2026-12-18",
+          "quality": "missing"
         }
       ],
       "conditions": {
@@ -377,8 +409,8 @@
       "upcomingEvents": [
         {
           "date": "2026-12-18",
-          "event": "Micron cash-session reaction, BOJ governor guidance following expected hike, quarterly expiration, US leading index and final Michigan sentiment; current account timing not independently verified.",
-          "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-11-26.pdf#page=7"
+          "event": "Micron cash-session reaction, BOJ governor guidance following expected hike, quarterly expiration, US leading index and final Michigan sentiment; current account timing not independently verified. Annual Nasdaq-100 rebalance positioning also reported; expiration may amplify flows.",
+          "source": "https://www.itiger.com/news/1161661354"
         },
         {
           "date": "2026-12-21",
@@ -392,9 +424,9 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-18T02:28:00-05:00",
-        "repositorySnapshotUpdated": "2026-12-18 01:29 ET",
-        "openWatchUpdated": "2026-12-18T05:17:28+00:00",
+        "assessmentTime": "2026-12-18T08:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-18 02:29 ET",
+        "openWatchUpdated": "2026-12-18T08:27:05+00:00",
         "curatedEvents": [
           "2026-12-16-stm-aws-optical-infrastructure-almae",
           "2026-12-16-jabil-fy2027-ai-guidance-raise",
@@ -606,11 +638,141 @@
           "2026-10-01-micron-earnings-ai-memory-demand",
           "2026-09-30-amd-world-labs-acquisition",
           "2026-09-30-amd-hpe-vultr-helios-order",
-          "2026-09-30-us-pce-softer-than-expected"
+          "2026-09-30-us-pce-softer-than-expected",
+          "2026-12-17-micron-fy2027-q1-demand-warning",
+          "2026-12-16-anthropic-nvidia-17b-chip-financing"
         ],
-        "newCuratedEvents": [],
-        "newOpenWatchEvents": [],
-        "sourceQuality": "Reuters and repository checkpoint; exact updated Reuters publication cutoff uncertain.",
+        "newCuratedEvents": [
+          {
+            "id": "2026-12-17-micron-fy2027-q1-demand-warning",
+            "eventTime": "2026-12-17T00:00:00-05:00",
+            "timePrecision": "date",
+            "firstReported": "2026-12-17",
+            "category": "earnings",
+            "companyMarket": "MU / memory / SOX",
+            "headline": "Micron record earnings accompanied by NAND demand headwinds and slower sequential growth",
+            "source": "Micron; SEC; Reuters; Wall Street Journal",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+            "sourceUrls": [
+              "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+              "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+              "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+              "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+            ],
+            "whyItMatters": "Revenue $63.61B and adjusted EPS $39.93; next-quarter revenue midpoint $68B. Export licensing, financing, regulation and consumer weakness weigh particularly on NAND; data-center DRAM demand projections strengthened and HBM 2027 supply is committed. Additional $36B buyback authorization and $25B packaging investment provide offsets.",
+            "expectedImpact": {
+              "stock": "Negative near-term MU sentiment despite strong results",
+              "sox": "Mixed to negative",
+              "nasdaq": "Mildly negative",
+              "scope": "Memory and AI infrastructure",
+              "direction": "Mixed",
+              "materiality": "High"
+            },
+            "marketConfirmation": {
+              "state": "Partial",
+              "summary": "Reuters reported MU down more than 6% in extended trading and Nasdaq futures down 0.9% in early Asian hours; sector-specific regular-session confirmation pending."
+            },
+            "status": "published",
+            "autoDetected": false,
+            "materialityScore": 9
+          },
+          {
+            "id": "2026-12-16-anthropic-nvidia-17b-chip-financing",
+            "eventTime": "2026-12-16T00:00:00-05:00",
+            "timePrecision": "date",
+            "firstReported": "2026-12-16",
+            "category": "company",
+            "companyMarket": "Anthropic / NVDA",
+            "headline": "Anthropic reportedly negotiating $17B financing for Nvidia chips",
+            "source": "Bloomberg; Reuters",
+            "sourceUrl": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1",
+            "sourceUrls": [
+              "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+            ],
+            "whyItMatters": "Potential demand visibility under Nvidia's infrastructure financing platform, offset by circular-financing and leverage concerns. Talks are preliminary, not a signed deal.",
+            "expectedImpact": {
+              "stock": "Positive NVDA demand read-through; financing risk",
+              "sox": "Mixed to mildly positive",
+              "nasdaq": "Mixed",
+              "scope": "AI infrastructure financing",
+              "direction": "Mixed",
+              "materiality": "High"
+            },
+            "marketConfirmation": {
+              "state": "Pending",
+              "summary": "No independently attributable market reaction established."
+            },
+            "status": "published",
+            "autoDetected": false,
+            "materialityScore": 8
+          }
+        ],
+        "newOpenWatchEvents": [
+          {
+            "id": "2026-12-17-micron-fy2027-q1-demand-warning",
+            "eventTime": "2026-12-17T00:00:00-05:00",
+            "timePrecision": "date",
+            "firstReported": "2026-12-17",
+            "category": "earnings",
+            "companyMarket": "MU / memory / SOX",
+            "headline": "Micron record earnings accompanied by NAND demand headwinds and slower sequential growth",
+            "source": "Micron; SEC; Reuters; Wall Street Journal",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+            "sourceUrls": [
+              "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+              "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+              "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+              "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+            ],
+            "whyItMatters": "Revenue $63.61B and adjusted EPS $39.93; next-quarter revenue midpoint $68B. Export licensing, financing, regulation and consumer weakness weigh particularly on NAND; data-center DRAM demand projections strengthened and HBM 2027 supply is committed. Additional $36B buyback authorization and $25B packaging investment provide offsets.",
+            "expectedImpact": {
+              "stock": "Negative near-term MU sentiment despite strong results",
+              "sox": "Mixed to negative",
+              "nasdaq": "Mildly negative",
+              "scope": "Memory and AI infrastructure",
+              "direction": "Mixed",
+              "materiality": "High"
+            },
+            "marketConfirmation": {
+              "state": "Partial",
+              "summary": "Reuters reported MU down more than 6% in extended trading and Nasdaq futures down 0.9% in early Asian hours; sector-specific regular-session confirmation pending."
+            },
+            "status": "published",
+            "autoDetected": false,
+            "materialityScore": 9
+          },
+          {
+            "id": "2026-12-16-anthropic-nvidia-17b-chip-financing",
+            "eventTime": "2026-12-16T00:00:00-05:00",
+            "timePrecision": "date",
+            "firstReported": "2026-12-16",
+            "category": "company",
+            "companyMarket": "Anthropic / NVDA",
+            "headline": "Anthropic reportedly negotiating $17B financing for Nvidia chips",
+            "source": "Bloomberg; Reuters",
+            "sourceUrl": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1",
+            "sourceUrls": [
+              "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+            ],
+            "whyItMatters": "Potential demand visibility under Nvidia's infrastructure financing platform, offset by circular-financing and leverage concerns. Talks are preliminary, not a signed deal.",
+            "expectedImpact": {
+              "stock": "Positive NVDA demand read-through; financing risk",
+              "sox": "Mixed to mildly positive",
+              "nasdaq": "Mixed",
+              "scope": "AI infrastructure financing",
+              "direction": "Mixed",
+              "materiality": "High"
+            },
+            "marketConfirmation": {
+              "state": "Pending",
+              "summary": "No independently attributable market reaction established."
+            },
+            "status": "published",
+            "autoDetected": false,
+            "materialityScore": 8
+          }
+        ],
+        "sourceQuality": "Reuters overnight report, independent historical breadth and repository checkpoint; exact quote times and some publication timezones unavailable.",
         "yieldScaling": "10Y 4.979 percent directly reported; historical curve 18 bp from 4.99 minus 4.81 percent; no synchronized overnight curve.",
         "marketVsCatalyst": "Prior cash rally and negative Asian futures observed; cash spillover conditional. BOJ hike expected and reported; exact publication cutoff uncertain.",
         "sources": [
@@ -637,18 +799,22 @@
           "https://squawknews.com/news/1095666-asian-session-market-picture-s-and-p-500-0-43-nasdaq-100-0-83-usd-jpy-0-18-wti-0-25-99",
           "https://en.infomaxai.com/news/articleView.html?idxno=153764",
           "https://live.euronext.com/en/financial-news/asian-stocks-rise-after-us-tech-rally-yen-frail-boj",
-          "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+          "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar",
+          "https://live.euronext.com/en/financial-news/asian-stocks-rise-ai-worries-linger-yen-firms-after-boj-hike",
+          "https://www.investech.com/daily-data/",
+          "https://www.samuelandcotrading.com/morning-market-brief-18-december-2026-boj-third-rate-rise-wall-street-rally/",
+          "https://www.itiger.com/news/1161661354"
         ],
-        "dataQuality": "Fresh synchronized 2Y, volatility, breadth, oil and Fed probabilities missing. Full directory reconciliation not performed; prior exact history checked."
+        "dataQuality": "Fresh synchronized 2Y, volatility, overnight breadth, WTI and Fed probabilities missing; indicative Brent cutoff uncertain. Prior history matched snapshot; full directory reconciliation not performed."
       },
       "editorial": {
-        "marketOverview": "Thursday's broad cash rally remains the baseline, with semiconductor outperformance and a positive dashboard score. Overnight futures weakness indicates the recovery is not yet confirmed for Friday; cash volatility and breadth are historical.",
-        "whatChanged": "The 01:29 ET checkpoint slipped one point to +11 and the ten-year yield edged to 4.979%. Reuters reports a deeper Micron extended-hours decline around 7%, but exact report timing is uncertain. No new curated event IDs.",
-        "marketInterpretation": "The contrast between strong prior cash participation and weaker overnight futures suggests a fragile recovery. Micron guidance can exceed analyst consensus yet disappoint elevated investor expectations; export and consumer demand concerns may spill over into memory stocks, but wider cash-session impact is unconfirmed.",
-        "threeDayPath": "Friday tests earnings spillover, BOJ communication, sentiment and expiration flows. Monday tests whether discretionary demand survives expiration. Tuesday consumer confidence and holiday liquidity may amplify moves; Wednesday PCE is outside the horizon but could influence positioning.",
-        "bullCase": "Micron stabilizes, SOX retains relative leadership and breadth confirms the rally while yields ease toward 4.95%. This would make the recovery more credible than a short-covering move alone.",
-        "bearCase": "Negative futures translate into sustained cash semiconductor selling, breadth narrows and yields move above 5.05%. Elevated oil and restrictive policy could compound valuation pressure.",
-        "watchNext": "Monitor MU and SOX cash-session response, fresh synchronized rates and volatility, BOJ guidance and expiration-related flows. Do not interpret stale cash breadth as overnight confirmation."
+        "marketOverview": "Thursday's semiconductor-led cash rally was broad: independent Nasdaq breadth shows more than three advances per decline. The dashboard remains modestly positive, but overnight futures are negative and the prior close cannot establish Friday demand.",
+        "whatChanged": "Score eased from +11 to +10; the ten-year checkpoint remains 4.979%. Reuters confirms AMD and Intel joined Micron in extended-hours weakness. Independent breadth corroborates the prior rally; 2 new curated IDs.",
+        "marketInterpretation": "The breadth evidence makes the prior rally more credible but does not negate earnings spillover. Micron beat analyst estimates yet disappointed elevated investor expectations; weakness in other chip names is observed after hours, not yet a confirmed cash-session reversal. The expected BOJ hike is not a fresh surprise.",
+        "threeDayPath": "Friday tests semiconductor spillover, BOJ communication, sentiment and quarterly expiration plus index-rebalance flows. Monday tests whether demand persists after mechanical flows unwind. Tuesday consumer confidence and thinner holiday liquidity could amplify moves.",
+        "bullCase": "Micron stabilizes, SOX retains leadership and cash breadth remains broad while yields ease toward 4.95%. This would support a durable recovery rather than a transient positioning rebound.",
+        "bearCase": "Extended-hours chip weakness spreads into cash trading, breadth narrows and yields rise above 5.05%. Elevated oil and restrictive policy could compound valuation pressure.",
+        "watchNext": "Monitor MU, AMD and Intel cash reaction, SOX relative strength, synchronized rates and volatility, BOJ communication and expiration flows. Distinguish mechanical index flows from sustained demand."
       }
     }
   ]
