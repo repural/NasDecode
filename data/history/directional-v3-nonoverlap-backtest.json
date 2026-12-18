@@ -4,7 +4,7 @@
   "engineVersion": "directional-engine-v3.0",
   "specSha256": "cf7ede6ff6312720f2b31d0c9a557c484039bb533fa7e04c3a078cc5583157c3",
   "holdoutStart": "2026-07-01",
-  "through": "2026-12-16",
+  "through": "2026-12-17",
   "assumptions": [
     "Completed T-close signal; enter T+1 SOXL open; exit T+5 SOXL close.",
     "SetupResults: five-session lock per category (independent setup studies).",
@@ -16,7 +16,7 @@
     "Missing entry or exit price excludes that signal without assuming a price."
   ],
   "skippedSignals": {
-    "not_mature": 4,
+    "not_mature": 5,
     "missing_entry_or_exit": 0,
     "overlap": 95
   },
@@ -37,8 +37,8 @@
       "missing_entry_or_exit": 0
     },
     "neutral_other": {
-      "overlap": 28,
-      "not_mature": 4,
+      "overlap": 32,
+      "not_mature": 0,
       "missing_entry_or_exit": 0
     }
   },
@@ -80,12 +80,12 @@
       "worstDrawdownPct": -24.4979
     },
     "neutral_other": {
-      "n": 15,
-      "meanPct": -9.413,
-      "medianPct": -13.817,
-      "positivePct": 26.7,
-      "drawdownObserved": 15,
-      "meanMaxDrawdownPct": -23.134,
+      "n": 16,
+      "meanPct": -6.122,
+      "medianPct": -13.086,
+      "positivePct": 31.2,
+      "drawdownObserved": 16,
+      "meanMaxDrawdownPct": -21.96,
       "worstDrawdownPct": -50.3729
     }
   },
@@ -658,6 +658,16 @@
         "exitClose": 36.05,
         "returnPct": -15.771,
         "maxIntratradeDrawdownPct": -26.1682
+      },
+      {
+        "signalDate": "2026-12-10",
+        "setup": "neutral_other",
+        "entryDate": "2026-12-11",
+        "exitDate": "2026-12-17",
+        "entryOpen": 31.486,
+        "exitClose": 45.1,
+        "returnPct": 43.2383,
+        "maxIntratradeDrawdownPct": -4.3384
       }
     ]
   }
