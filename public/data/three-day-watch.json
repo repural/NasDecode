@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-19T10:52:21.130Z",
+  "updated": "2026-12-19T11:28:00.000Z",
   "horizon": [
     "2026-12-21",
     "2026-12-22",
@@ -16,7 +16,7 @@
   "entries": [
     {
       "date": "2026-12-19",
-      "timeET": "05:52",
+      "timeET": "06:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
@@ -140,9 +140,33 @@
           "metric": "Nasdaq Score",
           "value": -5,
           "unit": "score /100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-19 05:28 ET",
-          "quality": "Weekend dashboard reading based on prior-session data"
+          "sourceTime": "2026-12-19 06:00 ET",
+          "quality": "Weekend dashboard; prior-session inputs",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
+        },
+        {
+          "metric": "Fed January hike probability",
+          "value": 85,
+          "unit": "percent probability",
+          "sourceTime": "2026-12-18 Friday report; exact quote time unavailable",
+          "quality": "Reported market-implied estimate, not live or actual policy",
+          "source": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts/card/treasury-yields-take-a-pause-after-pop-higher-D1NamjHWXLa712I18lxJ"
+        },
+        {
+          "metric": "WTI",
+          "value": null,
+          "unit": "USD/barrel",
+          "sourceTime": "2026-12-18 16:41 ET market wrap",
+          "quality": "Crude mixed; synchronized settlement unavailable",
+          "source": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+        },
+        {
+          "metric": "Brent",
+          "value": null,
+          "unit": "USD/barrel",
+          "sourceTime": "2026-12-18 16:41 ET market wrap",
+          "quality": "Crude mixed; synchronized settlement unavailable",
+          "source": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
         }
       ],
       "conditions": {
@@ -158,7 +182,7 @@
         },
         {
           "date": "2026-12-22",
-          "event": "08:30 ET Philadelphia Fed nonmanufacturing survey. 10:00 ET Consumer Confidence and Richmond Fed manufacturing survey.",
+          "event": "08:30 ET Philadelphia Fed nonmanufacturing survey. 10:00 ET Consumer Confidence and Richmond Fed manufacturing survey. Paychex before open; KB Home after close (company-confirmed dates per StockTitan).",
           "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
         },
         {
@@ -168,8 +192,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-19 05:52 ET",
-        "repositorySnapshotUpdated": "2026-12-19 05:28 ET",
+        "assessmentTime": "2026-12-19 06:28 ET",
+        "repositorySnapshotUpdated": "2026-12-19 06:00 ET",
         "openWatchUpdated": "2026-12-19T00:20:56+00:00",
         "curatedEvents": [
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -416,18 +440,20 @@
           "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm",
           "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026",
           "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36",
-          "https://www.conference-board.org/topics/consumer-confidence/index.cfm"
+          "https://www.conference-board.org/topics/consumer-confidence/index.cfm",
+          "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts/card/treasury-yields-take-a-pause-after-pop-higher-D1NamjHWXLa712I18lxJ",
+          "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
         ],
-        "dataQuality": "Saturday assessment using Friday closing and daily data. Weekend dashboard readings carry prior-session data. No synchronized oil quote or live Fed probability was verified."
+        "dataQuality": "Weekend assessment, Friday cash close and daily yields carried forward; 06:00 ET repository checkpoint is 28 minutes old. Oil settlement missing; Fed probability is a dated reported estimate, not live."
       },
       "editorial": {
         "marketOverview": "Friday’s rally was broad, with all 11 S&P 500 sectors higher and the Nasdaq Composite up 1.92%. SOX gained only 0.14% and Micron fell 6.2%. VIX ended at 17.39.",
-        "whatChanged": "Bias remains neutral and cautious. The manual review confirmed Friday’s closing breadth and VIX with Reuters, and verified this week’s release times against official calendars. No new catalyst was verified that changes the outlook.",
-        "marketInterpretation": "Friday’s gains and falling volatility favor follow-through, while weak semiconductor participation and a 10-year yield near 5% limit conviction. Options expiration boosted Friday volume, so Monday’s breadth and SOX relative performance carry more weight.",
-        "threeDayPath": "Monday tests whether Friday’s gains hold after expiration. Tuesday’s Consumer Confidence and regional surveys update the growth picture. Wednesday’s 08:30 ET PCE, GDP and durable goods are the main rates catalyst.",
+        "whatChanged": "The 06:00 ET dashboard score remains -5. No new Open Watch IDs. Fresh review corroborates Friday's rebound and adds a dated January hike probability estimate and confirmed Tuesday earnings timing; neither changes the directional view.",
+        "marketInterpretation": "Friday’s gains and falling volatility favor follow-through, while weak semiconductor participation and a 10-year yield near 5% limit conviction. Options expiration boosted Friday volume, so Monday’s breadth and SOX relative performance carry more weight. A Friday report put January hike odds at 85%, an expectation rather than an outcome; thin holiday liquidity may amplify reactions.",
+        "threeDayPath": "Monday tests whether Friday’s gains hold after expiration. Tuesday’s Consumer Confidence and regional surveys update the growth picture. Wednesday’s 08:30 ET PCE, GDP and durable goods are the main rates catalyst. Tuesday Paychex and KB Home provide additional labor and housing demand clues, but Wednesday inflation remains the dominant scheduled risk.",
         "bullCase": "SOX outperformance, positive breadth and easing yields would support a bullish upgrade. Softer core PCE could help if yields also fall.",
         "bearCase": "Fresh semiconductor weakness and narrowing breadth would make the rebound more vulnerable. Hotter core PCE and a move above 5% in the 10-year yield would add pressure.",
-        "watchNext": "Compare SOX with QQQ after Monday’s open and track breadth, VXN and the 10-year yield. On Wednesday, compare core PCE with the 0.2% monthly and 3.3% annual forecasts and watch the Treasury reaction."
+        "watchNext": "Compare SOX with QQQ after Monday’s open and track breadth, VXN and the 10-year yield. On Wednesday, compare core PCE with the 0.2% monthly and 3.3% annual forecasts and watch the Treasury reaction. Monitor oil reopening and whether rate expectations reprice from Friday's reported baseline."
       }
     }
   ]
