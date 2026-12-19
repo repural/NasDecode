@@ -196372,7 +196372,7 @@
     },
     "2026-12-18": {
       "schemaVersion": 4,
-      "timestampET": "2026-12-18T20:29:01.181729-05:00",
+      "timestampET": "2026-12-18T21:29:05.735365-05:00",
       "market": {
         ".IXIC": {
           "last": 24888.179,
@@ -197090,15 +197090,15 @@
       },
       "consolidationRisk": {
         "version": 4,
-        "score": 47,
+        "score": 46,
         "level": "Moderate",
         "horizon": "1–3 sessions",
         "coverageWeight": 100,
         "historyDays": 127,
-        "structuralFloor": 35,
+        "structuralFloor": 34,
         "components": {
-          "Structural extension": 53,
-          "Structural floor": 35,
+          "Structural extension": 52,
+          "Structural floor": 34,
           "Confirmation risk": 19,
           "Intraday rejection": 0,
           "Breadth divergence": 0,
@@ -197107,16 +197107,16 @@
           "Event risk": 0
         },
         "structuralComponents": {
-          "QQQ vs 20DMA": 76,
+          "QQQ vs 20DMA": 71,
           "QQQ RSI14": 0,
           "QQQ 3D/5D acceleration": 98,
-          "QQQ high × extension": 38,
+          "QQQ high × extension": 36,
           "SOXX vs 20DMA": 100,
           "SOXX RSI14": 0,
           "SOXX high × extension": 49
         },
         "technicalContext": {
-          "qqqMa20DistancePct": 4.83,
+          "qqqMa20DistancePct": 4.56,
           "qqqRsi14": 56.2,
           "qqqDistanceFrom20dHighPct": 0.0,
           "soxxMa20DistancePct": 9.96,
@@ -197126,10 +197126,10 @@
         "intradayGivebackPp": 0.0,
         "dominantDrivers": [
           "Leadership divergence 75",
-          "Structural extension 53",
+          "Structural extension 52",
           "Confirmation risk 19"
         ],
-        "explanation": "1–3 session fade/consolidation risk is moderate (47/100). Structural extension creates a 35/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 53, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
+        "explanation": "1–3 session fade/consolidation risk is moderate (46/100). Structural extension creates a 34/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 52, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
         "note": "Higher means the current move is more vulnerable to a fade or sideways reset; it is not a bearish-direction forecast."
       },
       "opportunityScore": {
@@ -197141,16 +197141,16 @@
         "type": "Selective / mixed",
         "components": {
           "Directional edge": 39,
-          "Entry quality": 59,
+          "Entry quality": 60,
           "Recovery confirmation": 61,
           "Macro timing": 42,
           "Catalyst asymmetry": 50
         },
         "entryQualityComponents": {
-          "QQQ vs 20DMA": 17,
+          "QQQ vs 20DMA": 20,
           "QQQ RSI14": 98,
           "QQQ 5D return": 24,
-          "QQQ high × extension": 62,
+          "QQQ high × extension": 64,
           "SOXX structural extension": 50,
           "QQQ ATR14 regime": 86
         },
@@ -197161,17 +197161,17 @@
           "atr14Vs50": 1.02,
           "regimeScore": 86
         },
-        "consolidationRiskContext": 47,
+        "consolidationRiskContext": 46,
         "gates": [],
         "strongestDrivers": [
           "Recovery confirmation 61",
-          "Entry quality 59"
+          "Entry quality 60"
         ],
         "weakestDrivers": [
           "Directional edge 39",
           "Macro timing 42"
         ],
-        "explanation": "Long-entry quality is selective (52/100; Selective / mixed). Raw weighted score 52/100. Strongest inputs: Recovery confirmation 61, Entry quality 59. Weakest: Directional edge 39, Macro timing 42.",
+        "explanation": "Long-entry quality is selective (52/100; Selective / mixed). Raw weighted score 52/100. Strongest inputs: Recovery confirmation 61, Entry quality 60. Weakest: Directional edge 39, Macro timing 42.",
         "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
       },
       "confirmationLayer": {
@@ -197259,6 +197259,14 @@
               "regimeMultiplier": 1.15
             },
             {
+              "factor": "Market breadth",
+              "bucket": "Breadth",
+              "strength": 1.0,
+              "effectiveWeight": 4.0,
+              "freshnessWeight": 1.0,
+              "regimeMultiplier": 1.0
+            },
+            {
               "factor": "Fed expectations",
               "bucket": "Rates / Macro",
               "strength": -0.668,
@@ -197283,12 +197291,12 @@
               "regimeMultiplier": 1.2
             },
             {
-              "factor": "Market breadth",
-              "bucket": "Breadth",
-              "strength": 1.0,
-              "effectiveWeight": 4.0,
-              "freshnessWeight": 1.0,
-              "regimeMultiplier": 1.0
+              "factor": "Mega-cap leadership",
+              "bucket": "Leadership",
+              "strength": 0.672,
+              "effectiveWeight": 2.415,
+              "freshnessWeight": 0.7,
+              "regimeMultiplier": 1.15
             },
             {
               "factor": "10Y Treasury Yield",
@@ -197305,14 +197313,6 @@
               "effectiveWeight": 1.25,
               "freshnessWeight": 1.0,
               "regimeMultiplier": 1.25
-            },
-            {
-              "factor": "Mega-cap leadership",
-              "bucket": "Leadership",
-              "strength": 0.672,
-              "effectiveWeight": 2.415,
-              "freshnessWeight": 0.7,
-              "regimeMultiplier": 1.15
             },
             {
               "factor": "Technology earnings calendar",
@@ -197372,6 +197372,13 @@
               "cap": 9.0
             },
             {
+              "bucket": "Breadth",
+              "strength": 1.0,
+              "weight": 4.0,
+              "uncappedWeight": 4.0,
+              "cap": 6.0
+            },
+            {
               "bucket": "Rates / Macro",
               "strength": -0.551,
               "weight": 9.0,
@@ -197384,13 +197391,6 @@
               "weight": 4.8,
               "uncappedWeight": 4.8,
               "cap": 7.0
-            },
-            {
-              "bucket": "Breadth",
-              "strength": 1.0,
-              "weight": 4.0,
-              "uncappedWeight": 4.0,
-              "cap": 6.0
             },
             {
               "bucket": "Event Risk",
@@ -197409,15 +197409,15 @@
           ],
           "consolidationRisk": {
             "version": 4,
-            "score": 47,
+            "score": 46,
             "level": "Moderate",
             "horizon": "1–3 sessions",
             "coverageWeight": 100,
             "historyDays": 127,
-            "structuralFloor": 35,
+            "structuralFloor": 34,
             "components": {
-              "Structural extension": 53,
-              "Structural floor": 35,
+              "Structural extension": 52,
+              "Structural floor": 34,
               "Confirmation risk": 19,
               "Intraday rejection": 0,
               "Breadth divergence": 0,
@@ -197426,16 +197426,16 @@
               "Event risk": 0
             },
             "structuralComponents": {
-              "QQQ vs 20DMA": 76,
+              "QQQ vs 20DMA": 71,
               "QQQ RSI14": 0,
               "QQQ 3D/5D acceleration": 98,
-              "QQQ high × extension": 38,
+              "QQQ high × extension": 36,
               "SOXX vs 20DMA": 100,
               "SOXX RSI14": 0,
               "SOXX high × extension": 49
             },
             "technicalContext": {
-              "qqqMa20DistancePct": 4.83,
+              "qqqMa20DistancePct": 4.56,
               "qqqRsi14": 56.2,
               "qqqDistanceFrom20dHighPct": 0.0,
               "soxxMa20DistancePct": 9.96,
@@ -197445,10 +197445,10 @@
             "intradayGivebackPp": 0.0,
             "dominantDrivers": [
               "Leadership divergence 75",
-              "Structural extension 53",
+              "Structural extension 52",
               "Confirmation risk 19"
             ],
-            "explanation": "1–3 session fade/consolidation risk is moderate (47/100). Structural extension creates a 35/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 53, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
+            "explanation": "1–3 session fade/consolidation risk is moderate (46/100). Structural extension creates a 34/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 52, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
             "note": "Higher means the current move is more vulnerable to a fade or sideways reset; it is not a bearish-direction forecast."
           },
           "opportunityScore": {
@@ -197460,16 +197460,16 @@
             "type": "Selective / mixed",
             "components": {
               "Directional edge": 39,
-              "Entry quality": 59,
+              "Entry quality": 60,
               "Recovery confirmation": 61,
               "Macro timing": 42,
               "Catalyst asymmetry": 50
             },
             "entryQualityComponents": {
-              "QQQ vs 20DMA": 17,
+              "QQQ vs 20DMA": 20,
               "QQQ RSI14": 98,
               "QQQ 5D return": 24,
-              "QQQ high × extension": 62,
+              "QQQ high × extension": 64,
               "SOXX structural extension": 50,
               "QQQ ATR14 regime": 86
             },
@@ -197480,17 +197480,17 @@
               "atr14Vs50": 1.02,
               "regimeScore": 86
             },
-            "consolidationRiskContext": 47,
+            "consolidationRiskContext": 46,
             "gates": [],
             "strongestDrivers": [
               "Recovery confirmation 61",
-              "Entry quality 59"
+              "Entry quality 60"
             ],
             "weakestDrivers": [
               "Directional edge 39",
               "Macro timing 42"
             ],
-            "explanation": "Long-entry quality is selective (52/100; Selective / mixed). Raw weighted score 52/100. Strongest inputs: Recovery confirmation 61, Entry quality 59. Weakest: Directional edge 39, Macro timing 42.",
+            "explanation": "Long-entry quality is selective (52/100; Selective / mixed). Raw weighted score 52/100. Strongest inputs: Recovery confirmation 61, Entry quality 60. Weakest: Directional edge 39, Macro timing 42.",
             "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
           },
           "confirmationLayer": {
@@ -197558,7 +197558,7 @@
             "status": "inactive",
             "mode": null,
             "summary": "No persistent divergence between the macro impulse and live market response.",
-            "observedAt": "2026-12-18T20:32:43.789015-05:00",
+            "observedAt": "2026-12-18T21:32:44.287998-05:00",
             "candidateMode": null,
             "candidateSince": null,
             "persistenceMinutes": 0.0,
@@ -197670,7 +197670,7 @@
             "volatilityLeverageRisk": {
               "score": 66,
               "components": {
-                "Consolidation safety": 53,
+                "Consolidation safety": 54,
                 "VXN condition": 50,
                 "VXN daily change": 100,
                 "SOXL ATR regime": 78
@@ -197794,8 +197794,8 @@
             "return1d": 1.574791351383742,
             "return3d": 8.199128533350365,
             "return5d": 5.827622273912292,
-            "ma20Distance": 4.825,
-            "ma50Distance": -0.239,
+            "ma20Distance": 4.559,
+            "ma50Distance": -0.034,
             "rsi14": 56.248731397311815,
             "streak": 3
           },
@@ -198307,6 +198307,12 @@
           "trend": "Deteriorating ↓",
           "latest": "Previous regular-session close · SOX +0.14% | Nasdaq +1.92% | SOX vs Nasdaq -1.78 pp | SOXX vs Nasdaq -1.95 pp | SMH vs Nasdaq -1.42 pp"
         },
+        "Market breadth": {
+          "signal": "positive",
+          "currentImpact": "Very High",
+          "trend": "Improving ↑",
+          "latest": "Previous close · Nasdaq-100 breadth: 84/101 advancing (83%) · 17 declining · 0 flat"
+        },
         "Fed expectations": {
           "signal": "negative",
           "currentImpact": "High",
@@ -198325,11 +198331,11 @@
           "trend": "Stable →",
           "latest": "VXN 23.53 (-13.21%) | VIX 17.39 (-14.67%)"
         },
-        "Market breadth": {
+        "Mega-cap leadership": {
           "signal": "positive",
-          "currentImpact": "Very High",
+          "currentImpact": "High",
           "trend": "Improving ↑",
-          "latest": "Previous close · Nasdaq-100 breadth: 84/101 advancing (83%) · 17 declining · 0 flat"
+          "latest": "Previous regular-session close · 7-stock basket +2.41% | 7/7 positive | QQQ +1.57% | relative +0.84 pp"
         },
         "10Y Treasury Yield": {
           "signal": "negative",
@@ -198342,12 +198348,6 @@
           "currentImpact": "Low",
           "trend": "Stable →",
           "latest": "Brent $90.02 (+0.00%) | WTI $81.60 (+0.11%)"
-        },
-        "Mega-cap leadership": {
-          "signal": "positive",
-          "currentImpact": "High",
-          "trend": "Improving ↑",
-          "latest": "Previous regular-session close · 7-stock basket +2.41% | 7/7 positive | QQQ +1.57% | relative +0.84 pp"
         },
         "Technology earnings calendar": {
           "signal": "mixed",
@@ -198401,15 +198401,15 @@
         },
         "consolidationRisk": {
           "version": 4,
-          "score": 47,
+          "score": 46,
           "level": "Moderate",
           "horizon": "1–3 sessions",
           "coverageWeight": 100,
           "historyDays": 127,
-          "structuralFloor": 35,
+          "structuralFloor": 34,
           "components": {
-            "Structural extension": 53,
-            "Structural floor": 35,
+            "Structural extension": 52,
+            "Structural floor": 34,
             "Confirmation risk": 19,
             "Intraday rejection": 0,
             "Breadth divergence": 0,
@@ -198418,16 +198418,16 @@
             "Event risk": 0
           },
           "structuralComponents": {
-            "QQQ vs 20DMA": 76,
+            "QQQ vs 20DMA": 71,
             "QQQ RSI14": 0,
             "QQQ 3D/5D acceleration": 98,
-            "QQQ high × extension": 38,
+            "QQQ high × extension": 36,
             "SOXX vs 20DMA": 100,
             "SOXX RSI14": 0,
             "SOXX high × extension": 49
           },
           "technicalContext": {
-            "qqqMa20DistancePct": 4.83,
+            "qqqMa20DistancePct": 4.56,
             "qqqRsi14": 56.2,
             "qqqDistanceFrom20dHighPct": 0.0,
             "soxxMa20DistancePct": 9.96,
@@ -198437,10 +198437,10 @@
           "intradayGivebackPp": 0.0,
           "dominantDrivers": [
             "Leadership divergence 75",
-            "Structural extension 53",
+            "Structural extension 52",
             "Confirmation risk 19"
           ],
-          "explanation": "1–3 session fade/consolidation risk is moderate (47/100). Structural extension creates a 35/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 53, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
+          "explanation": "1–3 session fade/consolidation risk is moderate (46/100). Structural extension creates a 34/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 52, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
           "note": "Higher means the current move is more vulnerable to a fade or sideways reset; it is not a bearish-direction forecast."
         },
         "opportunityScore": {
@@ -198452,16 +198452,16 @@
           "type": "Selective / mixed",
           "components": {
             "Directional edge": 39,
-            "Entry quality": 59,
+            "Entry quality": 60,
             "Recovery confirmation": 61,
             "Macro timing": 42,
             "Catalyst asymmetry": 50
           },
           "entryQualityComponents": {
-            "QQQ vs 20DMA": 17,
+            "QQQ vs 20DMA": 20,
             "QQQ RSI14": 98,
             "QQQ 5D return": 24,
-            "QQQ high × extension": 62,
+            "QQQ high × extension": 64,
             "SOXX structural extension": 50,
             "QQQ ATR14 regime": 86
           },
@@ -198472,17 +198472,17 @@
             "atr14Vs50": 1.02,
             "regimeScore": 86
           },
-          "consolidationRiskContext": 47,
+          "consolidationRiskContext": 46,
           "gates": [],
           "strongestDrivers": [
             "Recovery confirmation 61",
-            "Entry quality 59"
+            "Entry quality 60"
           ],
           "weakestDrivers": [
             "Directional edge 39",
             "Macro timing 42"
           ],
-          "explanation": "Long-entry quality is selective (52/100; Selective / mixed). Raw weighted score 52/100. Strongest inputs: Recovery confirmation 61, Entry quality 59. Weakest: Directional edge 39, Macro timing 42.",
+          "explanation": "Long-entry quality is selective (52/100; Selective / mixed). Raw weighted score 52/100. Strongest inputs: Recovery confirmation 61, Entry quality 60. Weakest: Directional edge 39, Macro timing 42.",
           "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
         },
         "confirmationLayer": {
@@ -198594,7 +198594,7 @@
           "status": "inactive",
           "mode": null,
           "summary": "No persistent divergence between the macro impulse and live market response.",
-          "observedAt": "2026-12-18T20:32:43.789015-05:00",
+          "observedAt": "2026-12-18T21:32:44.287998-05:00",
           "candidateMode": null,
           "candidateSince": null,
           "persistenceMinutes": 0.0,
@@ -198706,7 +198706,7 @@
           "volatilityLeverageRisk": {
             "score": 66,
             "components": {
-              "Consolidation safety": 53,
+              "Consolidation safety": 54,
               "VXN condition": 50,
               "VXN daily change": 100,
               "SOXL ATR regime": 78
@@ -198776,7 +198776,7 @@
         "status": "inactive",
         "mode": null,
         "summary": "No persistent divergence between the macro impulse and live market response.",
-        "observedAt": "2026-12-18T20:32:43.789015-05:00",
+        "observedAt": "2026-12-18T21:32:44.287998-05:00",
         "candidateMode": null,
         "candidateSince": null,
         "persistenceMinutes": 0.0,
@@ -198888,7 +198888,7 @@
         "volatilityLeverageRisk": {
           "score": 66,
           "components": {
-            "Consolidation safety": 53,
+            "Consolidation safety": 54,
             "VXN condition": 50,
             "VXN daily change": 100,
             "SOXL ATR regime": 78
