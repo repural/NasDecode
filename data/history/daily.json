@@ -198955,7 +198955,7 @@
     },
     "2026-12-19": {
       "schemaVersion": 4,
-      "timestampET": "2026-12-19T10:28:49.447261-05:00",
+      "timestampET": "2026-12-19T12:28:55.447348-05:00",
       "market": {
         ".IXIC": {
           "last": 24888.179,
@@ -199782,7 +199782,7 @@
             "directionalScoreUnchanged": true
           },
           "broadLeadershipTrigger": false,
-          "accelerationFromOpenPoints": null,
+          "accelerationFromOpenPoints": 0,
           "relativeStrengthPp": {
             "soxVsNasdaqPp": -1.78,
             "soxxVsNasdaqPp": -1.95,
@@ -199811,7 +199811,7 @@
           "marketResponseAttenuationPct": 0.0
         },
         "directionalScoreUnchanged": true,
-        "checkpoint": "+30m",
+        "checkpoint": "intraday",
         "marketResponseApplied": false
       },
       "validation": {
@@ -199830,14 +199830,6 @@
             "effectiveScore": 1.0
           },
           "nasdaqFactorScores": [
-            {
-              "factor": "Semiconductor leadership",
-              "bucket": "Leadership",
-              "strength": 0.0,
-              "effectiveWeight": 0.2,
-              "freshnessWeight": 0.2,
-              "regimeMultiplier": 1.0
-            },
             {
               "factor": "Market breadth",
               "bucket": "Breadth",
@@ -199871,14 +199863,6 @@
               "regimeMultiplier": 1.2
             },
             {
-              "factor": "Mega-cap leadership",
-              "bucket": "Leadership",
-              "strength": 0.0,
-              "effectiveWeight": 0.2,
-              "freshnessWeight": 0.2,
-              "regimeMultiplier": 1.0
-            },
-            {
               "factor": "10Y Treasury Yield",
               "bucket": "Rates / Macro",
               "strength": -0.656,
@@ -199893,6 +199877,22 @@
               "effectiveWeight": 2.4,
               "freshnessWeight": 1.0,
               "regimeMultiplier": 1.2
+            },
+            {
+              "factor": "Semiconductor leadership",
+              "bucket": "Leadership",
+              "strength": 0.0,
+              "effectiveWeight": 0.2,
+              "freshnessWeight": 0.2,
+              "regimeMultiplier": 1.0
+            },
+            {
+              "factor": "Mega-cap leadership",
+              "bucket": "Leadership",
+              "strength": 0.0,
+              "effectiveWeight": 0.2,
+              "freshnessWeight": 0.2,
+              "regimeMultiplier": 1.0
             },
             {
               "factor": "Oil (WTI / Brent)",
@@ -199945,13 +199945,6 @@
           ],
           "nasdaqBucketScores": [
             {
-              "bucket": "Leadership",
-              "strength": -0.714,
-              "weight": 1.4,
-              "uncappedWeight": 1.4,
-              "cap": 9.0
-            },
-            {
               "bucket": "Breadth",
               "strength": 1.0,
               "weight": 4.0,
@@ -199971,6 +199964,13 @@
               "weight": 4.92,
               "uncappedWeight": 4.92,
               "cap": 7.0
+            },
+            {
+              "bucket": "Leadership",
+              "strength": -0.714,
+              "weight": 1.4,
+              "uncappedWeight": 1.4,
+              "cap": 9.0
             },
             {
               "bucket": "Event Risk",
@@ -200101,7 +200101,7 @@
                 "directionalScoreUnchanged": true
               },
               "broadLeadershipTrigger": false,
-              "accelerationFromOpenPoints": null,
+              "accelerationFromOpenPoints": 0,
               "relativeStrengthPp": {
                 "soxVsNasdaqPp": -1.78,
                 "soxxVsNasdaqPp": -1.95,
@@ -200130,7 +200130,7 @@
               "marketResponseAttenuationPct": 0.0
             },
             "directionalScoreUnchanged": true,
-            "checkpoint": "+30m",
+            "checkpoint": "intraday",
             "marketResponseApplied": false
           },
           "marketResponse": {
@@ -200138,7 +200138,7 @@
             "status": "inactive",
             "mode": null,
             "summary": "No persistent divergence between the macro impulse and live market response.",
-            "observedAt": "2026-12-19T10:32:20.303759-05:00",
+            "observedAt": "2026-12-19T12:32:29.347025-05:00",
             "candidateMode": null,
             "candidateSince": null,
             "persistenceMinutes": 0.0,
@@ -200880,12 +200880,6 @@
         }
       },
       "factors": {
-        "Semiconductor leadership": {
-          "signal": "mixed",
-          "currentImpact": "Low",
-          "trend": "Stable →",
-          "latest": "Awaiting live SOX/Nasdaq quotes"
-        },
         "Market breadth": {
           "signal": "positive",
           "currentImpact": "Very High",
@@ -200910,12 +200904,6 @@
           "trend": "Stable →",
           "latest": "VXN 23.53 (-13.21%) | VIX 17.39 (-14.67%)"
         },
-        "Mega-cap leadership": {
-          "signal": "mixed",
-          "currentImpact": "Low",
-          "trend": "Stable →",
-          "latest": "Awaiting live mega-cap quotes"
-        },
         "10Y Treasury Yield": {
           "signal": "negative",
           "currentImpact": "Medium",
@@ -200927,6 +200915,18 @@
           "currentImpact": "Medium",
           "trend": "Improving ↑",
           "latest": "Equity P/C 0.52 | 5D avg 0.62 | ↓ call-heavy | Index 0.86 | Total 0.74"
+        },
+        "Semiconductor leadership": {
+          "signal": "mixed",
+          "currentImpact": "Low",
+          "trend": "Stable →",
+          "latest": "Awaiting live SOX/Nasdaq quotes"
+        },
+        "Mega-cap leadership": {
+          "signal": "mixed",
+          "currentImpact": "Low",
+          "trend": "Stable →",
+          "latest": "Awaiting live mega-cap quotes"
         },
         "Oil (WTI / Brent)": {
           "signal": "mixed",
@@ -200970,7 +200970,7 @@
         "status": "inactive",
         "mode": null,
         "summary": "No persistent divergence between the macro impulse and live market response.",
-        "observedAt": "2026-12-19T10:32:20.303759-05:00",
+        "observedAt": "2026-12-19T12:32:29.347025-05:00",
         "candidateMode": null,
         "candidateSince": null,
         "persistenceMinutes": 0.0,
