@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-19T20:28:00.000Z",
+  "updated": "2026-12-19T22:28:00.000Z",
   "horizon": [
     "2026-12-21",
     "2026-12-22",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2026-12-19",
-      "timeET": "15:28",
+      "timeET": "17:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Friday’s broad rebound remains unconfirmed by chip leadership. The dashboard score improved to neutral; Wednesday inflation and GDP dominate the holiday-shortened horizon.",
+      "summary": "Friday's broad rebound remains only partially confirmed by chips; weekend indicators are unchanged and Wednesday inflation remains the main test.",
       "bullish": [
         "Nasdaq Composite +1.92% and QQQ +1.57% Friday. Advancers led decliners 1.69 to 1 on Nasdaq.",
         "VIX closed at 17.39 after its third consecutive daily decline."
@@ -117,7 +117,7 @@
           "value": 23.53,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-19 12:28 ET",
+          "sourceTime": "2026-12-19 15:28 ET",
           "quality": "Weekend repository checkpoint; prior-session inputs, underlying quote timestamp unavailable"
         },
         {
@@ -180,7 +180,7 @@
           "metric": "Nasdaq Score",
           "value": 0,
           "unit": "score /100",
-          "sourceTime": "2026-12-19 12:28 ET",
+          "sourceTime": "2026-12-19 15:28 ET",
           "quality": "Weekend repository checkpoint; prior-session inputs, underlying quote timestamp unavailable",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
         },
@@ -188,7 +188,7 @@
           "metric": "10Y repository",
           "value": 4.985,
           "unit": "percent yield",
-          "sourceTime": "2026-12-19 12:28 ET",
+          "sourceTime": "2026-12-19 15:28 ET",
           "quality": "Weekend repository checkpoint; prior-session inputs, underlying quote timestamp unavailable",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
         },
@@ -215,6 +215,46 @@
           "sourceTime": "2026-12-18 cash close",
           "quality": "AP weekly close report; historical",
           "source": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+        },
+        {
+          "metric": "WTI front-month futures",
+          "value": 80.89,
+          "unit": "USD/barrel",
+          "source": "https://www.marketscreener.com/news/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-ce7850ddd088f026",
+          "sourceTime": "2026-12-18 04:50 ET report",
+          "quality": "Historical morning reference, not settlement or live"
+        },
+        {
+          "metric": "Brent front-month futures",
+          "value": 89.07,
+          "unit": "USD/barrel",
+          "source": "https://www.marketscreener.com/news/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-ce7850ddd088f026",
+          "sourceTime": "2026-12-18 04:50 ET report",
+          "quality": "Historical morning reference, not settlement or live"
+        },
+        {
+          "metric": "2Y Tradeweb",
+          "value": 4.795,
+          "unit": "percent yield",
+          "source": "https://www.marketscreener.com/news/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-ce7850ddd088f026",
+          "sourceTime": "2026-12-18 04:50 ET report",
+          "quality": "Historical morning reference, not settlement or live"
+        },
+        {
+          "metric": "10Y Tradeweb",
+          "value": 4.978,
+          "unit": "percent yield",
+          "source": "https://www.marketscreener.com/news/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-ce7850ddd088f026",
+          "sourceTime": "2026-12-18 04:50 ET report",
+          "quality": "Historical morning reference, not settlement or live"
+        },
+        {
+          "metric": "Tradeweb curve",
+          "value": 18.3,
+          "unit": "basis points",
+          "source": "https://www.marketscreener.com/news/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-ce7850ddd088f026",
+          "sourceTime": "2026-12-18 04:50 ET report",
+          "quality": "Historical morning reference, not settlement or live"
         }
       ],
       "conditions": {
@@ -240,8 +280,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-19 15:28 ET",
-        "repositorySnapshotUpdated": "2026-12-19 13:28 ET",
+        "assessmentTime": "2026-12-19 17:28 ET",
+        "repositorySnapshotUpdated": "2026-12-19 15:28 ET",
         "openWatchUpdated": "2026-12-19T00:20:56+00:00",
         "curatedEvents": [
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -461,7 +501,7 @@
         "newCuratedEvents": [],
         "newOpenWatchEvents": [],
         "sourceQuality": "Reuters closing report, official BEA and New York Fed release calendars, Conference Board release notice, and NasDecode prior-session data.",
-        "yieldScaling": "Percent yields; (4.98-4.81)*100=17 bp. Daily par yields separate from repository 2Y quote.",
+        "yieldScaling": "Daily par spread 17 bp; separate Tradeweb morning spread (4.978-4.795)*100=18.3 bp.",
         "marketVsCatalyst": "Observed repository returns separate from conditional catalyst effects.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
@@ -497,19 +537,21 @@
           "https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/",
           "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20261218.pdf#page=1",
           "https://tradingeconomics.com/articles/12182026183700.htm",
-          "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
-          "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/inflation-and-gdp-data-to-kick-off-short-holiday-week-FQabeacoGwwOGXrAZqhy"
+          "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/inflation-and-gdp-data-to-kick-off-short-holiday-week-FQabeacoGwwOGXrAZqhy",
+          "https://www.marketscreener.com/news/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-ce7850ddd088f026",
+          "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar",
+          "https://www.youtube.com/watch?v=Sk8qrxWcPCM"
         ],
-        "dataQuality": "Saturday; no new cash session. Repository checkpoint 120 minutes old; Friday quote timestamps retained. Live Fed odds and synchronized oil settlements unavailable. Fresh AP, Reuters, CME, WSJ and MarketWatch checks corroborate prior readings."
+        "dataQuality": "Weekend; Friday observations retained with original timestamps. Repository checkpoint 120 minutes old. Fresh Reuters/AP, Dow Jones, TD, US Bank and CME corroboration. Live Fed odds and oil settlements unavailable."
       },
       "editorial": {
         "marketOverview": "Friday’s rally was broad, with all 11 S&P 500 sectors higher and the Nasdaq Composite up 1.92%. SOX gained only 0.14% and Micron fell 6.2%. VIX ended at 17.39. AP reports Nasdaq gained 5.5% for the week, a realized return rather than a forecast.",
-        "whatChanged": "Nasdaq Score remains 0; all 213 Open Watch IDs compared with no additions. No new cash session. WSJ independently corroborates Friday's 1.92% Nasdaq gain and Micron's 6.2% decline; CME confirms Wednesday's PCE and GDP releases and light earnings calendar.",
+        "whatChanged": "No new cash session. Nasdaq Score 0; 213 Open Watch IDs compared, 0 new. Fresh Dow Jones morning quotes provide contract-specific oil and rates references, not new market moves. US Bank and TD confirm Wednesday GDP consensus 4.3%; US Bank core PCE consensus 0.2% monthly and 3.3% annually.",
         "marketInterpretation": "Friday’s gains and falling volatility favor follow-through, while weak semiconductor participation and a 10-year yield near 5% limit conviction. Options expiration boosted Friday volume, so Monday’s breadth and SOX relative performance carry more weight. A Friday report put January hike odds at 85%, an expectation rather than an outcome; thin holiday liquidity may amplify reactions. Nasdaq Economic Institute reports oil rose about $5 per barrel over the week, adding inflation sensitivity; this is historical, not a fresh catalyst. The 15.2% SOX rebound over the preceding two sessions puts Friday's relative weakness in context: it may reflect profit-taking rather than a renewed structural decline, pending Monday confirmation. Reuters week-ahead reporting points to roughly two additional quarter-point hikes priced for 2027, not a policy commitment. TD reports 10Y at 4.98% versus 4.89% a week earlier. TD's December 18 review reports November housing starts fell 7.1% and core producer prices rose 0.4%, reinforcing the tension between growth and inflation; neither is a new weekend release. WSJ's December 19 report attributes Friday's rebound partly to improved consumer and AI sentiment, but that is retrospective attribution, not evidence of Monday follow-through.",
         "threeDayPath": "Monday tests whether Friday’s gains hold after expiration. Tuesday’s Consumer Confidence and regional surveys update the growth picture. Wednesday’s 08:30 ET PCE, GDP and durable goods are the main rates catalyst. Tuesday Paychex and KB Home provide additional labor and housing demand clues, but Wednesday inflation remains the dominant scheduled risk. TD's December 18 calendar forecasts consumer confidence at 101.8 versus 103.3 and durable goods orders down 0.5% monthly; these are expectations, not outcomes. Tuesday's 20-year auction may affect duration-sensitive stocks; Wednesday inventories may affect oil after the inflation release. These are conditional impacts, not observed reactions.",
         "bullCase": "SOX outperformance, positive breadth and easing yields would support a bullish upgrade. Softer core PCE could help if yields also fall.",
         "bearCase": "Fresh semiconductor weakness and narrowing breadth would make the rebound more vulnerable. Hotter core PCE and a move above 5% in the 10-year yield would add pressure.",
-        "watchNext": "Compare SOX with QQQ after Monday’s open and track breadth, VXN and the 10-year yield. On Wednesday, compare core PCE with the 0.2% monthly and 3.3% annual forecasts and watch the Treasury reaction. Monitor oil reopening and whether rate expectations reprice from Friday's reported baseline. Friday morning oil references were approximately $81 WTI and $89 Brent; compare with reopening rather than treating them as settlement prices. Compare GDP with the 4.3% annualized consensus; distinguish a growth surprise from an inflation-driven yield rise."
+        "watchNext": "Compare SOX with QQQ after Monday’s open and track breadth, VXN and the 10-year yield. On Wednesday, compare core PCE with the 0.2% monthly and 3.3% annual forecasts and watch the Treasury reaction. Monitor oil reopening and whether rate expectations reprice from Friday's reported baseline. Friday morning oil references were approximately $81 WTI and $89 Brent; compare with reopening rather than treating them as settlement prices. Compare GDP with the 4.3% annualized consensus; distinguish a growth surprise from an inflation-driven yield rise. Dow Jones reported Friday morning front-month WTI $80.89 and Brent $89.07; these are not settlements. US Bank's own core PCE forecast of 0.3% monthly exceeds its cited 0.2% consensus, illustrating upside risk rather than an actual surprise."
       }
     }
   ]
