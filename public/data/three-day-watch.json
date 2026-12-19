@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-19T11:28:00.000Z",
+  "updated": "2026-12-19T13:28:00.000Z",
   "horizon": [
     "2026-12-21",
     "2026-12-22",
@@ -16,7 +16,7 @@
   "entries": [
     {
       "date": "2026-12-19",
-      "timeET": "06:28",
+      "timeET": "08:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
@@ -140,7 +140,7 @@
           "metric": "Nasdaq Score",
           "value": -5,
           "unit": "score /100",
-          "sourceTime": "2026-12-19 06:00 ET",
+          "sourceTime": "2026-12-19 06:28 ET",
           "quality": "Weekend dashboard; prior-session inputs",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
         },
@@ -154,19 +154,27 @@
         },
         {
           "metric": "WTI",
-          "value": null,
+          "value": 81,
           "unit": "USD/barrel",
-          "sourceTime": "2026-12-18 16:41 ET market wrap",
-          "quality": "Crude mixed; synchronized settlement unavailable",
-          "source": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+          "sourceTime": "2026-12-18 09:25 ET",
+          "quality": "Approximate Friday morning spot quote, not settlement or live",
+          "source": "https://www.nasdaq.com/articles/glancing-back-busy-week-market-data"
         },
         {
           "metric": "Brent",
-          "value": null,
+          "value": 89,
           "unit": "USD/barrel",
-          "sourceTime": "2026-12-18 16:41 ET market wrap",
-          "quality": "Crude mixed; synchronized settlement unavailable",
-          "source": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+          "sourceTime": "2026-12-18 09:25 ET",
+          "quality": "Approximate Friday morning spot quote, not settlement or live",
+          "source": "https://www.nasdaq.com/articles/glancing-back-busy-week-market-data"
+        },
+        {
+          "metric": "Oil weekly change (US and international)",
+          "value": 5,
+          "unit": "USD/barrel",
+          "source": "https://www.nasdaq.com/economic-institute/chartstopper-121826",
+          "sourceTime": "2026-12-18 report",
+          "quality": "Approximate weekly change, not live"
         }
       ],
       "conditions": {
@@ -192,8 +200,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-19 06:28 ET",
-        "repositorySnapshotUpdated": "2026-12-19 06:00 ET",
+        "assessmentTime": "2026-12-19 08:28 ET",
+        "repositorySnapshotUpdated": "2026-12-19 06:28 ET",
         "openWatchUpdated": "2026-12-19T00:20:56+00:00",
         "curatedEvents": [
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -442,18 +450,21 @@
           "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36",
           "https://www.conference-board.org/topics/consumer-confidence/index.cfm",
           "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts/card/treasury-yields-take-a-pause-after-pop-higher-D1NamjHWXLa712I18lxJ",
-          "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+          "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026",
+          "https://www.nasdaq.com/articles/glancing-back-busy-week-market-data",
+          "https://www.nasdaq.com/economic-institute/chartstopper-121826",
+          "https://www.cmegroup.com/videos/2026/12/18/pce-inflation-at-3-3-and-q3-gdp-headline-a-holiday-week-12-18-.html"
         ],
-        "dataQuality": "Weekend assessment, Friday cash close and daily yields carried forward; 06:00 ET repository checkpoint is 28 minutes old. Oil settlement missing; Fed probability is a dated reported estimate, not live."
+        "dataQuality": "Weekend: Friday market observations carried forward; dashboard checkpoint 2026-12-19 06:28 ET. Oil spot estimates are Friday morning, settlement unavailable. Fed odds dated, not live. Calendar carried forward and PCE/GDP/earnings corroborated by CME."
       },
       "editorial": {
         "marketOverview": "Friday’s rally was broad, with all 11 S&P 500 sectors higher and the Nasdaq Composite up 1.92%. SOX gained only 0.14% and Micron fell 6.2%. VIX ended at 17.39.",
-        "whatChanged": "The 06:00 ET dashboard score remains -5. No new Open Watch IDs. Fresh review corroborates Friday's rebound and adds a dated January hike probability estimate and confirmed Tuesday earnings timing; neither changes the directional view.",
-        "marketInterpretation": "Friday’s gains and falling volatility favor follow-through, while weak semiconductor participation and a 10-year yield near 5% limit conviction. Options expiration boosted Friday volume, so Monday’s breadth and SOX relative performance carry more weight. A Friday report put January hike odds at 85%, an expectation rather than an outcome; thin holiday liquidity may amplify reactions.",
+        "whatChanged": "Dashboard score -5; no new Open Watch IDs among 213 events. Friday morning oil estimates and weekly oil increase provide additional context, not a new weekend price move. Reuters and CME corroborate the existing macro outlook.",
+        "marketInterpretation": "Friday’s gains and falling volatility favor follow-through, while weak semiconductor participation and a 10-year yield near 5% limit conviction. Options expiration boosted Friday volume, so Monday’s breadth and SOX relative performance carry more weight. A Friday report put January hike odds at 85%, an expectation rather than an outcome; thin holiday liquidity may amplify reactions. Nasdaq Economic Institute reports oil rose about $5 per barrel over the week, adding inflation sensitivity; this is historical, not a fresh catalyst.",
         "threeDayPath": "Monday tests whether Friday’s gains hold after expiration. Tuesday’s Consumer Confidence and regional surveys update the growth picture. Wednesday’s 08:30 ET PCE, GDP and durable goods are the main rates catalyst. Tuesday Paychex and KB Home provide additional labor and housing demand clues, but Wednesday inflation remains the dominant scheduled risk.",
         "bullCase": "SOX outperformance, positive breadth and easing yields would support a bullish upgrade. Softer core PCE could help if yields also fall.",
         "bearCase": "Fresh semiconductor weakness and narrowing breadth would make the rebound more vulnerable. Hotter core PCE and a move above 5% in the 10-year yield would add pressure.",
-        "watchNext": "Compare SOX with QQQ after Monday’s open and track breadth, VXN and the 10-year yield. On Wednesday, compare core PCE with the 0.2% monthly and 3.3% annual forecasts and watch the Treasury reaction. Monitor oil reopening and whether rate expectations reprice from Friday's reported baseline."
+        "watchNext": "Compare SOX with QQQ after Monday’s open and track breadth, VXN and the 10-year yield. On Wednesday, compare core PCE with the 0.2% monthly and 3.3% annual forecasts and watch the Treasury reaction. Monitor oil reopening and whether rate expectations reprice from Friday's reported baseline. Friday morning oil references were approximately $81 WTI and $89 Brent; compare with reopening rather than treating them as settlement prices."
       }
     }
   ]
