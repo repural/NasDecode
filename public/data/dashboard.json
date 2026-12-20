@@ -1,5 +1,5 @@
 {
-  "updatedET": "Dec 20, 2026 · 16:28 ET",
+  "updatedET": "Dec 20, 2026 · 17:29 ET",
   "nextUpdateET": "09:30 / 10:30 ET on trading weekdays",
   "groups": [
     {
@@ -86,7 +86,7 @@
       "latest": "Jan 27: Hike 85% / Hold 15% / Cut 0% · Mar 17: Above current 96% / Same 4% / Below 0% · Apr 28: Above current 97% / Same 3% / Below 0%",
       "direction": "Hawkish / hikes priced",
       "signal": "negative",
-      "freshness": "CME settlement 2026-12-18 · checked 2026-12-20 16:28 ET",
+      "freshness": "CME settlement 2026-12-18 · checked 2026-12-20 17:29 ET",
       "source": "CME Group 30-Day Fed Funds futures settlements; New York Fed EFFR; CME FedWatch methodology",
       "explanation": "Jan 27: Hike 85.0% · Hold 15.0% · Cut 0.0%. By Mar 17: target above current 95.8% · same 4.2% · below 0.0%. By Apr 28: target above current 97.1% · same 2.9% · below 0.0%. The nearest meeting is shown as hike/hold/cut; later meetings are aggregated versus today’s target range.",
       "currentImpact": "High",
@@ -234,7 +234,7 @@
       "latest": "Equity P/C 0.52 | 5D avg 0.62 | ↓ call-heavy | Index 0.86 | Total 0.74",
       "direction": "Call-heavy",
       "signal": "positive",
-      "freshness": "Cboe daily · latest session 2026-12-18 · checked 2026-12-20 16:28 ET",
+      "freshness": "Cboe daily · latest session 2026-12-18 · checked 2026-12-20 17:29 ET",
       "source": "Cboe Daily Market Statistics — 5-session equity put/call trend; index/total context; not dealer gamma exposure",
       "explanation": "Equity P/C 0.52 | 5D avg 0.62 | ↓ call-heavy | Index 0.86 | Total 0.74. Equity put/call is compared with its 5-session baseline; Index and Total P/C add context because index puts often reflect institutional hedging. Positioning is call-heavy and supportive; this is not dealer gamma.  VXN/VIX are falling together (VXN 23.53 (-13.21%) | VIX 17.39 (-14.67%)), so options positioning and implied volatility together do not currently give the same strong directional signal.",
       "currentImpact": "Medium",
@@ -262,7 +262,7 @@
       "latest": "Brent $90.02 (+0.00%) | WTI $81.25 (+0.00%)",
       "direction": "Flat",
       "signal": "mixed",
-      "freshness": "Brent: CNBC previous close · 2026-12-19 | WTI: CNBC previous close · 2026-12-19",
+      "freshness": "Brent: CNBC intraday · 2026-12-20T23:18:59.000+0100 | WTI: CNBC previous close · 2026-12-19",
       "source": "CNBC futures quotes",
       "explanation": "Brent $90.02 (+0.00%) | WTI $81.25 (+0.00%). Oil is flat. Large energy moves can alter inflation expectations and therefore Treasury yields/Fed expectations. Current implication: neutral/mixed. The 10Y yield is 4.985% (+1.4 bp vs prev close); oil matters for Nasdaq mainly through inflation expectations and the rate path.",
       "currentImpact": "Low",
@@ -298,7 +298,7 @@
       "latest": "No active verified release impulse",
       "direction": "Balanced data mix",
       "signal": "mixed",
-      "freshness": "No active verified surprise · checked 2026-12-20 16:28 ET",
+      "freshness": "No active verified surprise · checked 2026-12-20 17:29 ET",
       "source": "NasDecode verified macro-surprise feed",
       "explanation": "No active verified release impulse. No active verified actual-versus-consensus releases remain in the impulse window, so the factor is neutral. Upcoming releases do not affect direction before publication. Current cross-check: 2Y 4.822% (+3.1 bp vs prev close) and 10Y 4.985% (+1.4 bp vs prev close).",
       "currentImpact": "Low",
@@ -718,9 +718,9 @@
         "provider": "CNBC Quote Cache"
       },
       "@LCO.1": {
-        "timestamp": "12/19/26 BST",
-        "observationDate": "2026-12-19",
-        "dataState": "previous_close",
+        "timestamp": "11:18 PM BST",
+        "observationDate": "2026-12-20",
+        "dataState": "delayed_or_unspecified",
         "realTime": false,
         "marketStatus": "REG_MKT",
         "quoteSource": "Exchange",
@@ -992,6 +992,14 @@
       "version": 3,
       "factors": [
         {
+          "factor": "Semiconductor leadership",
+          "bucket": "Leadership",
+          "strength": -0.992,
+          "effectiveWeight": 3.22,
+          "freshnessWeight": 0.7,
+          "regimeMultiplier": 1.15
+        },
+        {
           "factor": "Market breadth",
           "bucket": "Breadth",
           "strength": 0.867,
@@ -1038,14 +1046,6 @@
           "effectiveWeight": 2.4,
           "freshnessWeight": 1.0,
           "regimeMultiplier": 1.2
-        },
-        {
-          "factor": "Semiconductor leadership",
-          "bucket": "Leadership",
-          "strength": -0.992,
-          "effectiveWeight": 3.22,
-          "freshnessWeight": 0.7,
-          "regimeMultiplier": 1.15
         },
         {
           "factor": "Mega-cap leadership",
@@ -1106,6 +1106,13 @@
       ],
       "buckets": [
         {
+          "bucket": "Leadership",
+          "strength": -0.771,
+          "weight": 5.22,
+          "uncappedWeight": 5.22,
+          "cap": 9.0
+        },
+        {
           "bucket": "Breadth",
           "strength": 0.867,
           "weight": 3.0,
@@ -1128,13 +1135,6 @@
           "weight": 4.92,
           "uncappedWeight": 4.92,
           "cap": 7.0
-        },
-        {
-          "bucket": "Leadership",
-          "strength": -0.771,
-          "weight": 5.22,
-          "uncappedWeight": 5.22,
-          "cap": 9.0
         },
         {
           "bucket": "Event Risk",
@@ -1214,7 +1214,7 @@
       "marketResponseAttenuationPct": 0.0
     },
     "directionalScoreUnchanged": true,
-    "checkpoint": "close",
+    "checkpoint": "afterhours",
     "marketResponseApplied": false
   },
   "catalystMomentum": {
@@ -2792,7 +2792,7 @@
     "status": "inactive",
     "mode": null,
     "summary": "No persistent divergence between the macro impulse and live market response.",
-    "observedAt": "2026-12-20T16:32:29.360672-05:00",
+    "observedAt": "2026-12-20T17:32:37.836317-05:00",
     "candidateMode": null,
     "candidateSince": null,
     "persistenceMinutes": 0.0,
@@ -3286,7 +3286,7 @@
       "changePct": 1.916,
       "source": "CNBC quote service",
       "quoteTime": "12/18/26 EST",
-      "collectedAtET": "2026-12-20T16:28:58.445143-05:00",
+      "collectedAtET": "2026-12-20T17:29:04.395639-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     },
@@ -3296,7 +3296,7 @@
       "changePct": 1.455,
       "source": "CNBC quote service",
       "quoteTime": "12/18/26 EST",
-      "collectedAtET": "2026-12-20T16:28:58.445167-05:00",
+      "collectedAtET": "2026-12-20T17:29:04.395673-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     }
