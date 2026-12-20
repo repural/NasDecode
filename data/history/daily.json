@@ -201147,7 +201147,7 @@
     },
     "2026-12-20": {
       "schemaVersion": 4,
-      "timestampET": "2026-12-20T15:29:08.147124-05:00",
+      "timestampET": "2026-12-20T16:28:58.229403-05:00",
       "market": {
         ".IXIC": {
           "last": 24888.179,
@@ -201847,18 +201847,18 @@
       "modelPerformance": {
         "nasdaqCompositeClose": 24888.179,
         "nasdaqCompositeObservationDate": "2026-12-18",
-        "nasdaqScore": 0
+        "nasdaqScore": -15
       },
       "nasdaqScore": {
-        "score": 0,
-        "rawScore": 0,
+        "score": -18,
+        "rawScore": -18,
         "previousScore": -2,
-        "trend": "Improving ↑",
-        "signal": "mixed",
-        "label": "Mixed / Neutral",
-        "confidence": 52,
-        "coverage": 85,
-        "effectiveScore": 0.0
+        "trend": "Deteriorating ↓",
+        "signal": "negative",
+        "label": "Cautiously Negative",
+        "confidence": 53,
+        "coverage": 87,
+        "effectiveScore": -18.0
       },
       "consolidationRisk": {
         "version": 4,
@@ -201906,15 +201906,15 @@
       },
       "opportunityScore": {
         "version": 5,
-        "score": 55,
-        "rawScore": 55,
+        "score": 50,
+        "rawScore": 50,
         "label": "Selective",
         "signal": "mixed",
         "type": "Selective / mixed",
         "components": {
-          "Directional edge": 50,
+          "Directional edge": 28,
           "Entry quality": 60,
-          "Recovery confirmation": 60,
+          "Recovery confirmation": 61,
           "Macro timing": 43,
           "Catalyst asymmetry": 50
         },
@@ -201936,25 +201936,25 @@
         "consolidationRiskContext": 45,
         "gates": [],
         "strongestDrivers": [
-          "Entry quality 60",
-          "Recovery confirmation 60"
+          "Recovery confirmation 61",
+          "Entry quality 60"
         ],
         "weakestDrivers": [
-          "Macro timing 43",
-          "Directional edge 50"
+          "Directional edge 28",
+          "Macro timing 43"
         ],
-        "explanation": "Long-entry quality is selective (55/100; Selective / mixed). Raw weighted score 55/100. Strongest inputs: Entry quality 60, Recovery confirmation 60. Weakest: Macro timing 43, Directional edge 50.",
+        "explanation": "Long-entry quality is selective (50/100; Selective / mixed). Raw weighted score 50/100. Strongest inputs: Recovery confirmation 61, Entry quality 60. Weakest: Directional edge 28, Macro timing 43.",
         "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
       },
       "confirmationLayer": {
         "internalConfirmation": {
-          "score": 50,
+          "score": 55,
           "label": "Mixed",
           "components": {
             "breadth": 100,
             "semiconductorLeadership": 0,
             "volatility": 50,
-            "megaCapLeadership": 50
+            "megaCapLeadership": 100
           },
           "weights": {
             "breadth": 35,
@@ -202003,30 +202003,30 @@
           "marketResponseAttenuationPct": 0.0
         },
         "directionalScoreUnchanged": true,
-        "checkpoint": "intraday",
+        "checkpoint": "close",
         "marketResponseApplied": false
       },
       "validation": {
         "version": 1,
-        "snapshotPhase": "regular",
+        "snapshotPhase": "afterhours",
         "modelState": {
           "nasdaqScore": {
-            "score": 0,
-            "rawScore": 0,
+            "score": -18,
+            "rawScore": -18,
             "previousScore": -2,
-            "trend": "Improving ↑",
-            "signal": "mixed",
-            "label": "Mixed / Neutral",
-            "confidence": 52,
-            "coverage": 85,
-            "effectiveScore": 0.0
+            "trend": "Deteriorating ↓",
+            "signal": "negative",
+            "label": "Cautiously Negative",
+            "confidence": 53,
+            "coverage": 87,
+            "effectiveScore": -18.0
           },
           "nasdaqFactorScores": [
             {
               "factor": "Market breadth",
               "bucket": "Breadth",
-              "strength": 1.0,
-              "effectiveWeight": 4.0,
+              "strength": 0.867,
+              "effectiveWeight": 3.0,
               "freshnessWeight": 1.0,
               "regimeMultiplier": 1.0
             },
@@ -202073,17 +202073,17 @@
             {
               "factor": "Semiconductor leadership",
               "bucket": "Leadership",
-              "strength": 0.0,
-              "effectiveWeight": 0.2,
-              "freshnessWeight": 0.2,
-              "regimeMultiplier": 1.0
+              "strength": -0.992,
+              "effectiveWeight": 3.22,
+              "freshnessWeight": 0.7,
+              "regimeMultiplier": 1.15
             },
             {
               "factor": "Mega-cap leadership",
               "bucket": "Leadership",
-              "strength": 0.0,
-              "effectiveWeight": 0.2,
-              "freshnessWeight": 0.2,
+              "strength": 0.168,
+              "effectiveWeight": 1.0,
+              "freshnessWeight": 1.0,
               "regimeMultiplier": 1.0
             },
             {
@@ -202138,9 +202138,9 @@
           "nasdaqBucketScores": [
             {
               "bucket": "Breadth",
-              "strength": 1.0,
-              "weight": 4.0,
-              "uncappedWeight": 4.0,
+              "strength": 0.867,
+              "weight": 3.0,
+              "uncappedWeight": 3.0,
               "cap": 6.0
             },
             {
@@ -202159,9 +202159,9 @@
             },
             {
               "bucket": "Leadership",
-              "strength": -0.714,
-              "weight": 1.4,
-              "uncappedWeight": 1.4,
+              "strength": -0.771,
+              "weight": 5.22,
+              "uncappedWeight": 5.22,
               "cap": 9.0
             },
             {
@@ -202225,15 +202225,15 @@
           },
           "opportunityScore": {
             "version": 5,
-            "score": 55,
-            "rawScore": 55,
+            "score": 50,
+            "rawScore": 50,
             "label": "Selective",
             "signal": "mixed",
             "type": "Selective / mixed",
             "components": {
-              "Directional edge": 50,
+              "Directional edge": 28,
               "Entry quality": 60,
-              "Recovery confirmation": 60,
+              "Recovery confirmation": 61,
               "Macro timing": 43,
               "Catalyst asymmetry": 50
             },
@@ -202255,25 +202255,25 @@
             "consolidationRiskContext": 45,
             "gates": [],
             "strongestDrivers": [
-              "Entry quality 60",
-              "Recovery confirmation 60"
+              "Recovery confirmation 61",
+              "Entry quality 60"
             ],
             "weakestDrivers": [
-              "Macro timing 43",
-              "Directional edge 50"
+              "Directional edge 28",
+              "Macro timing 43"
             ],
-            "explanation": "Long-entry quality is selective (55/100; Selective / mixed). Raw weighted score 55/100. Strongest inputs: Entry quality 60, Recovery confirmation 60. Weakest: Macro timing 43, Directional edge 50.",
+            "explanation": "Long-entry quality is selective (50/100; Selective / mixed). Raw weighted score 50/100. Strongest inputs: Recovery confirmation 61, Entry quality 60. Weakest: Directional edge 28, Macro timing 43.",
             "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
           },
           "confirmationLayer": {
             "internalConfirmation": {
-              "score": 50,
+              "score": 55,
               "label": "Mixed",
               "components": {
                 "breadth": 100,
                 "semiconductorLeadership": 0,
                 "volatility": 50,
-                "megaCapLeadership": 50
+                "megaCapLeadership": 100
               },
               "weights": {
                 "breadth": 35,
@@ -202322,7 +202322,7 @@
               "marketResponseAttenuationPct": 0.0
             },
             "directionalScoreUnchanged": true,
-            "checkpoint": "intraday",
+            "checkpoint": "close",
             "marketResponseApplied": false
           },
           "marketResponse": {
@@ -202330,27 +202330,27 @@
             "status": "inactive",
             "mode": null,
             "summary": "No persistent divergence between the macro impulse and live market response.",
-            "observedAt": "2026-12-20T15:32:42.524273-05:00",
+            "observedAt": "2026-12-20T16:32:29.360672-05:00",
             "candidateMode": null,
             "candidateSince": null,
             "persistenceMinutes": 0.0,
             "requiredPersistenceMinutes": 15,
             "evidenceScore": null,
-            "positiveResponseScore": 61,
-            "negativeResponseScore": 39,
+            "positiveResponseScore": 58,
+            "negativeResponseScore": 35,
             "attenuationPct": 0.0,
             "rawRatesMacroStrength": -0.553,
             "effectiveRatesMacroStrength": -0.553,
-            "rawNasdaqScore": 0,
-            "effectiveNasdaqScore": 0,
+            "rawNasdaqScore": -18,
+            "effectiveNasdaqScore": -18,
             "components": {},
             "note": "Market Response only attenuates an existing Rates / Macro contribution; it never reverses its sign."
           },
           "soxlBuyScore": {
             "version": 3.3,
-            "score": 22,
-            "rawScore": 42,
-            "preGateScore": 22,
+            "score": 23,
+            "rawScore": 43,
+            "preGateScore": 23,
             "label": "Avoid Long",
             "signal": "negative",
             "horizon": "1–5 sessions",
@@ -202360,7 +202360,7 @@
             "components": {
               "Semiconductor trend": 26,
               "SOXL entry quality": 33,
-              "Market confirmation": 62,
+              "Market confirmation": 71,
               "Volatility / leverage risk": 66,
               "Rates / macro": 45,
               "Catalyst asymmetry": 50
@@ -202496,14 +202496,14 @@
               "distanceFrom20dHighPct": -4.93
             },
             "strongestDrivers": [
-              "Volatility / leverage risk 66",
-              "Market confirmation 62"
+              "Market confirmation 71",
+              "Volatility / leverage risk 66"
             ],
             "weakestDrivers": [
               "Semiconductor trend 26",
               "SOXL entry quality 33"
             ],
-            "explanation": "SOXL tactical entry quality is avoid long (22/100) for a 1–5 session horizon. Raw score 42; extension/overheating penalty 20.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Volatility / leverage risk 66, Market confirmation 62. Weakest: Semiconductor trend 26, SOXL entry quality 33.",
+            "explanation": "SOXL tactical entry quality is avoid long (23/100) for a 1–5 session horizon. Raw score 43; extension/overheating penalty 20.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Market confirmation 71, Volatility / leverage risk 66. Weakest: Semiconductor trend 26, SOXL entry quality 33.",
             "note": "Experimental tactical score for a daily 3x leveraged ETF. It measures entry quality, not expected return or position size."
           }
         },
@@ -202541,10 +202541,10 @@
             "changePp": null
           },
           "semiconductors": {
-            "soxReturnPct": null,
-            "soxVsNasdaqPp": null,
-            "soxxVsNasdaqPp": null,
-            "smhVsNasdaqPp": null,
+            "soxReturnPct": 0.14,
+            "soxVsNasdaqPp": -1.78,
+            "soxxVsNasdaqPp": -1.95,
+            "smhVsNasdaqPp": -1.42,
             "soxx": {
               "return1d": -0.026885334050275045,
               "return3d": 15.841121495327105,
@@ -202556,8 +202556,8 @@
             }
           },
           "megaCaps": {
-            "basketReturnPct": null,
-            "basketVsQqqPp": null
+            "basketReturnPct": 0.41,
+            "basketVsQqqPp": 0.21
           },
           "qqq": {
             "return1d": 1.574791351383742,
@@ -202679,23 +202679,21 @@
           "TXN": null
         },
         "relativeStrengthPp": {
-          "megaCapBasketVsNasdaqPp": null,
+          "megaCapBasketVsNasdaqPp": -1.51,
           "soxVsNasdaqPp": -1.78,
           "soxxVsNasdaqPp": -1.95,
           "smhVsNasdaqPp": -1.42,
-          "megaCapBasketVsQqqPp": null,
+          "megaCapBasketVsQqqPp": 0.21,
           "basis": "previous_completed_session",
           "observationDate": "2026-12-18"
         },
         "dataCompleteness": {
           "expectedFields": 18,
-          "presentFields": 14,
-          "coveragePct": 77.8,
+          "presentFields": 16,
+          "coveragePct": 88.9,
           "missing": [
             "nasdaqBreadth",
-            "s5fi",
-            "soxVsNasdaq",
-            "megaVsQqq"
+            "s5fi"
           ]
         },
         "forwardOutcomes": {
@@ -203074,9 +203072,9 @@
       "factors": {
         "Market breadth": {
           "signal": "positive",
-          "currentImpact": "Very High",
+          "currentImpact": "High",
           "trend": "Improving ↑",
-          "latest": "Previous close · Nasdaq-100 breadth: 84/101 advancing (83%) · 17 declining · 0 flat"
+          "latest": "After-hours · After-hours breadth: 66/87 advancing (76%) · 21 declining · 0 flat"
         },
         "Fed expectations": {
           "signal": "negative",
@@ -203109,16 +203107,16 @@
           "latest": "Equity P/C 0.52 | 5D avg 0.62 | ↓ call-heavy | Index 0.86 | Total 0.74"
         },
         "Semiconductor leadership": {
-          "signal": "mixed",
-          "currentImpact": "Low",
-          "trend": "Stable →",
-          "latest": "Awaiting live SOX/Nasdaq quotes"
+          "signal": "negative",
+          "currentImpact": "Very High",
+          "trend": "Deteriorating ↓",
+          "latest": "Previous regular-session close · SOX +0.14% | Nasdaq +1.92% | SOX vs Nasdaq -1.78 pp | SOXX vs Nasdaq -1.95 pp | SMH vs Nasdaq -1.42 pp"
         },
         "Mega-cap leadership": {
-          "signal": "mixed",
+          "signal": "positive",
           "currentImpact": "Low",
-          "trend": "Stable →",
-          "latest": "Awaiting live mega-cap quotes"
+          "trend": "Improving ↑",
+          "latest": "After-hours · 7-stock basket +0.41% | 7/7 positive | QQQ +0.20% | relative +0.21 pp"
         },
         "Oil (WTI / Brent)": {
           "signal": "mixed",
@@ -203157,32 +203155,417 @@
           "latest": "3/6 above Earnings AVWAP · median -0.1%"
         }
       },
+      "closeSnapshot": {
+        "timestampET": "2026-12-20T16:28:58.229403-05:00",
+        "nasdaqScore": {
+          "score": -18,
+          "rawScore": -18,
+          "previousScore": -2,
+          "trend": "Deteriorating ↓",
+          "signal": "negative",
+          "label": "Cautiously Negative",
+          "confidence": 53,
+          "coverage": 87,
+          "effectiveScore": -18.0
+        },
+        "consolidationRisk": {
+          "version": 4,
+          "score": 45,
+          "level": "Moderate",
+          "horizon": "1–3 sessions",
+          "coverageWeight": 100,
+          "historyDays": 126,
+          "structuralFloor": 33,
+          "components": {
+            "Structural extension": 50,
+            "Structural floor": 33,
+            "Confirmation risk": 19,
+            "Intraday rejection": 0,
+            "Breadth divergence": 0,
+            "Leadership divergence": 75,
+            "Volatility / rates stress": 19,
+            "Event risk": 0
+          },
+          "structuralComponents": {
+            "QQQ vs 20DMA": 71,
+            "QQQ RSI14": 0,
+            "QQQ 3D/5D acceleration": 98,
+            "QQQ high × extension": 36,
+            "SOXX vs 20DMA": 94,
+            "SOXX RSI14": 0,
+            "SOXX high × extension": 46
+          },
+          "technicalContext": {
+            "qqqMa20DistancePct": 4.56,
+            "qqqRsi14": 56.3,
+            "qqqDistanceFrom20dHighPct": 0.0,
+            "soxxMa20DistancePct": 9.53,
+            "soxxRsi14": 55.6,
+            "soxxDistanceFrom20dHighPct": -0.03
+          },
+          "intradayGivebackPp": 0.0,
+          "dominantDrivers": [
+            "Leadership divergence 75",
+            "Structural extension 50",
+            "Confirmation risk 19"
+          ],
+          "explanation": "1–3 session fade/consolidation risk is moderate (45/100). Structural extension creates a 33/100 baseline; live confirmation risk is 19/100. Main drivers: Leadership divergence 75, Structural extension 50, Confirmation risk 19. A high near the 20DMA is not penalized by itself; high proximity matters when QQQ/SOXX are also stretched or overbought.",
+          "note": "Higher means the current move is more vulnerable to a fade or sideways reset; it is not a bearish-direction forecast."
+        },
+        "opportunityScore": {
+          "version": 5,
+          "score": 50,
+          "rawScore": 50,
+          "label": "Selective",
+          "signal": "mixed",
+          "type": "Selective / mixed",
+          "components": {
+            "Directional edge": 28,
+            "Entry quality": 60,
+            "Recovery confirmation": 61,
+            "Macro timing": 43,
+            "Catalyst asymmetry": 50
+          },
+          "entryQualityComponents": {
+            "QQQ vs 20DMA": 20,
+            "QQQ RSI14": 97,
+            "QQQ 5D return": 24,
+            "QQQ high × extension": 64,
+            "SOXX structural extension": 53,
+            "QQQ ATR14 regime": 86
+          },
+          "entryQualityVxnAtrAdjustment": 4,
+          "entryQualityAtrContext": {
+            "atr14Pct": 2.62,
+            "atr14PctPercentile60": 66.7,
+            "atr14Vs50": 1.02,
+            "regimeScore": 86
+          },
+          "consolidationRiskContext": 45,
+          "gates": [],
+          "strongestDrivers": [
+            "Recovery confirmation 61",
+            "Entry quality 60"
+          ],
+          "weakestDrivers": [
+            "Directional edge 28",
+            "Macro timing 43"
+          ],
+          "explanation": "Long-entry quality is selective (50/100; Selective / mixed). Raw weighted score 50/100. Strongest inputs: Recovery confirmation 61, Entry quality 60. Weakest: Directional edge 28, Macro timing 43.",
+          "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
+        },
+        "confirmationLayer": {
+          "internalConfirmation": {
+            "score": 55,
+            "label": "Mixed",
+            "components": {
+              "breadth": 100,
+              "semiconductorLeadership": 0,
+              "volatility": 50,
+              "megaCapLeadership": 100
+            },
+            "weights": {
+              "breadth": 35,
+              "semiconductorLeadership": 35,
+              "volatility": 20,
+              "megaCapLeadership": 10
+            }
+          },
+          "semiconductorLeadership": {
+            "score": 0,
+            "label": "Negative",
+            "catalystMomentum": {
+              "status": "None",
+              "active": null,
+              "recent": [],
+              "scoreImpact": 0,
+              "directionalScoreUnchanged": true
+            },
+            "broadLeadershipTrigger": false,
+            "accelerationFromOpenPoints": 0,
+            "relativeStrengthPp": {
+              "soxVsNasdaqPp": -1.78,
+              "soxxVsNasdaqPp": -1.95,
+              "smhVsNasdaqPp": -1.42
+            },
+            "breadth": {
+              "universeSize": 30,
+              "available": 5,
+              "positive": 3,
+              "outperformingQqq": 1,
+              "outperformingQqqPct": 20.0,
+              "score": 0
+            },
+            "weights": {
+              "SOX": 55,
+              "SOXX": 15,
+              "SMH": 10,
+              "semiconductorBreadth": 20
+            },
+            "basis": "previous_completed_session",
+            "observationDate": "2026-12-18"
+          },
+          "macroConstraint": {
+            "ratesMacroBucketStrength": -0.553
+          },
+          "directionalScoreUnchanged": true,
+          "checkpoint": "close"
+        },
+        "sessionLevels": {
+          "Nasdaq": {
+            "symbol": ".IXIC",
+            "open": null,
+            "close": null,
+            "previousClose": null,
+            "changeCloseToClosePct": null,
+            "source": "CNBC regular-session quote",
+            "observationDate": "2026-12-18"
+          },
+          "SOX": {
+            "symbol": ".SOX",
+            "open": null,
+            "close": null,
+            "previousClose": null,
+            "changeCloseToClosePct": null,
+            "source": "CNBC regular-session quote",
+            "observationDate": "2026-12-18"
+          },
+          "SOXX": {
+            "symbol": "SOXX",
+            "open": null,
+            "close": null,
+            "previousClose": null,
+            "changeCloseToClosePct": null,
+            "source": "CNBC regular-session quote",
+            "observationDate": "2026-12-18"
+          },
+          "SMH": {
+            "symbol": "SMH",
+            "open": null,
+            "close": null,
+            "previousClose": null,
+            "changeCloseToClosePct": null,
+            "source": "CNBC regular-session quote",
+            "observationDate": "2026-12-18"
+          },
+          "SOXL": {
+            "symbol": "SOXL",
+            "open": null,
+            "close": null,
+            "previousClose": null,
+            "changeCloseToClosePct": null,
+            "source": "CNBC regular-session quote",
+            "observationDate": "2026-12-18"
+          }
+        },
+        "marketResponse": {
+          "version": 1,
+          "status": "inactive",
+          "mode": null,
+          "summary": "No persistent divergence between the macro impulse and live market response.",
+          "observedAt": "2026-12-20T16:32:29.360672-05:00",
+          "candidateMode": null,
+          "candidateSince": null,
+          "persistenceMinutes": 0.0,
+          "requiredPersistenceMinutes": 15,
+          "evidenceScore": null,
+          "positiveResponseScore": 58,
+          "negativeResponseScore": 35,
+          "attenuationPct": 0.0,
+          "rawRatesMacroStrength": -0.553,
+          "effectiveRatesMacroStrength": -0.553,
+          "rawNasdaqScore": -18,
+          "effectiveNasdaqScore": -18,
+          "components": {},
+          "note": "Market Response only attenuates an existing Rates / Macro contribution; it never reverses its sign."
+        },
+        "soxlBuyScore": {
+          "version": 3.3,
+          "score": 23,
+          "rawScore": 43,
+          "preGateScore": 23,
+          "label": "Avoid Long",
+          "signal": "negative",
+          "horizon": "1–5 sessions",
+          "instrument": "SOXL",
+          "last": 45.27,
+          "changePct": 0.38,
+          "components": {
+            "Semiconductor trend": 26,
+            "SOXL entry quality": 33,
+            "Market confirmation": 71,
+            "Volatility / leverage risk": 66,
+            "Rates / macro": 45,
+            "Catalyst asymmetry": 50
+          },
+          "semiconductorTrend": {
+            "version": 2.1,
+            "score": 26,
+            "components": {
+              "SOXX technical trend": 85,
+              "SOX relative strength": 0,
+              "SOXX relative strength": 0,
+              "SMH relative strength": 3,
+              "Semiconductor breadth": 0
+            },
+            "weights": {
+              "SOXX technical trend": 30,
+              "SOX relative strength": 25,
+              "SOXX relative strength": 15,
+              "SMH relative strength": 10,
+              "Semiconductor breadth": 20
+            },
+            "availableWeightPct": 100,
+            "soxxTechnicalTrend": {
+              "score": 85,
+              "components": {
+                "SOXX vs 20DMA": 98,
+                "SOXX 5D momentum": 100,
+                "SOXX RSI14 trend": 67,
+                "SOXX ADX/DMI trend strength": 68
+              },
+              "weights": {
+                "SOXX vs 20DMA": 30,
+                "SOXX 5D momentum": 25,
+                "SOXX RSI14 trend": 25,
+                "SOXX ADX/DMI trend strength": 20
+              },
+              "context": {
+                "ma20DistancePct": 9.53,
+                "return5dPct": 11.21,
+                "rsi14": 55.6,
+                "adx14": 20.9,
+                "plusDI14": 29.3,
+                "minusDI14": 22.5
+              }
+            }
+          },
+          "gates": [
+            "Weak semiconductor trend caps score at 45",
+            "Broad semiconductor underperformance caps score at 50"
+          ],
+          "intradayGivebackPp": null,
+          "indicatorSnapshot": {
+            "RSI14": {
+              "value": 50.0,
+              "meaning": "Neutral",
+              "entryScore": 70,
+              "role": "SOXL entry-quality momentum / overheating input"
+            },
+            "STOCH96": {
+              "label": "Stochastic · Daily",
+              "kPeriod": 9,
+              "dPeriod": 6,
+              "k": 97.1,
+              "d": 44.6,
+              "meaning": "Overbought · Momentum accelerating",
+              "scored": false,
+              "timeframe": "Daily",
+              "role": "Observational SOXL range-position and momentum context only"
+            },
+            "ATR14": {
+              "valuePct": 17.18,
+              "meaning": "Normal",
+              "regimeSafetyScore": 78,
+              "percentile60": 43.3,
+              "atr14Vs50": 0.75,
+              "role": "SOXL realized-volatility / leverage-risk input"
+            }
+          },
+          "volatilityLeverageRisk": {
+            "score": 66,
+            "components": {
+              "Consolidation safety": 55,
+              "VXN condition": 50,
+              "VXN daily change": 100,
+              "SOXL ATR regime": 78
+            },
+            "weights": {
+              "Consolidation safety": 35,
+              "VXN condition": 25,
+              "VXN daily change": 15,
+              "SOXL ATR regime": 25
+            },
+            "soxlAtr": {
+              "atr14Pct": 17.18,
+              "atr14PctPercentile60": 43.3,
+              "atr14Vs50": 0.75,
+              "regimeSafetyScore": 78
+            }
+          },
+          "entryQuality": {
+            "score": 33,
+            "factorScores": {
+              "20DMA distance": 0,
+              "5D return": 0,
+              "RSI14": 70,
+              "20D-high distance": 77,
+              "Intraday giveback": null
+            },
+            "factorWeights": {
+              "20DMA distance": 30,
+              "5D return": 20,
+              "RSI14": 20,
+              "20D-high distance": 20,
+              "Intraday giveback": 10
+            },
+            "availableWeightPct": 90,
+            "method": "Weighted available factors; RSI uses a momentum-aware nonlinear curve. Intraday giveback is excluded when there is no current-session SOXL observation."
+          },
+          "extensionAdjustment": {
+            "base20dMaPenalty": 20.0,
+            "regimeMultiplier": 1.0,
+            "regime": "No extension relief",
+            "applied20dMaPenalty": 20.0,
+            "rsiHeatPenalty": 0.0,
+            "rsiExtensionAmplifier": 0.88,
+            "extremeRsi20dMaPenalty": 0.0,
+            "totalPenalty": 20.0
+          },
+          "technicalContext": {
+            "ma20DistancePct": 22.02,
+            "return5dPct": 34.21,
+            "rsi14": 50.0,
+            "distanceFrom20dHighPct": -4.93
+          },
+          "strongestDrivers": [
+            "Market confirmation 71",
+            "Volatility / leverage risk 66"
+          ],
+          "weakestDrivers": [
+            "Semiconductor trend 26",
+            "SOXL entry quality 33"
+          ],
+          "explanation": "SOXL tactical entry quality is avoid long (23/100) for a 1–5 session horizon. Raw score 43; extension/overheating penalty 20.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Market confirmation 71, Volatility / leverage risk 66. Weakest: Semiconductor trend 26, SOXL entry quality 33.",
+          "note": "Experimental tactical score for a daily 3x leveraged ETF. It measures entry quality, not expected return or position size."
+        }
+      },
       "marketResponse": {
         "version": 1,
         "status": "inactive",
         "mode": null,
         "summary": "No persistent divergence between the macro impulse and live market response.",
-        "observedAt": "2026-12-20T15:32:42.524273-05:00",
+        "observedAt": "2026-12-20T16:32:29.360672-05:00",
         "candidateMode": null,
         "candidateSince": null,
         "persistenceMinutes": 0.0,
         "requiredPersistenceMinutes": 15,
         "evidenceScore": null,
-        "positiveResponseScore": 61,
-        "negativeResponseScore": 39,
+        "positiveResponseScore": 58,
+        "negativeResponseScore": 35,
         "attenuationPct": 0.0,
         "rawRatesMacroStrength": -0.553,
         "effectiveRatesMacroStrength": -0.553,
-        "rawNasdaqScore": 0,
-        "effectiveNasdaqScore": 0,
+        "rawNasdaqScore": -18,
+        "effectiveNasdaqScore": -18,
         "components": {},
         "note": "Market Response only attenuates an existing Rates / Macro contribution; it never reverses its sign."
       },
       "soxlBuyScore": {
         "version": 3.3,
-        "score": 22,
-        "rawScore": 42,
-        "preGateScore": 22,
+        "score": 23,
+        "rawScore": 43,
+        "preGateScore": 23,
         "label": "Avoid Long",
         "signal": "negative",
         "horizon": "1–5 sessions",
@@ -203192,7 +203575,7 @@
         "components": {
           "Semiconductor trend": 26,
           "SOXL entry quality": 33,
-          "Market confirmation": 62,
+          "Market confirmation": 71,
           "Volatility / leverage risk": 66,
           "Rates / macro": 45,
           "Catalyst asymmetry": 50
@@ -203328,14 +203711,14 @@
           "distanceFrom20dHighPct": -4.93
         },
         "strongestDrivers": [
-          "Volatility / leverage risk 66",
-          "Market confirmation 62"
+          "Market confirmation 71",
+          "Volatility / leverage risk 66"
         ],
         "weakestDrivers": [
           "Semiconductor trend 26",
           "SOXL entry quality 33"
         ],
-        "explanation": "SOXL tactical entry quality is avoid long (22/100) for a 1–5 session horizon. Raw score 42; extension/overheating penalty 20.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Volatility / leverage risk 66, Market confirmation 62. Weakest: Semiconductor trend 26, SOXL entry quality 33.",
+        "explanation": "SOXL tactical entry quality is avoid long (23/100) for a 1–5 session horizon. Raw score 43; extension/overheating penalty 20.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Market confirmation 71, Volatility / leverage risk 66. Weakest: Semiconductor trend 26, SOXL entry quality 33.",
         "note": "Experimental tactical score for a daily 3x leveraged ETF. It measures entry quality, not expected return or position size."
       }
     }
