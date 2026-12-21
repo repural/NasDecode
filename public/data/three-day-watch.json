@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-21T03:28:00.000Z",
+  "updated": "2026-12-21T04:28:00.000Z",
   "horizon": [
     "2026-12-21",
     "2026-12-22",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2026-12-20",
-      "timeET": "22:28",
+      "timeET": "23:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Neutral cautious, score 0 and risk 50 unchanged. Asian equities advance despite elevated oil and tightening expectations; Wednesday PCE remains decisive.",
+      "summary": "Neutral cautious; score 0 and consolidation risk 50 unchanged. Asian risk appetite and softer dollar offset oil and rate headwinds; US cash confirmation pending.",
       "bullish": [
         "Friday Nasdaq +1.92%, QQQ +1.57%, breadth 1.69:1, historical.",
         "Asian equities advance; earlier Nasdaq futures +0.2%, not fresh cash confirmation."
@@ -466,14 +466,6 @@
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
         },
         {
-          "metric": "VXN repository",
-          "value": 23.53,
-          "unit": "index points",
-          "sourceTime": "2026-12-20 20:28 ET",
-          "quality": "Repository checkpoint; underlying quote timestamp unverified",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
-        },
-        {
           "metric": "10Y repository",
           "value": 4.975,
           "unit": "percent yield",
@@ -594,12 +586,44 @@
           "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable"
         },
         {
+          "metric": "Dollar index",
+          "value": 106.27,
+          "unit": "index points",
+          "source": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable",
+          "quality": "Reported observation; not synchronized with earlier quotes; oil contract unspecified"
+        },
+        {
+          "metric": "WTI WSJ",
+          "value": 81.6,
+          "unit": "USD/barrel",
+          "source": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable",
+          "quality": "Reported observation; not synchronized with earlier quotes; oil contract unspecified"
+        },
+        {
+          "metric": "Brent WSJ",
+          "value": 90.49,
+          "unit": "USD/barrel",
+          "source": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable",
+          "quality": "Reported observation; not synchronized with earlier quotes; oil contract unspecified"
+        },
+        {
           "metric": "VXN repository",
           "value": 23.53,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "quality": "Underlying quote timestamp unverified",
-          "sourceTime": "2026-12-20 21:29 ET checkpoint"
+          "sourceTime": "2026-12-20 22:29 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
+        },
+        {
+          "metric": "10Y repository",
+          "value": 4.983,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-20 22:29 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
         }
       ],
       "conditions": {
@@ -625,8 +649,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-21T03:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-20 21:29 ET",
+        "assessmentTime": "2026-12-21T04:28:00.000Z",
+        "repositorySnapshotUpdated": "2026-12-20 22:29 ET",
         "openWatchUpdated": "2026-12-19T00:20:56+00:00",
         "curatedEvents": [
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -913,18 +937,19 @@
           "https://au.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-4845649",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
           "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
-          "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/"
+          "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+          "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd"
         ],
-        "dataQuality": "Friday cash observations historical; earlier futures and Treasury quotes carried forward, not refreshed. Asian report exact quote times unavailable. Repository checkpoint is not quote time. No fresh US cash breadth. Prior history matches snapshot; directory-wide orphan scan not performed."
+        "dataQuality": "Friday cash breadth, QQQ and SOX are historical. Earlier futures, yields and Fed pricing are carried with original timestamps; Asian quotes have no exact quote time. Repository checkpoint is not quote time. No fresh US cash breadth. Oil contracts not synchronized. Previous history matched snapshot; directory-wide orphan scan not performed."
       },
       "editorial": {
-        "marketOverview": "Asian equities advance following Friday’s US recovery. Earlier Nasdaq futures were modestly positive, but cash semiconductor leadership is unconfirmed. Elevated oil and yields remain constraints.",
-        "whatChanged": "Score 0 and risk 50 unchanged. All 213 curated events compared; no new IDs. Reuters reports Brent $90.77 and January hike pricing 83.8%; annual core PCE forecasts differ between 3.3% and 3.4%, not actual releases.",
-        "marketInterpretation": "Asian resilience despite oil pressure is constructive but not US cash confirmation. Export restrictions remain conditional; differing inflation forecasts do not constitute a release surprise.",
-        "threeDayPath": "Monday tests cash breadth and semiconductor participation after expiration and reconstitution. Tuesday consumer confidence and Paychex/KB Home earnings test demand. Wednesday PCE, GDP and durable goods are the primary macro test; holiday liquidity may amplify surprises.",
-        "bullCase": "Sustained positive futures followed by SOX outperformance, broad cash participation and easing yields would support a bullish upgrade. Softer inflation could reinforce this if rates respond.",
-        "bearCase": "Oil supply escalation, a sustained 10Y move above 5%, widening volatility and renewed chip weakness would invalidate the recovery. Export-control developments could compound the pressure, but their impact remains conditional.",
-        "watchNext": "Track NQ follow-through, cash SOX relative strength, breadth and VXN on Monday; Tuesday confidence and earnings; Wednesday 08:30 ET PCE, GDP and durable goods. Compare oil using consistent contracts."
+        "marketOverview": "Asian equities remain positive following Friday’s US recovery, while Reuters reports the dollar index easing to 106.27. WSJ reports oil still elevated, with Brent 90.49 and WTI 81.60 dollars per barrel; these are separate report observations rather than a synchronized price change. US cash leadership is not yet confirmed.",
+        "whatChanged": "Repository score 0, risk 50; 213 curated IDs compared, 0 additions. Softer dollar and Asian AI sentiment add modest support, but do not materially change the outlook. Oil reports differ by timing and unspecified contract.",
+        "marketInterpretation": "The overnight risk tone is constructive but the rates constraint remains: the repository 10Y is 4.983% with unverified underlying timestamp. The prior 83.8% January hike estimate remains market pricing, not a policy outcome. Export-control legislation is a conditional headwind, not a verified US cash response.",
+        "threeDayPath": "Monday’s cash session tests whether post-expiration and index reconstitution flows broaden beyond mega-caps. Tuesday confidence and Paychex/KB Home results provide demand signals. Wednesday’s PCE, GDP and durable goods cluster is the principal repricing risk; thin holiday liquidity could amplify surprises.",
+        "bullCase": "Positive futures and Asian risk appetite could translate into durable gains if SOX outperforms, breadth expands and Treasury yields ease. A softer PCE reading would strengthen this case only if yields and volatility confirm.",
+        "bearCase": "Further oil supply disruption or tighter export restrictions could pressure chip valuations; a sustained 10Y above 5%, rising VXN and narrowing breadth would invalidate the recovery. These are conditional scenarios, not observed cash moves.",
+        "watchNext": "Monitor Monday cash SOX versus QQQ, breadth and VXN, plus consistent-contract oil and Treasury quotes. Tuesday confidence and earnings precede Wednesday 08:30 ET macro releases. Do not infer a directional break from holiday futures alone."
       }
     }
   ]
