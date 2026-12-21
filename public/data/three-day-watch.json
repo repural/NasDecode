@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-21T02:28:02.000Z",
+  "updated": "2026-12-21T03:28:00.000Z",
   "horizon": [
     "2026-12-21",
     "2026-12-22",
@@ -16,21 +16,21 @@
   "entries": [
     {
       "date": "2026-12-20",
-      "timeET": "21:28",
+      "timeET": "22:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Neutral, cautious: repository score recovered to 0, risk 50. Reuters reports modest positive Nasdaq futures despite elevated yields and oil; Wednesday inflation and GDP remain decisive.",
+      "summary": "Neutral cautious, score 0 and risk 50 unchanged. Asian equities advance despite elevated oil and tightening expectations; Wednesday PCE remains decisive.",
       "bullish": [
-        "Friday Nasdaq +1.92%, QQQ +1.57%, breadth 1.69:1; historical.",
-        "Reuters early Asia report: Nasdaq futures +0.2%; repository score improved to 0 from -13."
+        "Friday Nasdaq +1.92%, QQQ +1.57%, breadth 1.69:1, historical.",
+        "Asian equities advance; earlier Nasdaq futures +0.2%, not fresh cash confirmation."
       ],
       "bearish": [
-        "Friday SOX lagged Nasdaq by 1.78 percentage points; cash leadership not yet reconfirmed.",
-        "Reuters reports 10Y 4.987%, 2Y 4.826% and January hike odds 83%; oil supply risk persists.",
-        "US House export-control legislation under consideration adds conditional semiconductor risk; no verified company-specific response."
+        "Friday SOX lagged Nasdaq by 1.78 percentage points.",
+        "Brent above $90 and January hike pricing 83.8%; elevated yields constrain valuations.",
+        "Proposed chip export controls remain conditional."
       ],
       "observations": [
         {
@@ -560,6 +560,46 @@
           "sourceTime": "2026-12-21 01:16 UTC",
           "quality": "Reuters observed futures; not settlement; January WTI expires Monday",
           "source": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+        },
+        {
+          "metric": "Brent latest reported",
+          "value": 90.77,
+          "unit": "USD/barrel",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+          "quality": "Reported quote, contract unspecified",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable"
+        },
+        {
+          "metric": "January hike implied probability latest",
+          "value": 83.8,
+          "unit": "percent probability",
+          "source": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+          "quality": "Market-implied estimate, not policy",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable"
+        },
+        {
+          "metric": "Core PCE alternative forecast",
+          "value": 3.4,
+          "unit": "percent year over year",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+          "quality": "Forecast, not actual; earlier poll 3.3%",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable"
+        },
+        {
+          "metric": "Nikkei",
+          "value": 1.5,
+          "unit": "percent change",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+          "quality": "Observed Asian session move",
+          "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable"
+        },
+        {
+          "metric": "VXN repository",
+          "value": 23.53,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "quality": "Underlying quote timestamp unverified",
+          "sourceTime": "2026-12-20 21:29 ET checkpoint"
         }
       ],
       "conditions": {
@@ -585,8 +625,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-21T01:28:01Z",
-        "repositorySnapshotUpdated": "2026-12-20 19:29 ET",
+        "assessmentTime": "2026-12-21T03:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-20 21:29 ET",
         "openWatchUpdated": "2026-12-19T00:20:56+00:00",
         "curatedEvents": [
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -872,14 +912,15 @@
           "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c",
           "https://au.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-4845649",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
-          "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+          "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+          "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/"
         ],
-        "dataQuality": "Friday cash QQQ/SOX/breadth/VIX historical; repository 20:28 ET checkpoint underlying timestamps unverified. Reuters early Asia report 00:51 UTC exact quote times unavailable; oil 01:16 UTC explicit, February WTI contract. No fresh US cash breadth or VXN. Directory-wide orphan check not performed; immediately preceding history matches snapshot."
+        "dataQuality": "Friday cash observations historical; earlier futures and Treasury quotes carried forward, not refreshed. Asian report exact quote times unavailable. Repository checkpoint is not quote time. No fresh US cash breadth. Prior history matches snapshot; directory-wide orphan scan not performed."
       },
       "editorial": {
-        "marketOverview": "Friday's broad recovery remains the cash reference: Nasdaq +1.92%, QQQ +1.57%, SOX +0.14%. Reuters reports modestly higher US index futures in early Asia, a constructive but limited confirmation before cash trading. Treasury yields remain near 5% at the long end.",
-        "whatChanged": "Repository score recovered from -13 to 0 and risk rose from 49 to 50. Compared 213 curated events; 0 new IDs. Reuters reports Nasdaq futures +0.2%, 10Y 4.987%, 2Y 4.826% and January hike odds 83%. At 01:16 UTC Brent $90.50 and February WTI $81.19 were higher on the session.",
-        "marketInterpretation": "Positive futures despite higher oil suggest no immediate broad risk-off response, but cannot establish cash semiconductor leadership. Export-control legislation is a potential additional headwind, not a confirmed new restriction. Elevated yields and implied tightening keep the outlook balanced.",
+        "marketOverview": "Asian equities advance following Friday’s US recovery. Earlier Nasdaq futures were modestly positive, but cash semiconductor leadership is unconfirmed. Elevated oil and yields remain constraints.",
+        "whatChanged": "Score 0 and risk 50 unchanged. All 213 curated events compared; no new IDs. Reuters reports Brent $90.77 and January hike pricing 83.8%; annual core PCE forecasts differ between 3.3% and 3.4%, not actual releases.",
+        "marketInterpretation": "Asian resilience despite oil pressure is constructive but not US cash confirmation. Export restrictions remain conditional; differing inflation forecasts do not constitute a release surprise.",
         "threeDayPath": "Monday tests cash breadth and semiconductor participation after expiration and reconstitution. Tuesday consumer confidence and Paychex/KB Home earnings test demand. Wednesday PCE, GDP and durable goods are the primary macro test; holiday liquidity may amplify surprises.",
         "bullCase": "Sustained positive futures followed by SOX outperformance, broad cash participation and easing yields would support a bullish upgrade. Softer inflation could reinforce this if rates respond.",
         "bearCase": "Oil supply escalation, a sustained 10Y move above 5%, widening volatility and renewed chip weakness would invalidate the recovery. Export-control developments could compound the pressure, but their impact remains conditional.",
