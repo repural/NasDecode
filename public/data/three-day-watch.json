@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-21T19:28:00.000Z",
+  "updated": "2026-12-21T23:28:00.000Z",
   "horizon": [
-    "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "archive": {
     "legacyPath": "data/history/three-day-watch/legacy-through-2026-11-10.json",
@@ -16,165 +16,157 @@
   "entries": [
     {
       "date": "2026-12-21",
-      "timeET": "14:28",
+      "timeET": "18:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "QQQ -0.15%, SOX -1.92%, score -21; narrow megacap support offsets persistent semiconductor and rate pressure. No confirmed broad risk-off shift.",
+      "summary": "Nasdaq +0.52% at close; QQQ +0.19% at repository checkpoint, score -28. Lower volatility offsets weak semiconductor leadership and restrictive yields. PCE dominates the next three sessions.",
       "bullish": [
-        "Nasdaq +0.26% at repository checkpoint; Reuters reports megacap support and positive broad indexes.",
-        "Volatility remains below recent stress levels on earlier readings; current readings unavailable."
+        "Four-session broad market rebound; Nasdaq closed higher.",
+        "VXN and VIX declined at the repository checkpoint."
       ],
       "bearish": [
-        "SOX trails Nasdaq by 2.18 percentage points; QQQ negative and breadth mixed.",
-        "10Y 5.016%, 2Y 4.858%; Reuters reports 85% January hike probability and AP Brent $90.37."
+        "Reuters reported intraday SOX weakness despite megacap gains; closing SOX quote unavailable.",
+        "10Y near 5.02%, oil higher and January hike probability around 85%."
       ],
       "observations": [
         {
           "metric": "QQQ",
-          "value": -0.15,
+          "value": 0.19,
           "unit": "percent daily change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
         },
         {
           "metric": "Nasdaq",
-          "value": 0.26,
+          "value": 0.52,
           "unit": "percent daily change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+          "sourceTime": "2026-12-21 closing report",
+          "quality": "Reported; exact quote timestamp unavailable"
         },
         {
           "metric": "SOX",
-          "value": -1.92,
+          "value": -1.9,
           "unit": "percent daily change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "source": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Brises%2Bas%2Bmegacaps%2Bextend%2Brally%2C%2Boffset%2Bchip%2Bweakness/27498252.html",
+          "sourceTime": "2026-12-21 intraday",
+          "quality": "Stale intraday report; closing value unavailable"
         },
         {
           "metric": "SOX relative strength",
-          "value": -2.18,
+          "value": null,
           "unit": "percentage points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "source": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Brises%2Bas%2Bmegacaps%2Bextend%2Brally%2C%2Boffset%2Bchip%2Bweakness/27498252.html",
+          "sourceTime": "2026-12-21",
+          "quality": "Missing synchronized closing SOX and Nasdaq pair"
         },
         {
           "metric": "Nasdaq Score",
-          "value": -21,
+          "value": -28,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
         },
         {
-          "metric": "10Y repository",
+          "metric": "2Y",
+          "value": 4.86,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
+        },
+        {
+          "metric": "10Y",
           "value": 5.016,
           "unit": "percent yield",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
-        },
-        {
-          "metric": "2Y repository",
-          "value": 4.858,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
         },
         {
           "metric": "Treasury curve",
-          "value": 15.8,
-          "unit": "basis points",
+          "value": 15.6,
+          "unit": "basis points; calculated from checkpoint",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Calculated from same checkpoint; underlying quote synchronization unverified"
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
+        },
+        {
+          "metric": "VXN",
+          "value": 22.7,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
+        },
+        {
+          "metric": "VIX",
+          "value": 17,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
         },
         {
           "metric": "Breadth",
           "value": "Mixed",
-          "unit": "qualitative",
+          "unit": "qualitative; quantitative breadth missing",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Repository checkpoint; underlying quote time unverified"
+          "sourceTime": "2026-12-21 16:38 ET",
+          "quality": "Repository checkpoint; underlying quote timestamp unverified"
+        },
+        {
+          "metric": "10Y reported",
+          "value": 5.02,
+          "unit": "percent yield",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+          "sourceTime": "2026-12-21 closing report",
+          "quality": "Reported; exact quote timestamp unavailable"
         },
         {
           "metric": "January Fed hike probability",
           "value": 85,
-          "unit": "percent probability",
+          "unit": "percent probability; market estimate",
           "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
-          "sourceTime": "2026-12-21 intraday report",
-          "quality": "Market-implied estimate; exact time unavailable"
+          "sourceTime": "2026-12-21 closing report",
+          "quality": "Reported; exact quote timestamp unavailable"
         },
         {
           "metric": "Brent",
-          "value": 90.37,
+          "value": 90.61,
           "unit": "USD/barrel",
-          "source": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2",
-          "sourceTime": "2026-12-21 intraday report",
-          "quality": "Contract and exact quote time unavailable"
+          "source": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-02ebc4c7",
+          "sourceTime": "2026-12-21 settlement report",
+          "quality": "Reported settlement; contract month unspecified"
         },
         {
-          "metric": "WTI",
-          "value": 81.74,
+          "metric": "WTI February",
+          "value": 81.6,
           "unit": "USD/barrel",
-          "source": "https://au.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-4845995",
-          "sourceTime": "2026-12-21 Asian session",
-          "quality": "Earlier futures quote, stale for cash session"
-        },
-        {
-          "metric": "VXN",
-          "value": null,
-          "unit": "index points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Current reading unavailable"
-        },
-        {
-          "metric": "VIX",
-          "value": null,
-          "unit": "index points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-21 13:29 ET",
-          "quality": "Current reading unavailable"
+          "source": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-02ebc4c7",
+          "sourceTime": "2026-12-21 settlement report",
+          "quality": "Reported February contract; January expired at 81.94"
         },
         {
           "metric": "Core PCE consensus",
           "value": 0.2,
           "unit": "percent month over month",
           "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7",
-          "sourceTime": "2026-12-18 calendar",
-          "quality": "Forecast not actual"
+          "sourceTime": "2026-12-18",
+          "quality": "Forecast, not actual"
         },
         {
           "metric": "Core PCE annual consensus",
           "value": 3.3,
           "unit": "percent year over year",
           "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7",
-          "sourceTime": "2026-12-18 calendar",
-          "quality": "Forecast not actual; Reuters reports 3.4%"
-        },
-        {
-          "metric": "VXN prior close",
-          "value": 23.53,
-          "unit": "index points",
-          "source": "https://www.qqqwatcher.com/forecast/2026-12-21/board/",
-          "sourceTime": "2026-12-18 close",
-          "quality": "Stale prior close"
-        },
-        {
-          "metric": "VIX earlier",
-          "value": 17.55,
-          "unit": "index points",
-          "source": "https://www.investing.com/news/stock-market-news/holidayweek-market-watchlist-pce-thin-liquidity-and-key-sp-500-levels-93CH-5098071",
-          "sourceTime": "2026-12-21 07:11 ET",
-          "quality": "Earlier reported quote; stale"
+          "sourceTime": "2026-12-18",
+          "quality": "Forecast; Reuters reports 3.4%"
         }
       ],
       "conditions": {
@@ -184,25 +176,25 @@
       },
       "upcomingEvents": [
         {
-          "date": "2026-12-21",
-          "event": "11:00 ET New York Fed SCE Labor Market Survey. Watch for post-expiration follow-through at the open. 08:30 ET National Activity Index (secondary calendar). Nasdaq-100 reconstitution flows (TradingKey, December 20).",
-          "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
-        },
-        {
           "date": "2026-12-22",
-          "event": "08:30 ET Philadelphia Fed nonmanufacturing survey. 10:00 ET Consumer Confidence and Richmond Fed manufacturing survey. Paychex before open; KB Home after close (company-confirmed dates per StockTitan). 13:00 ET 20-year Treasury auction (secondary calendar).",
-          "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
+          "event": "10:00 ET consumer confidence; Paychex and KB Home earnings scheduled.",
+          "source": "https://www.stockopedia.com/content/the-week-ahead-21-december-25-december-uk-gdp-us-inflation-paychex-kb-home-jadestone-energy-happy-christmas-1062962/"
         },
         {
           "date": "2026-12-23",
-          "event": "08:30 ET November PCE, third estimate of Q3 GDP and advance durable goods. 10:00 ET new home sales and New York Fed corporate bond market distress index. 10:30 ET EIA inventories (secondary calendar).",
-          "source": "https://www.bea.gov/news/schedule"
+          "event": "08:30 ET PCE, final Q3 GDP and durable goods; 10:00 ET new home sales.",
+          "source": "https://www.morningstar.com/markets/weekly-markets-planner-economics-calendar-corporate-stock-earnings-more"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "08:30 ET jobless claims; equities close 13:00 ET; holiday liquidity risk.",
+          "source": "https://www.morningstar.com/markets/weekly-markets-planner-economics-calendar-corporate-stock-earnings-more"
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-21T19:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-21 13:29 ET",
-        "openWatchUpdated": "2026-12-21T18:48:11+00:00",
+        "assessmentTime": "2026-12-21T23:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-21 16:38 ET",
+        "openWatchUpdated": "2026-12-21T20:14:07+00:00",
         "curatedEvents": [
           "2026-12-20-us-senate-ai-chip-export-controls",
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -421,31 +413,28 @@
         ],
         "newCuratedEvents": [],
         "newOpenWatchEvents": [],
-        "sourceQuality": "Repository, Reuters, AP, MarketWatch and US Bank calendar.",
-        "yieldScaling": "Already percent; (5.016-4.858)*100=15.8 bp; quote synchronization unverified.",
-        "marketVsCatalyst": "Observed chip underperformance; attribution to pending legislation unconfirmed.",
+        "sourceQuality": "Reuters closing report, WSJ oil settlement, repository indicators, Morningstar and US Bank calendar.",
+        "yieldScaling": "Already percent; (5.016-4.860)*100=15.6 bp; quote synchronization unverified.",
+        "marketVsCatalyst": "Observed intraday chip weakness; export-control attribution not established. PCE effects are conditional forecasts.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
-          "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2",
-          "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/bond-yields-nudge-higher-as-equity-rally-damps-haven-demand-Fkf0iDABwlsyvc1qowTb",
+          "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Brises%2Bas%2Bmegacaps%2Bextend%2Brally%2C%2Boffset%2Bchip%2Bweakness/27498252.html",
+          "https://www.wsj.com/business/energy-utilities-roundup-market-talk-02ebc4c7",
+          "https://www.morningstar.com/markets/weekly-markets-planner-economics-calendar-corporate-stock-earnings-more",
           "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7",
-          "https://au.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-4845995",
-          "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
-          "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
-          "https://www.qqqwatcher.com/forecast/2026-12-21/board/",
-          "https://www.investing.com/news/stock-market-news/holidayweek-market-watchlist-pce-thin-liquidity-and-key-sp-500-levels-93CH-5098071"
+          "https://www.stockopedia.com/content/the-week-ahead-21-december-25-december-uk-gdp-us-inflation-paychex-kb-home-jadestone-energy-happy-christmas-1062962/"
         ],
-        "dataQuality": "Current VIX/VXN and quantitative breadth missing; WTI stale; underlying quote timestamps unavailable. Directory-wide orphan scan not performed."
+        "dataQuality": "Closing SOX and synchronized relative strength unavailable; quantitative breadth missing; repository quote times unverified. Directory-wide orphan scan not performed."
       },
       "editorial": {
-        "marketOverview": "The afternoon checkpoint shows a narrow index advance alongside negative QQQ and persistent chip losses. Rates remain restrictive and breadth mixed; this is not a broad risk-on confirmation.",
-        "whatChanged": "Score deteriorated from -13 to -21, QQQ from -0.07% to -0.15%, while SOX relative weakness remains near two percentage points. Open Watch additions: 0.",
-        "marketInterpretation": "The modest deterioration raises downside risk but megacap support and positive broad indexes still offset the chip weakness. Pending export controls are a risk, not a proven cause of the price action.",
-        "threeDayPath": "Monday afternoon tests whether chip weakness spreads. Tuesday confidence, earnings and the bond auction test demand and rates. Wednesday inflation, GDP and durable goods dominate the outlook; holiday liquidity may amplify moves.",
-        "bullCase": "A semiconductor recovery, broader participation and a retreat in yields could validate the index rebound. A softer PCE reading could reduce expected tightening.",
-        "bearCase": "A deeper QQQ decline with persistent chip losses, higher oil and yields above 5.05% would favor a bearish shift, especially if inflation surprises upward.",
-        "watchNext": "Watch SOX versus QQQ, breadth, refreshed volatility, 10Y near 5.05%, export legislation and Wednesday 08:30 ET releases."
+        "marketOverview": "The broad market extended its rebound Monday, but the technology internals remain less convincing than the headline Nasdaq close. The repository score is negative despite lower volatility, and elevated rates and oil keep valuation and inflation risks alive.",
+        "whatChanged": "Compared with the published 14:28 assessment, QQQ improved from -0.15% to +0.19% at the later checkpoint, while the score deteriorated from -21 to -28. Volatility readings are now available. Open Watch additions: 0.",
+        "marketInterpretation": "Megacap support and declining volatility argue against a broad risk-off call, but semiconductor weakness and a restrictive Treasury curve limit conviction. The export-control package remains a prospective risk rather than a proven explanation for the price move.",
+        "threeDayPath": "Tuesday tests demand through confidence and earnings. Wednesday morning inflation and GDP can reset rate expectations and dominate direction. Thursday's shortened session may magnify residual moves without providing reliable confirmation.",
+        "bullCase": "A softer inflation print, easing yields toward 4.95% and a semiconductor recovery relative to QQQ would broaden the rebound and justify an upgrade.",
+        "bearCase": "An upside inflation surprise, renewed oil strength and yields above 5.05% could pressure duration-sensitive equities. A synchronized QQQ decline and widening chip losses would support a downgrade.",
+        "watchNext": "Watch Tuesday confidence, Wednesday 08:30 ET PCE and GDP, SOX relative performance, breadth and volatility. Monitor export-control legislative developments and holiday liquidity."
       }
     }
   ]
