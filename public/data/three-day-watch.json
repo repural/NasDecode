@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-21T05:28:00.000Z",
+  "updated": "2026-12-21T06:28:00.000Z",
   "horizon": [
     "2026-12-21",
     "2026-12-22",
@@ -16,20 +16,20 @@
   "entries": [
     {
       "date": "2026-12-21",
-      "timeET": "00:28",
+      "timeET": "01:28",
       "bias": "Neutral — cautious, weak internal confirmation",
       "previousBias": "Neutral — cautious, weak internal confirmation",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Neutral cautious; score 0, risk 50. Asian gains support sentiment but oil and rates constrain conviction.",
+      "summary": "Neutral cautious; score -3, risk 43. Asian gains support sentiment; high yields and weak US chip confirmation constrain conviction.",
       "bullish": [
         "Friday Nasdaq +1.92%, QQQ +1.57%, breadth 1.69:1 (historical).",
-        "Asian chip sentiment improves; TSMC +3.3%, KOSPI +1.9% reported."
+        "Asian gains include Taiwan +2.9%; US cash follow-through untested."
       ],
       "bearish": [
         "Friday SOX lagged Nasdaq by 1.78 percentage points.",
-        "Brent above $90, January hike pricing around 83%, 10Y near 5%.",
+        "10Y repository 4.985%, Brent above $90 and January hike pricing around 83%.",
         "Proposed export controls remain conditional."
       ],
       "observations": [
@@ -450,26 +450,10 @@
           "quality": "Reported observed futures change, not expected impact"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": 0,
-          "unit": "score /100",
-          "sourceTime": "2026-12-20 20:28 ET",
-          "quality": "Repository checkpoint; underlying quote timestamp unverified",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
-        },
-        {
           "metric": "Consolidation risk",
           "value": 50,
           "unit": "score /100",
           "sourceTime": "2026-12-20 20:28 ET",
-          "quality": "Repository checkpoint; underlying quote timestamp unverified",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
-        },
-        {
-          "metric": "10Y repository",
-          "value": 4.981,
-          "unit": "percent yield",
-          "sourceTime": "2026-12-20 23:29 ET",
           "quality": "Repository checkpoint; underlying quote timestamp unverified",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json"
         },
@@ -610,22 +594,6 @@
           "quality": "Reported observation; not synchronized with earlier quotes; oil contract unspecified"
         },
         {
-          "metric": "VXN repository",
-          "value": 23.53,
-          "unit": "index points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-20 23:29 ET",
-          "quality": "Repository checkpoint; underlying quote timestamp unverified"
-        },
-        {
-          "metric": "10Y repository",
-          "value": 4.981,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-20 23:29 ET",
-          "quality": "Repository checkpoint; underlying quote timestamp unverified"
-        },
-        {
           "metric": "Brent Reuters",
           "value": 90.53,
           "unit": "USD/barrel",
@@ -664,6 +632,46 @@
           "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
           "sourceTime": "2026-12-21 Asian session report; exact quote time unavailable",
           "quality": "Reported observation; oil contract unspecified; Fed probability is implied, not policy"
+        },
+        {
+          "metric": "10Y repository",
+          "value": 4.985,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 00:29 ET",
+          "quality": "Underlying quote timestamp unverified; not synchronized with 2Y"
+        },
+        {
+          "metric": "VXN repository",
+          "value": 23.53,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 00:29 ET",
+          "quality": "Underlying quote timestamp unverified"
+        },
+        {
+          "metric": "Nasdaq Score",
+          "value": -3,
+          "unit": "score /100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 00:29 ET",
+          "quality": "Derived indicator"
+        },
+        {
+          "metric": "Consolidation Risk",
+          "value": 43,
+          "unit": "score /100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-21 00:29 ET",
+          "quality": "Derived indicator"
+        },
+        {
+          "metric": "Taiwan Taiex",
+          "value": 2.9,
+          "unit": "percent change",
+          "source": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2",
+          "sourceTime": "2026-12-21 Asian session",
+          "quality": "Reported intraday move; exact time unavailable"
         }
       ],
       "conditions": {
@@ -689,8 +697,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-21T05:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-20 23:29 ET",
+        "assessmentTime": "2026-12-21T06:28:00.000Z",
+        "repositorySnapshotUpdated": "2026-12-21 00:29 ET",
         "openWatchUpdated": "2026-12-21T05:04:36+00:00",
         "curatedEvents": [
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -978,18 +986,19 @@
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
           "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
           "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
-          "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd"
+          "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd",
+          "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
         ],
-        "dataQuality": "Friday cash breadth and SOX historical; earlier futures and Treasury pair stale. Repository checkpoint not quote time. Asian quotes exact time unavailable; oil contracts unspecified. Previous history matched snapshot; directory-wide orphan scan not performed."
+        "dataQuality": "Friday cash breadth, SOX and VIX historical; VXN and 10Y repository quote timestamps unverified. Earlier futures and 2Y stale; no synchronized current curve. Oil contracts unspecified. Previous history matched snapshot; directory-wide orphan scan not performed."
       },
       "editorial": {
-        "marketOverview": "Asian equities extend the recovery, with South Korea up 1.9% and TSMC up 3.3% in reported trading. Brent $90.53 and US crude $81.74 remain headwinds. US cash follow-through is untested.",
-        "whatChanged": "Score 0, risk 50; 213 curated IDs compared, 0 additions. Asian chip gains strengthen sentiment but do not resolve US semiconductor lag.",
-        "marketInterpretation": "Repository 10Y at 4.981% and reported January hike pricing around 83% constrain valuation upside. These are not synchronized live quotes. Export controls remain a conditional risk rather than an observed US cash reaction.",
-        "threeDayPath": "Monday tests post-expiration and reconstitution flows. Tuesday confidence and Paychex/KB Home earnings offer demand signals. Wednesday 08:30 ET PCE, GDP and durable goods could reprice rates in thin holiday liquidity.",
-        "bullCase": "Sustained QQQ gains with SOX leadership, positive breadth and easing yields would justify an upgrade. Asian chip gains alone are insufficient; softer PCE would help if rates confirm.",
-        "bearCase": "Oil supply stress or hotter inflation could lift yields and compress AI valuations. A sustained 10Y above 5% alongside rising VXN and narrowing breadth would undermine recovery.",
-        "watchNext": "Monitor Monday cash SOX versus QQQ, breadth and VXN, and synchronized rates and oil. Tuesday confidence precedes Wednesday macro releases. Do not treat stale futures as current cash confirmation."
+        "marketOverview": "Asian equities remain broadly positive, including Taiwan up 2.9% in AP reporting. US cash markets have not opened; earlier positive futures and elevated oil are not synchronized with current rates.",
+        "whatChanged": "Repository score moved from 0 to -3, consolidation risk from 50 to 43; 213 Open Watch IDs compared, 0 new. No directional break established.",
+        "marketInterpretation": "The 10Y repository reading of 4.985% and reported 83% January hike pricing constrain valuations. Chip export legislation is a conditional risk, not a measured US cash reaction. Friday semiconductor lag remains unresolved.",
+        "threeDayPath": "Monday tests reconstitution and post-expiration flows. Tuesday confidence and Paychex/KB Home earnings offer demand signals. Wednesday PCE, GDP and durable goods at 08:30 ET can reprice rates in thin holiday liquidity.",
+        "bullCase": "Sustained SOX outperformance and positive breadth alongside easing yields would validate recovery. Softer PCE could help if rates confirm.",
+        "bearCase": "Oil supply stress or hot PCE could push yields higher; a sustained 10Y above 5% with rising VXN and narrowing breadth would undermine recovery.",
+        "watchNext": "Watch Monday cash QQQ and SOX relative strength, breadth, VXN and synchronized Treasury and oil quotes. Tuesday confidence and Wednesday macro remain key."
       }
     }
   ]
