@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-23T17:28:00Z",
+  "updated": "2026-12-23T21:28:00Z",
   "horizon": [
-    "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "archive": {
     "legacyPath": "data/history/three-day-watch/legacy-through-2026-11-10.json",
@@ -16,45 +16,101 @@
   "entries": [
     {
       "date": "2026-12-23",
-      "timeET": "12:28",
+      "timeET": "16:28",
       "bias": "Neutral — heightened semiconductor and oil downside risk",
       "previousBias": "Neutral — heightened semiconductor and oil downside risk",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "QQQ rebounds despite hotter headline PCE, but weak internal leadership and elevated yields keep the outlook neutral. Oil and volatility relief cushion downside.",
+      "summary": "Closing rebound and improved breadth offset some immediate downside pressure, but elevated yields and unresolved chip export policy keep the three-session bias neutral.",
       "bullish": [
-        "QQQ +0.44% at 10:47 ET repository checkpoint; volatility lower.",
-        "Brent and WTI down sharply in morning reporting; chip stocks stabilizing."
+        "Nasdaq closed +1.14%; chip leaders rebounded.",
+        "Nasdaq-100 breadth improved to 72% at 15:02 ET; Brent and US crude declined."
       ],
       "bearish": [
-        "Headline PCE 3.8% versus 3.7% expected; January hike probability reported 85%.",
-        "Mega-cap basket -0.30% and semiconductor leadership negative at checkpoint; export bill remains pending."
+        "10Y remains near 5.03%; headline/core PCE 3.8%/3.4% YoY.",
+        "Semiconductor relative leadership not confirmed; export legislation signature remains unverified."
       ],
       "observations": [
         {
+          "metric": "Nasdaq Composite",
+          "value": 1.14,
+          "unit": "percent daily change",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
+        },
+        {
+          "metric": "Nasdaq Composite close",
+          "value": 25028.96,
+          "unit": "index points",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
+        },
+        {
           "metric": "QQQ",
-          "value": 0.44,
+          "value": 0.88,
           "unit": "percent daily change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Repository checkpoint; quote timestamp unverified"
+          "sourceTime": "Dec 23 15:02 ET",
+          "quality": "Intraday repository checkpoint; not closing quote"
         },
         {
           "metric": "Nasdaq Score",
-          "value": -27,
+          "value": -2,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Repository checkpoint; quote timestamp unverified"
+          "sourceTime": "Dec 23 15:02 ET",
+          "quality": "Intraday repository checkpoint; not closing quote"
+        },
+        {
+          "metric": "Breadth",
+          "value": 72,
+          "unit": "percent advancing",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 23 15:02 ET",
+          "quality": "Intraday repository checkpoint; not closing quote"
         },
         {
           "metric": "Mega-cap basket",
-          "value": -0.3,
+          "value": 0.53,
           "unit": "percent daily change",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Repository checkpoint; quote timestamp unverified"
+          "sourceTime": "Dec 23 15:02 ET",
+          "quality": "Intraday repository checkpoint; not closing quote"
+        },
+        {
+          "metric": "2Y",
+          "value": 4.867,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 23 15:02 ET",
+          "quality": "Intraday repository checkpoint; not closing quote"
+        },
+        {
+          "metric": "10Y",
+          "value": 5.027,
+          "unit": "percent yield",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
+        },
+        {
+          "metric": "Treasury curve",
+          "value": 16,
+          "unit": "basis points",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd ; https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 23 15:02 ET and closing recap",
+          "quality": "Estimated unsynchronized spread: (5.027-4.867)*100"
+        },
+        {
+          "metric": "SOX relative strength",
+          "value": null,
+          "unit": "percentage points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 23 15:02 ET",
+          "quality": "Mixed leadership; numerical close unavailable"
         },
         {
           "metric": "VXN",
@@ -62,7 +118,7 @@
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Repository checkpoint; quote timestamp unverified"
+          "quality": "Stale earlier-session observation; not refreshed"
         },
         {
           "metric": "VIX",
@@ -70,71 +126,7 @@
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Repository checkpoint; quote timestamp unverified"
-        },
-        {
-          "metric": "2Y",
-          "value": 4.869,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Repository checkpoint; quote timestamp unverified"
-        },
-        {
-          "metric": "SOX relative strength",
-          "value": null,
-          "unit": "percentage points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Missing numeric quote; qualitative weakness/mixed breadth"
-        },
-        {
-          "metric": "Breadth",
-          "value": null,
-          "unit": "percent advancing",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 10:47 ET",
-          "quality": "Missing numeric quote; qualitative weakness/mixed breadth"
-        },
-        {
-          "metric": "10Y",
-          "value": 5.03,
-          "unit": "percent yield",
-          "source": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
-          "sourceTime": "Dec 23 intraday; exact time unavailable",
-          "quality": "Reported; unsynchronized"
-        },
-        {
-          "metric": "Treasury curve",
-          "value": null,
-          "unit": "basis points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23",
-          "quality": "Missing synchronized pair; no calculation"
-        },
-        {
-          "metric": "Brent",
-          "value": 91.09,
-          "unit": "USD/barrel",
-          "source": "https://www.nasdaq.com/articles/futures-suggest-wall-street-open-mostly",
-          "sourceTime": "Dec 23 07:55 ET publication",
-          "quality": "Morning quote; stale"
-        },
-        {
-          "metric": "WTI",
-          "value": 82.1,
-          "unit": "USD/barrel",
-          "source": "https://www.nasdaq.com/articles/futures-suggest-wall-street-open-mostly",
-          "sourceTime": "Dec 23 07:55 ET publication",
-          "quality": "Morning quote; stale"
-        },
-        {
-          "metric": "Headline PCE",
-          "value": 3.8,
-          "unit": "percent YoY",
-          "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-23-2026-12405915",
-          "sourceTime": "Dec 23 morning",
-          "quality": "Reported actual"
+          "quality": "Stale earlier-session observation; not refreshed"
         },
         {
           "metric": "January Fed hike probability",
@@ -142,65 +134,81 @@
           "unit": "percent",
           "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-23-2026-12405915",
           "sourceTime": "Dec 23 morning",
-          "quality": "Reported market pricing; not live"
+          "quality": "Stale earlier-session observation; not refreshed"
         },
         {
-          "metric": "SOX prior close",
-          "value": -4.57,
-          "unit": "percent daily change",
-          "source": "https://velocityfinancialbrokers.com/research/daily/2026-12-23-daily-market-report.pdf",
-          "sourceTime": "Dec 22 close",
-          "quality": "Prior session"
+          "metric": "Brent",
+          "value": 88.13,
+          "unit": "USD/barrel",
+          "source": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
         },
         {
-          "metric": "Nasdaq prior close",
-          "value": -1.08,
-          "unit": "percent daily change",
-          "source": "https://velocityfinancialbrokers.com/research/daily/2026-12-23-daily-market-report.pdf",
-          "sourceTime": "Dec 22 close",
-          "quality": "Prior session"
+          "metric": "WTI",
+          "value": 81.29,
+          "unit": "USD/barrel",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
+        },
+        {
+          "metric": "Headline PCE",
+          "value": 3.8,
+          "unit": "percent YoY",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
+        },
+        {
+          "metric": "Core PCE",
+          "value": 3.4,
+          "unit": "percent YoY",
+          "source": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+          "sourceTime": "Dec 23 closing recap",
+          "quality": "Reported; exact quote timestamp unavailable"
         }
       ],
       "conditions": {
-        "bullishConfirmation": "Chip relative strength recovers, oil retreats and yields ease toward 4.95%.",
-        "bearishConfirmation": "Persistent QQQ and SOX weakness spreads to breadth with oil rising and yields above 5.05%.",
-        "invalidation": "Broad leadership recovery and easing oil/rates invalidate heightened risk; synchronized broad deterioration warrants downgrade."
+        "bullishConfirmation": "SOX outperforms QQQ with broad participation and 10Y easing toward 4.95%.",
+        "bearishConfirmation": "10Y above 5.05%, renewed chip underperformance and narrowing breadth.",
+        "invalidation": "Sustained broad leadership and rate relief invalidate heightened downside risk; renewed synchronized deterioration warrants downgrade."
       },
       "upcomingEvents": [
         {
-          "date": "2026-12-23",
-          "event": "Remaining cash session; PCE already released; watch export legislation and closing breadth.",
-          "source": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-        },
-        {
           "date": "2026-12-24",
-          "event": "13:00 ET early close; thin liquidity; earnings schedule unverified.",
-          "source": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?display=b2b"
+          "event": "13:00 ET early close; initial claims listed 08:30 ET by NY Fed, timing subject to holiday changes.",
+          "source": "https://www.newyorkfed.org/research/calendars/i-dec26 ; https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
         },
         {
           "date": "2026-12-28",
-          "event": "Post-holiday reopening; macro and earnings calendar unverified.",
-          "source": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?display=b2b"
+          "event": "Regular trading resumes; Dallas Fed manufacturing survey 10:30 ET; deferred Fed statistical releases.",
+          "source": "https://www.newyorkfed.org/research/calendars/i-dec26 ; https://www.federalreserve.gov/newsevents/2026-December.htm"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "Dallas Fed Texas Retail Outlook Survey 10:30 ET; earnings schedule not verified.",
+          "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-23T17:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-23 10:47 ET",
-        "openWatchUpdated": "2026-12-23T16:28:46+00:00",
+        "assessmentTime": "2026-12-23T21:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-23 15:02 ET",
+        "openWatchUpdated": "2026-12-23T17:54:36+00:00",
         "curatedEvents": [
           "2026-12-20-us-senate-ai-chip-export-controls",
           "2026-12-17-micron-fy2027-q1-demand-warning"
         ],
-        "dataQuality": "Repository checkpoint not live; current SOX percentage, synchronized curve, exact breadth and earnings calendar unavailable. No new curated event among latest entries. History directory-wide reconciliation not completed."
+        "dataQuality": "Closing Nasdaq from WSJ/AP; QQQ, breadth and 2Y intraday only; VIX/VXN and Fed probability stale; SOX numeric close and earnings unverified. Directory-wide orphan reconciliation unavailable; latest snapshot checked."
       },
       "editorial": {
-        "marketOverview": "The morning reversal in QQQ follows a weak opening after inflation data. Lower energy prices and volatility provide relief, but negative semiconductor and mega-cap internals weaken the signal.",
-        "whatChanged": "Since the 06:28 assessment, headline PCE exceeded consensus and QQQ recovered. The score fell from -24 to -27 despite the rebound. Export legislation remains unsigned in reporting; presidential skepticism is not a veto.",
-        "marketInterpretation": "The positive index response is observed, not proof that inflation risk has disappeared. Higher short yields and weak leadership suggest a fragile relief move rather than broad risk-on confirmation.",
-        "threeDayPath": "Wednesday's remaining session tests whether the rebound broadens. Thursday's shortened session can exaggerate moves; Monday reopening tests persistence after holiday headline risk.",
-        "bullCase": "Oil relief persists, volatility stays contained and semiconductor participation improves; yields ease toward 4.95%, supporting a broader recovery.",
-        "bearCase": "Sticky inflation and export restrictions drive renewed rate pressure and chip weakness; thin holiday liquidity amplifies a reversal, especially if 10Y exceeds 5.05%.",
-        "watchNext": "Track QQQ versus SOX, advancing issues, synchronized 2Y/10Y, oil and any confirmed presidential action. Avoid treating unverified earnings or policy headlines as realized catalysts."
+        "marketOverview": "Nasdaq recovered 1.14% at the close as chip shares rebounded and oil declined. The 15:02 repository score improved to -2 from -27 at the open, with 73 of 101 Nasdaq-100 constituents advancing.",
+        "whatChanged": "Compared with 12:28, the rebound broadened and persisted into the close. Oil relief strengthened, but the 10Y stayed near 5.03%. No new curated event supersedes the existing export-control and memory-demand risks.",
+        "marketInterpretation": "The observed recovery is meaningful but does not establish a durable semiconductor leadership reversal. Inflation and discount-rate pressure remain, and lower oil is a prospective inflation benefit rather than proof of lower realized inflation.",
+        "threeDayPath": "Thursday's shortened session tests whether the rebound holds in thin liquidity. Monday reopening tests holiday headline risk and participation; Tuesday tests follow-through alongside regional activity data.",
+        "bullCase": "Continued oil relief, stable volatility and renewed chip leadership could broaden the recovery if yields ease. Positive breadth is a useful initial confirmation.",
+        "bearCase": "A renewed oil shock, export-policy escalation or rate repricing could reverse the rebound. Thin holiday trading may amplify moves, particularly if 10Y breaks 5.05%.",
+        "watchNext": "Track synchronized SOX versus QQQ, breadth, volatility, yields and confirmed presidential action. Check holiday-adjusted release times and earnings before attributing moves to scheduled catalysts."
       }
     }
   ]
