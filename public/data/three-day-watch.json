@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-23T06:28:02Z",
+  "updated": "2026-12-23T08:28:00Z",
   "horizon": [
     "2026-12-23",
     "2026-12-24",
@@ -16,20 +16,20 @@
   "entries": [
     {
       "date": "2026-12-23",
-      "timeET": "01:28",
+      "timeET": "03:28",
       "bias": "Neutral — heightened semiconductor and oil downside risk",
       "previousBias": "Neutral — heightened semiconductor and oil downside risk",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Overnight chip pressure persists; Nasdaq futures remain negative, but the repository score improves to -34. PCE remains the principal near-term test.",
+      "summary": "Pre-PCE semiconductor weakness persists; overnight futures are negative, but oil has eased in some reports. No confirmed broad reversal.",
       "bullish": [
-        "Repository score improved from -37 to -34; mega-cap leadership remains positive.",
-        "Reuters reports modest oil relief; AP reports mixed rather than uniformly negative Asian markets."
+        "Nasdaq futures recovered to -0.25% at 02:12 ET in a secondary feed; Dow futures positive.",
+        "AP reports Brent at $92.38, below prior settlement; repository mega-cap leadership positive."
       ],
       "bearish": [
-        "Prior SOX relative weakness of 3.49 percentage points persists as the last cash-session observation; export bill remains pending.",
-        "Nasdaq futures remain negative and repository 10Y is 5.020%; PCE could reinforce restrictive Fed expectations."
+        "SOX underperformed Nasdaq by 3.49 percentage points at the prior close; export legislation awaits signature.",
+        "10Y remains above 5%; Reuters reports 82.7% January hike probability ahead of PCE."
       ],
       "observations": [
         {
@@ -39,14 +39,6 @@
           "source": "https://finance.yahoo.com/quote/%5EIXIC/history/?p=%5EIXIC",
           "sourceTime": "Dec 22 close",
           "quality": "Carried forward; Prior session/checkpoint; Carried forward: Closing quote"
-        },
-        {
-          "metric": "January Fed hike probability",
-          "value": 82.7,
-          "unit": "percent probability",
-          "source": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
-          "sourceTime": "Dec 22 afternoon",
-          "quality": "Carried forward; Prior session/checkpoint; Carried forward: Reuters citing CME; not live"
         },
         {
           "metric": "Breadth",
@@ -145,14 +137,6 @@
           "quality": "Carried forward; Calculated 1951/(1951+2962)"
         },
         {
-          "metric": "Taiwan index",
-          "value": -3.4,
-          "unit": "percent change",
-          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-          "sourceTime": "Dec 23 Asian session; exact time unavailable",
-          "quality": "Carried forward; Reuters reported intraday"
-        },
-        {
           "metric": "2Y latest repository",
           "value": 4.848,
           "unit": "percent yield",
@@ -161,28 +145,12 @@
           "quality": "Carried forward; Checkpoint, unsynchronized"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": -34,
-          "unit": "score /100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 00:34 ET",
-          "quality": "Repository checkpoint"
-        },
-        {
-          "metric": "10Y latest repository",
-          "value": 5.02,
-          "unit": "percent yield",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 23 00:34 ET",
-          "quality": "Unsynchronized checkpoint"
-        },
-        {
           "metric": "VXN",
           "value": 23.72,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "Dec 23 00:34 ET",
-          "quality": "Checkpoint; underlying quote timestamp unverified"
+          "quality": "Carried forward; Checkpoint; underlying quote timestamp unverified"
         },
         {
           "metric": "VIX",
@@ -190,23 +158,7 @@
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "Dec 23 00:34 ET",
-          "quality": "Checkpoint; underlying quote timestamp unverified"
-        },
-        {
-          "metric": "Nasdaq-100 futures",
-          "value": -0.54,
-          "unit": "percent change",
-          "source": "https://marketveo.com/futures/",
-          "sourceTime": "Dec 23 03:50:37 UTC",
-          "quality": "Delayed secondary feed"
-        },
-        {
-          "metric": "Brent",
-          "value": 93.36,
-          "unit": "USD/barrel",
-          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-          "sourceTime": "Dec 23 Asian session; exact time unavailable",
-          "quality": "Reuters; AP reports conflicting Brent quote"
+          "quality": "Carried forward; Checkpoint; underlying quote timestamp unverified"
         },
         {
           "metric": "WTI",
@@ -214,7 +166,55 @@
           "unit": "USD/barrel",
           "source": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
           "sourceTime": "Dec 23 Asian session; exact time unavailable",
-          "quality": "AP reported"
+          "quality": "Carried forward; AP reported"
+        },
+        {
+          "metric": "Nasdaq Score",
+          "value": -34,
+          "unit": "score /100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-23 01:29 ET",
+          "quality": "Repository checkpoint, two hours old"
+        },
+        {
+          "metric": "10Y latest repository",
+          "value": 5.013,
+          "unit": "percent yield",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-23 01:29 ET",
+          "quality": "Repository checkpoint; not synchronized with 2Y"
+        },
+        {
+          "metric": "Nasdaq-100 futures",
+          "value": -0.25,
+          "unit": "percent change",
+          "source": "https://www.insiderfinance.io/stock-futures",
+          "sourceTime": "Dec 23 02:12 ET",
+          "quality": "Secondary delayed feed; other reports differ"
+        },
+        {
+          "metric": "Brent",
+          "value": 92.38,
+          "unit": "USD/barrel",
+          "source": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+          "sourceTime": "Dec 23 Asian session; exact time unavailable",
+          "quality": "AP; Reuters separately reports 93.36, not synchronized"
+        },
+        {
+          "metric": "January Fed hike probability",
+          "value": 82.7,
+          "unit": "percent probability",
+          "source": "https://uk.marketscreener.com/news/dollar-holds-just-shy-of-21-month-high-as-traders-eye-inflation-ce7959dada88f022",
+          "sourceTime": "Dec 23 05:24 UTC publication",
+          "quality": "Reuters citing CME; not live"
+        },
+        {
+          "metric": "Taiwan index",
+          "value": -3.6,
+          "unit": "percent change",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+          "sourceTime": "Dec 23 Asian session",
+          "quality": "Reported intraday"
         }
       ],
       "conditions": {
@@ -225,23 +225,23 @@
       "upcomingEvents": [
         {
           "date": "2026-12-23",
-          "event": "08:30 ET PCE, GDP, durable goods; core PCE consensus varies 3.3–3.4% YoY, 0.2% MoM; 10:00 new home sales. Claims date conflicting across calendars.",
-          "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7"
+          "event": "08:30 ET PCE, GDP, durable goods; Reuters consensus core PCE 3.4% YoY, headline 3.7%; 10:00 new home sales. Claims timing conflicting.",
+          "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
         },
         {
           "date": "2026-12-24",
-          "event": "13:00 ET equity early close; claims listed 08:30 by TD, holiday timing not independently resolved.",
-          "source": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?language=en"
+          "event": "13:00 ET early close; claims timing unresolved. No major earnings identified.",
+          "source": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
         },
         {
           "date": "2026-12-28",
-          "event": "Post-holiday reopening; no major earnings or macro release verified.",
-          "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+          "event": "Post-Christmas reopening; major earnings and macro schedule not independently confirmed.",
+          "source": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?language=en"
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-23T06:28:02Z",
-        "repositorySnapshotUpdated": "2026-12-23 00:34 ET",
+        "assessmentTime": "2026-12-23T08:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-23 01:29 ET",
         "openWatchUpdated": "2026-12-23T06:02:12+00:00",
         "curatedEvents": [
           "2026-12-20-us-senate-ai-chip-export-controls",
@@ -485,17 +485,17 @@
           "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
           "https://marketveo.com/futures/"
         ],
-        "dataQuality": "No synchronized fresh Treasury pair, live cash breadth or independently verified earnings calendar; claims timing unresolved. Exact history checked; directory-wide orphan reconciliation not completed. Brent reports conflict.",
+        "dataQuality": "Prior cash-session QQQ/SOX/breadth and paired Treasury curve carried forward; VXN/VIX checkpoint stale; WTI carried forward; Brent quotes differ; claims timing and Dec 28 earnings incomplete. No directory listing available; orphan check limited to known hourly paths.",
         "newEvents": []
       },
       "editorial": {
-        "marketOverview": "Technology remains under pressure overnight, with Nasdaq futures down 0.54% at 03:50 UTC and Taiwan weakness reported by Reuters. The repository score improved to -34 but the 10Y checkpoint remains above 5%.",
-        "whatChanged": "Score improved three points; VXN checkpoint is 23.72. Reuters Brent is $93.36, slightly below the previous reading, although AP reports a conflicting Brent quote. New curated IDs: none.",
-        "marketInterpretation": "A modest improvement in the score is not confirmation of a leadership reversal. Chip export restrictions remain a prospective policy risk, while the prior cash-session underperformance is observed. Rates and inflation remain restrictive.",
-        "threeDayPath": "Wednesday PCE and GDP are the main repricing tests. Thursday early close may amplify thin-market moves; Monday reopening tests durability. No major earnings independently verified.",
-        "bullCase": "Softer inflation, easing yields and oil, and recovering SOX relative strength could broaden a rebound beyond mega-caps.",
-        "bearCase": "Hot inflation or further export restrictions could prolong chip weakness; rising yields and deteriorating breadth would make a broader selloff more plausible.",
-        "watchNext": "Watch 08:30 ET releases, presidential signature status, paired yields, oil and cash-session breadth; confirm holiday moves on Monday."
+        "marketOverview": "The overnight market remains divided: technology futures are negative while Dow futures were positive at 02:12 ET. Prior-session SOX weakness and Taiwan's 3.6% decline indicate continuing chip-specific stress, while the repository score remains -34.",
+        "whatChanged": "The 02:12 ET futures reading is less negative than the prior assessment, but feeds differ and the improvement is not a cash-session reversal. AP reports oil relief while Reuters reports a higher Brent quote. New curated events: 0.",
+        "marketInterpretation": "Congressional approval is established, but presidential signature remains unconfirmed. Prior cash-session losses are observed; future revenue effects are prospective. Elevated yields and January tightening expectations constrain valuation recovery.",
+        "threeDayPath": "Wednesday's inflation and growth data are the main repricing test. Thursday's shortened session may exaggerate moves, and Monday reopening will test whether leadership changes persist. Christmas Day is excluded.",
+        "bullCase": "A softer PCE print could ease yields and Fed pricing; oil relief and a positive SOX relative-strength reversal would provide stronger confirmation than futures alone.",
+        "bearCase": "An upside inflation surprise or renewed oil disruption could reinforce tightening expectations. Persistent chip underperformance spreading into mega-caps and breadth would support a bearish reassessment.",
+        "watchNext": "Watch 08:30 ET releases, synchronized 2Y/10Y quotes, SOX versus Nasdaq at the open, VXN and breadth, and presidential action on export controls. Confirm holiday moves after reopening."
       }
     }
   ]
