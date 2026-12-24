@@ -46,67 +46,67 @@
     "name": "Macro baseline",
     "available": true,
     "outOfSampleMetrics": {
-      "observations": 189,
-      "maePct": 1.2598,
-      "rmsePct": 1.5698,
-      "outOfSampleR2": 0.8233,
-      "directionAccuracyPct": 86.2,
-      "meanResidualPct": -0.052
+      "observations": 190,
+      "maePct": 1.2538,
+      "rmsePct": 1.5657,
+      "outOfSampleR2": 0.8234,
+      "directionAccuracyPct": 86.3,
+      "meanResidualPct": -0.0523
     },
     "latest": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "predicted",
       "model": "macroBaseline",
-      "trainStart": "2026-06-30",
-      "trainEnd": "2026-12-21",
+      "trainStart": "2026-07-01",
+      "trainEnd": "2026-12-22",
       "trainingSessions": 120,
-      "actualSoxReturnPct": -4.5724,
-      "expectedSoxReturnPct": -2.3792,
-      "residualPct": -2.1932,
-      "residualZ": -1.595,
+      "actualSoxReturnPct": 1.7452,
+      "expectedSoxReturnPct": 1.8593,
+      "residualPct": -0.1141,
+      "residualZ": -0.124,
       "inputs": {
-        "qqqReturn1dPct": -1.298,
-        "ratesParallelShockBp": -0.5,
-        "curveSteepeningShockBp": 1.0,
-        "vxnReturn1dPct": 4.4934,
-        "brentReturn1dPct": 3.6309
+        "qqqReturn1dPct": 1.2059,
+        "ratesParallelShockBp": 1.0,
+        "curveSteepeningShockBp": 0.0,
+        "vxnReturn1dPct": -11.172,
+        "brentReturn1dPct": -3.4611
       },
       "regimeContext": {
-        "us10yLevelPct": 5.02,
-        "us2yLevelPct": 4.85,
-        "vxnLevel": 23.719999313354492,
-        "brentLevel": 93.9000015258789
+        "us10yLevelPct": 5.03,
+        "us2yLevelPct": 4.86,
+        "vxnLevel": 21.06999969482422,
+        "brentLevel": 90.6500015258789
       },
       "featureContributionsPct": {
-        "qqqReturn1dPct": -2.6434,
-        "ratesParallelShockBp": -0.0073,
-        "curveSteepeningShockBp": 0.0132,
-        "vxnReturn1dPct": 0.0756,
-        "brentReturn1dPct": 0.3052
+        "qqqReturn1dPct": 2.4628,
+        "ratesParallelShockBp": 0.0155,
+        "curveSteepeningShockBp": 0.0,
+        "vxnReturn1dPct": -0.203,
+        "brentReturn1dPct": -0.2707
       },
       "sensitivities": {
-        "qqqReturn1dPct": 2.036528,
-        "ratesParallelShockBp": 0.014581,
-        "curveSteepeningShockBp": 0.013194,
-        "vxnReturn1dPct": 0.016824,
-        "brentReturn1dPct": 0.084048
+        "qqqReturn1dPct": 2.042251,
+        "ratesParallelShockBp": 0.015501,
+        "curveSteepeningShockBp": 0.01124,
+        "vxnReturn1dPct": 0.018166,
+        "brentReturn1dPct": 0.078205
       },
-      "interceptPct": -0.1225
+      "interceptPct": -0.1453
     },
     "latestSensitivityInterpretation": {
-      "qqqBeta": 2.037,
-      "soxPctPer10BpParallelRates": 0.146,
-      "soxPctPer10Bp10s2sSteepening": 0.132,
-      "soxPctPer10PctVxnMove": 0.168,
-      "soxPctPer5PctBrentMove": 0.42
+      "qqqBeta": 2.042,
+      "soxPctPer10BpParallelRates": 0.155,
+      "soxPctPer10Bp10s2sSteepening": 0.112,
+      "soxPctPer10PctVxnMove": 0.182,
+      "soxPctPer5PctBrentMove": 0.391
     }
   },
   "modelB": {
     "name": "Macro + Hype",
     "available": false,
     "status": "collecting_point_in_time_hype_history",
-    "candidateHypeDays": 59,
-    "prospectiveHypeDays": 0,
+    "candidateHypeDays": 60,
+    "prospectiveHypeDays": 1,
     "minimumProspectiveHypeDaysBeforeFit": 60,
     "note": "Not fitted yet. Historical Hype is sparse and is not fabricated from future knowledge or price response."
   },
@@ -7789,6 +7789,45 @@
         "brentReturn1dPct": 0.084048
       },
       "interceptPct": -0.1225
+    },
+    "2026-12-23": {
+      "status": "predicted",
+      "model": "macroBaseline",
+      "trainStart": "2026-07-01",
+      "trainEnd": "2026-12-22",
+      "trainingSessions": 120,
+      "actualSoxReturnPct": 1.7452,
+      "expectedSoxReturnPct": 1.8593,
+      "residualPct": -0.1141,
+      "residualZ": -0.124,
+      "inputs": {
+        "qqqReturn1dPct": 1.2059,
+        "ratesParallelShockBp": 1.0,
+        "curveSteepeningShockBp": 0.0,
+        "vxnReturn1dPct": -11.172,
+        "brentReturn1dPct": -3.4611
+      },
+      "regimeContext": {
+        "us10yLevelPct": 5.03,
+        "us2yLevelPct": 4.86,
+        "vxnLevel": 21.06999969482422,
+        "brentLevel": 90.6500015258789
+      },
+      "featureContributionsPct": {
+        "qqqReturn1dPct": 2.4628,
+        "ratesParallelShockBp": 0.0155,
+        "curveSteepeningShockBp": 0.0,
+        "vxnReturn1dPct": -0.203,
+        "brentReturn1dPct": -0.2707
+      },
+      "sensitivities": {
+        "qqqReturn1dPct": 2.042251,
+        "ratesParallelShockBp": 0.015501,
+        "curveSteepeningShockBp": 0.01124,
+        "vxnReturn1dPct": 0.018166,
+        "brentReturn1dPct": 0.078205
+      },
+      "interceptPct": -0.1453
     }
   }
 }
