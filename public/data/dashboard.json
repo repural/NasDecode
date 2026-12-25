@@ -1,12 +1,12 @@
 {
-  "updatedET": "Dec 24, 2026 · 20:28 ET",
+  "updatedET": "Dec 24, 2026 · 21:28 ET",
   "nextUpdateET": "09:30 / 10:30 ET on trading weekdays",
   "groups": [
     {
       "name": "NASDAQ SETUP",
-      "signal": "negative",
-      "label": "Cautiously Negative",
-      "explanation": "⚠️ Material bearish change. Treasury yields remain the main pressure point, with the 2Y at 4.855% and the 10Y at 5.028%. Semiconductor momentum remains an important equity confirmation: SOXX has fallen for 1 consecutive session. QQQ is +2.02% over five sessions and +4.00% versus its 20-day average. Brent is -0.07% at about $90.59, providing some inflation relief.\n\nThe Nasdaq Setup is cautiously negative (-18/100, 55% confidence, deteriorating ↓). The current balance is healthy market breadth, falling oil on the supportive side versus elevated/rising Treasury yields, weaker intraday semiconductor leadership, semiconductor/AI leaders trading below their earnings AVWAPs as the main headwind.\n\nNear-term risk is concentrated in semiconductor leadership is lagging QQQ. Improvement in these conditions would strengthen the setup; further deterioration would reduce conviction."
+      "signal": "mixed",
+      "label": "Mixed / Neutral",
+      "explanation": "⚠️ Material bearish change. Treasury yields remain the main pressure point, with the 2Y at 4.855% and the 10Y at 5.028%. Semiconductor momentum remains an important equity confirmation: SOXX has fallen for 1 consecutive session. QQQ is +2.02% over five sessions and +4.00% versus its 20-day average. Brent is -0.07% at about $90.59, providing some inflation relief.\n\nThe Nasdaq Setup is mixed/neutral (-11/100, 56% confidence, deteriorating ↓). The current balance is healthy market breadth, supportive options positioning, falling oil on the supportive side versus elevated/rising Treasury yields, weaker intraday semiconductor leadership, semiconductor/AI leaders trading below their earnings AVWAPs as the main headwind.\n\nNear-term risk is concentrated in semiconductor leadership is lagging QQQ. Improvement in these conditions would strengthen the setup; further deterioration would reduce conviction."
     },
     {
       "name": "Rates / Macro",
@@ -66,7 +66,7 @@
       "latest": "Jan 27: Hike 85% / Hold 15% / Cut 0% · Mar 17: Above current 96% / Same 4% / Below 0% · Apr 28: Above current 98% / Same 2% / Below 0%",
       "direction": "Hawkish / hikes priced",
       "signal": "negative",
-      "freshness": "CME settlement 2026-12-23 · checked 2026-12-24 20:28 ET",
+      "freshness": "CME settlement 2026-12-23 · checked 2026-12-24 21:28 ET",
       "source": "CME Group 30-Day Fed Funds futures settlements; New York Fed EFFR; CME FedWatch methodology",
       "explanation": "Jan 27: Hike 85.0% · Hold 15.0% · Cut 0.0%. By Mar 17: target above current 96.0% · same 4.0% · below 0.0%. By Apr 28: target above current 97.5% · same 2.5% · below 0.0%. The nearest meeting is shown as hike/hold/cut; later meetings are aggregated versus today’s target range.",
       "currentImpact": "High",
@@ -174,6 +174,20 @@
       }
     },
     {
+      "factor": "Options positioning / sentiment",
+      "latest": "Equity P/C 0.44 | 5D avg 0.53 | ↓ call-heavy | Index 0.74 | Total 0.61",
+      "direction": "Call-heavy",
+      "signal": "positive",
+      "freshness": "Cboe daily · latest session 2026-12-24 · checked 2026-12-24 21:28 ET",
+      "source": "Cboe Daily Market Statistics — 5-session equity put/call trend; index/total context; not dealer gamma exposure",
+      "explanation": "Equity P/C 0.44 | 5D avg 0.53 | ↓ call-heavy | Index 0.74 | Total 0.61. Equity put/call is compared with its 5-session baseline; Index and Total P/C add context because index puts often reflect institutional hedging. Positioning is call-heavy and supportive; this is not dealer gamma.  VXN/VIX are falling together (VXN 20.14 (-4.41%) | VIX 14.82 (-5.48%)), so options positioning and implied volatility together lean toward improving risk appetite.",
+      "currentImpact": "High",
+      "trend": "Improving ↑",
+      "displayRank": 5,
+      "signalLabel": "🟢 Positive",
+      "scorecard": null
+    },
+    {
       "factor": "2Y Treasury yield",
       "latest": "4.855% (-1.0 bp vs prev close)",
       "direction": "Falling",
@@ -185,7 +199,7 @@
       "changeSignal": "mixed",
       "currentImpact": "Medium",
       "trend": "Stable →",
-      "displayRank": 5,
+      "displayRank": 6,
       "signalLabel": "🔴 Negative",
       "scorecard": {
         "value": "4.855%",
@@ -212,7 +226,7 @@
       "changeSignal": "mixed",
       "currentImpact": "Medium",
       "trend": "Stable →",
-      "displayRank": 6,
+      "displayRank": 7,
       "signalLabel": "🔴 Negative",
       "realYield": 2.87,
       "realYieldDate": "2026-12-24",
@@ -228,20 +242,6 @@
         "mechanism": "bull steepener"
       },
       "curveContext": "2s10s +17.3 bp (upward-sloping), bull steepener, +1.0 bp vs prev close"
-    },
-    {
-      "factor": "Options positioning / sentiment",
-      "latest": "Equity P/C 0.53 | 5D avg 0.55 | → stable | Index 0.74 | Total 0.72",
-      "direction": "Balanced",
-      "signal": "mixed",
-      "freshness": "Cboe daily · latest session 2026-12-23 · checked 2026-12-24 20:28 ET",
-      "source": "Cboe Daily Market Statistics — 5-session equity put/call trend; index/total context; not dealer gamma exposure",
-      "explanation": "Equity P/C 0.53 | 5D avg 0.55 | → stable | Index 0.74 | Total 0.72. Equity put/call is compared with its 5-session baseline; Index and Total P/C add context because index puts often reflect institutional hedging. Positioning is balanced and neutral/mixed; this is not dealer gamma.  VXN/VIX are falling together (VXN 20.14 (-4.41%) | VIX 14.82 (-5.48%)), so options positioning and implied volatility together do not currently give the same strong directional signal.",
-      "currentImpact": "Medium",
-      "trend": "Stable →",
-      "displayRank": 7,
-      "signalLabel": "🟡 Mixed",
-      "scorecard": null
     },
     {
       "factor": "Earnings AVWAP leadership",
@@ -319,7 +319,7 @@
       "latest": "No active verified release impulse",
       "direction": "Balanced data mix",
       "signal": "mixed",
-      "freshness": "No active verified surprise · checked 2026-12-24 20:28 ET",
+      "freshness": "No active verified surprise · checked 2026-12-24 21:28 ET",
       "source": "NasDecode verified macro-surprise feed",
       "explanation": "No active verified release impulse. No active verified actual-versus-consensus releases remain in the impulse window, so the factor is neutral. Upcoming releases do not affect direction before publication. Current cross-check: 2Y 4.855% (-1.0 bp vs prev close) and 10Y 5.028% (+0.0 bp vs prev close).",
       "currentImpact": "Low",
@@ -933,13 +933,13 @@
   },
   "opportunityScore": {
     "version": 5,
-    "score": 57,
-    "rawScore": 57,
+    "score": 59,
+    "rawScore": 59,
     "label": "Selective",
     "signal": "mixed",
     "type": "Recovery / dip entry",
     "components": {
-      "Directional edge": 28,
+      "Directional edge": 36,
       "Entry quality": 69,
       "Recovery confirmation": 73,
       "Macro timing": 51,
@@ -967,21 +967,21 @@
       "Entry quality 69"
     ],
     "weakestDrivers": [
-      "Directional edge 28",
+      "Directional edge 36",
       "Catalyst asymmetry 50"
     ],
-    "explanation": "Long-entry quality is selective (57/100; Recovery / dip entry). Raw weighted score 57/100. Strongest inputs: Recovery confirmation 73, Entry quality 69. Weakest: Directional edge 28, Catalyst asymmetry 50.",
+    "explanation": "Long-entry quality is selective (59/100; Recovery / dip entry). Raw weighted score 59/100. Strongest inputs: Recovery confirmation 73, Entry quality 69. Weakest: Directional edge 36, Catalyst asymmetry 50.",
     "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
   },
   "schemaVersion": 2,
   "nasdaqScore": {
-    "score": -18,
-    "rawScore": -18,
+    "score": -11,
+    "rawScore": -11,
     "previousScore": -2,
     "trend": "Deteriorating ↓",
-    "signal": "negative",
-    "label": "Cautiously Negative",
-    "confidence": 55,
+    "signal": "mixed",
+    "label": "Mixed / Neutral",
+    "confidence": 56,
     "coverage": 91,
     "model": {
       "version": 3,
@@ -1037,8 +1037,8 @@
         {
           "factor": "Options positioning / sentiment",
           "bucket": "Volatility / Positioning",
-          "strength": 0.516,
-          "effectiveWeight": 2.0,
+          "strength": 0.88,
+          "effectiveWeight": 3.0,
           "freshnessWeight": 1.0,
           "regimeMultiplier": 1.0
         },
@@ -1119,9 +1119,9 @@
         },
         {
           "bucket": "Volatility / Positioning",
-          "strength": 0.458,
-          "weight": 5.0,
-          "uncappedWeight": 5.0,
+          "strength": 0.649,
+          "weight": 6.0,
+          "uncappedWeight": 6.0,
           "cap": 7.0
         },
         {
@@ -1147,19 +1147,19 @@
         }
       ],
       "coveragePct": 91,
-      "agreementPct": 1
+      "agreementPct": 4
     },
-    "effectiveScore": -18.0
+    "effectiveScore": -11.0
   },
   "marketAnalysis": {
     "version": 2,
-    "asOfET": "2026-12-24 20:28 ET",
-    "score": -18.0,
+    "asOfET": "2026-12-24 21:28 ET",
+    "score": -11.0,
     "preMarketScore": -9.0,
     "openScore": -10.0,
     "qqqChangePct": 0.53,
     "paragraphs": [
-      "QQQ is +0.53% versus the prior close. The Nasdaq Score is -18/100 (Cautiously Negative). Score path: pre-market -9 → now -18; open -10 → now -18 (deteriorated 8 points).",
+      "QQQ is +0.53% versus the prior close. The Nasdaq Score is -11/100 (Mixed / Neutral). Score path: pre-market -9 → now -11; open -10 → now -11 (deteriorated 1 points).",
       "The main live drivers are Semiconductors are a headwind: Previous regular-session close · SOX -0.90% | Nasdaq +0.63% | SOX vs Nasdaq -1.53 pp | SOXX vs Nasdaq -1.59 pp | SMH vs Nasdaq -1.30 pp. Breadth are supportive: Previous close · Nasdaq-100 breadth: 75/101 advancing (74%) · 25 declining · 1 flat. Volatility are supportive: VXN 20.14 (-4.41%) | VIX 14.82 (-5.48%).",
       "The upside move is broadly confirmed by Nasdaq internals (semiconductors negative, mega-caps positive, breadth positive).",
       "What would change the view: improvement would require further easing in the 10Y toward/below 4.95%, semiconductors regaining leadership versus QQQ. Deterioration would be reinforced by a renewed 10Y break above roughly 5.05%, breadth narrowing materially, a material volatility expansion."
@@ -2806,7 +2806,7 @@
     "status": "inactive",
     "mode": null,
     "summary": "No persistent divergence between the macro impulse and live market response.",
-    "observedAt": "2026-12-24T20:32:37.269616-05:00",
+    "observedAt": "2026-12-24T21:32:26.661100-05:00",
     "candidateMode": null,
     "candidateSince": null,
     "persistenceMinutes": 0.0,
@@ -2817,8 +2817,8 @@
     "attenuationPct": 0.0,
     "rawRatesMacroStrength": -0.457,
     "effectiveRatesMacroStrength": -0.457,
-    "rawNasdaqScore": -18,
-    "effectiveNasdaqScore": -18,
+    "rawNasdaqScore": -11,
+    "effectiveNasdaqScore": -11,
     "components": {},
     "note": "Market Response only attenuates an existing Rates / Macro contribution; it never reverses its sign."
   },
@@ -2836,7 +2836,7 @@
     "components": {
       "Semiconductor trend": 14,
       "SOXL entry quality": 43,
-      "Market confirmation": 73,
+      "Market confirmation": 75,
       "Volatility / leverage risk": 81,
       "Rates / macro": 51,
       "Catalyst asymmetry": 50
@@ -2973,13 +2973,13 @@
     },
     "strongestDrivers": [
       "Volatility / leverage risk 81",
-      "Market confirmation 73"
+      "Market confirmation 75"
     ],
     "weakestDrivers": [
       "Semiconductor trend 14",
       "SOXL entry quality 43"
     ],
-    "explanation": "SOXL tactical entry quality is wait (45/100) for a 1–5 session horizon. Raw score 46; extension/overheating penalty 0.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Volatility / leverage risk 81, Market confirmation 73. Weakest: Semiconductor trend 14, SOXL entry quality 43.",
+    "explanation": "SOXL tactical entry quality is wait (45/100) for a 1–5 session horizon. Raw score 46; extension/overheating penalty 0.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Volatility / leverage risk 81, Market confirmation 75. Weakest: Semiconductor trend 14, SOXL entry quality 43.",
     "note": "Experimental tactical score for a daily 3x leveraged ETF. It measures entry quality, not expected return or position size."
   },
   "avwapStrategyCards": {
@@ -3300,7 +3300,7 @@
       "changePct": 0.632,
       "source": "CNBC quote service",
       "quoteTime": "2:15 PM EST",
-      "collectedAtET": "2026-12-24T20:28:54.877624-05:00",
+      "collectedAtET": "2026-12-24T21:28:53.249956-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     },
@@ -3310,7 +3310,7 @@
       "changePct": 0.711,
       "source": "CNBC quote service",
       "quoteTime": "1:41 PM EST",
-      "collectedAtET": "2026-12-24T20:28:54.877651-05:00",
+      "collectedAtET": "2026-12-24T21:28:53.249986-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     }
