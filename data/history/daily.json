@@ -213653,7 +213653,7 @@
     },
     "2026-12-25": {
       "schemaVersion": 4,
-      "timestampET": "2026-12-25T03:29:10.795686-05:00",
+      "timestampET": "2026-12-25T04:29:04.110810-05:00",
       "market": {
         ".IXIC": {
           "last": 25187.151,
@@ -213982,11 +213982,17 @@
         }
       },
       "breadth": {
-        "valid": 0,
-        "advancers": 0,
-        "decliners": 0,
-        "positivePct": null,
-        "basis": null
+        "valid": 101,
+        "advancers": 75,
+        "decliners": 25,
+        "flat": 1,
+        "positivePct": 74.0,
+        "basis": "previous_close",
+        "source": "Nasdaq-100 previous regular-session constituent breadth",
+        "freshness": "Previous regular session · 12/24/26 EST",
+        "previousCompletedPct": 74.26,
+        "changeVsPreviousCompletedPp": -0.26,
+        "comparisonDate": "2026-12-24"
       },
       "sessionLevels": {
         "Nasdaq": {
@@ -214514,7 +214520,7 @@
       },
       "validation": {
         "version": 1,
-        "snapshotPhase": "closed",
+        "snapshotPhase": "premarket",
         "modelState": {
           "nasdaqScore": {
             "score": -15,
@@ -214545,14 +214551,6 @@
               "regimeMultiplier": 1.25
             },
             {
-              "factor": "Nasdaq volatility (VXN / VIX)",
-              "bucket": "Volatility / Positioning",
-              "strength": 0.35,
-              "effectiveWeight": 1.4,
-              "freshnessWeight": 0.7,
-              "regimeMultiplier": 1.0
-            },
-            {
               "factor": "Market breadth",
               "bucket": "Breadth",
               "strength": 0.8,
@@ -214566,6 +214564,14 @@
               "strength": 0.88,
               "effectiveWeight": 3.0,
               "freshnessWeight": 1.0,
+              "regimeMultiplier": 1.0
+            },
+            {
+              "factor": "Nasdaq volatility (VXN / VIX)",
+              "bucket": "Volatility / Positioning",
+              "strength": 0.35,
+              "effectiveWeight": 1.4,
+              "freshnessWeight": 0.7,
               "regimeMultiplier": 1.0
             },
             {
@@ -214657,18 +214663,18 @@
               "cap": 9.0
             },
             {
-              "bucket": "Volatility / Positioning",
-              "strength": 0.711,
-              "weight": 4.4,
-              "uncappedWeight": 4.4,
-              "cap": 7.0
-            },
-            {
               "bucket": "Breadth",
               "strength": 0.8,
               "weight": 3.0,
               "uncappedWeight": 3.0,
               "cap": 6.0
+            },
+            {
+              "bucket": "Volatility / Positioning",
+              "strength": 0.711,
+              "weight": 4.4,
+              "uncappedWeight": 4.4,
+              "cap": 7.0
             },
             {
               "bucket": "Event Risk",
@@ -214836,7 +214842,7 @@
             "status": "inactive",
             "mode": null,
             "summary": "No persistent divergence between the macro impulse and live market response.",
-            "observedAt": "2026-12-25T03:32:50.091006-05:00",
+            "observedAt": "2026-12-25T04:32:36.403575-05:00",
             "candidateMode": null,
             "candidateSince": null,
             "persistenceMinutes": 0.0,
@@ -215036,11 +215042,17 @@
             "shape": "upward-sloping"
           },
           "nasdaqBreadth": {
-            "valid": 0,
-            "advancers": 0,
-            "decliners": 0,
-            "positivePct": null,
-            "basis": null
+            "valid": 101,
+            "advancers": 75,
+            "decliners": 25,
+            "flat": 1,
+            "positivePct": 74.0,
+            "basis": "previous_close",
+            "source": "Nasdaq-100 previous regular-session constituent breadth",
+            "freshness": "Previous regular session · 12/24/26 EST",
+            "previousCompletedPct": 74.26,
+            "changeVsPreviousCompletedPp": -0.26,
+            "comparisonDate": "2026-12-24"
           },
           "s5fi": {
             "levelPct": null,
@@ -215195,10 +215207,9 @@
         },
         "dataCompleteness": {
           "expectedFields": 18,
-          "presentFields": 16,
-          "coveragePct": 88.9,
+          "presentFields": 17,
+          "coveragePct": 94.4,
           "missing": [
-            "nasdaqBreadth",
             "s5fi"
           ]
         },
@@ -215588,12 +215599,6 @@
           "trend": "Stable →",
           "latest": "Jan 27: Hike 85% / Hold 15% / Cut 0% · Mar 17: Above current 96% / Same 4% / Below 0% · Apr 28: Above current 98% / Same 2% / Below 0%"
         },
-        "Nasdaq volatility (VXN / VIX)": {
-          "signal": "positive",
-          "currentImpact": "Medium",
-          "trend": "Improving ↑",
-          "latest": "VXN 20.14 (-4.41%) | VIX 14.82 (+0.00%)"
-        },
         "Market breadth": {
           "signal": "positive",
           "currentImpact": "High",
@@ -215605,6 +215610,12 @@
           "currentImpact": "High",
           "trend": "Improving ↑",
           "latest": "Equity P/C 0.44 | 5D avg 0.53 | ↓ call-heavy | Index 0.74 | Total 0.61"
+        },
+        "Nasdaq volatility (VXN / VIX)": {
+          "signal": "positive",
+          "currentImpact": "Medium",
+          "trend": "Improving ↑",
+          "latest": "VXN 20.14 (-4.41%) | VIX 14.82 (+0.00%)"
         },
         "2Y Treasury yield": {
           "signal": "negative",
@@ -215666,7 +215677,7 @@
         "status": "inactive",
         "mode": null,
         "summary": "No persistent divergence between the macro impulse and live market response.",
-        "observedAt": "2026-12-25T03:32:50.091006-05:00",
+        "observedAt": "2026-12-25T04:32:36.403575-05:00",
         "candidateMode": null,
         "candidateSince": null,
         "persistenceMinutes": 0.0,
