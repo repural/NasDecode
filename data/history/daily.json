@@ -220627,7 +220627,7 @@
     },
     "2026-12-28": {
       "schemaVersion": 4,
-      "timestampET": "2026-12-28T00:34:33.157743-05:00",
+      "timestampET": "2026-12-28T02:29:10.205711-05:00",
       "market": {
         ".IXIC": {
           "last": 25187.151,
@@ -220678,7 +220678,7 @@
           "dataState": "stale",
           "realTime": true,
           "marketStatus": "PRE_MKT",
-          "quoteSource": "Last NASDAQ LS, VOL From CTA",
+          "quoteSource": "Last NYSE Arca, VOL From CTA",
           "provider": "CNBC QUOTE CACHE"
         },
         "SOXX": {
@@ -220877,11 +220877,11 @@
           "provider": "CNBC Quote Cache"
         },
         "US10Y": {
-          "last": 5.011,
+          "last": 5.017,
           "open": 5.02,
           "previousClose": 5.032,
-          "changePct": -0.4173,
-          "timestamp": "12:33 AM EST",
+          "changePct": -0.2981,
+          "timestamp": "1:29 AM EST",
           "observationDate": "2026-12-28",
           "dataState": "live",
           "realTime": true,
@@ -220890,11 +220890,11 @@
           "provider": "CNBC Quote Cache"
         },
         "US2Y": {
-          "last": 4.841,
+          "last": 4.843,
           "open": 4.854,
           "previousClose": 4.858,
-          "changePct": 0.0352,
-          "timestamp": "12:33 AM EST",
+          "changePct": 0.0313,
+          "timestamp": "2:28 AM EST",
           "observationDate": "2026-12-28",
           "dataState": "live",
           "realTime": true,
@@ -220903,11 +220903,11 @@
           "provider": "CNBC Quote Cache"
         },
         "@CL.1": {
-          "last": 80.98,
+          "last": 81.01,
           "open": 80.93,
           "previousClose": 80.93,
-          "changePct": 0.06,
-          "timestamp": "12:23 AM EST",
+          "changePct": 0.1,
+          "timestamp": "2:19 AM EST",
           "observationDate": "2026-12-28",
           "dataState": "delayed_or_unspecified",
           "realTime": false,
@@ -220920,7 +220920,7 @@
           "open": 91.37,
           "previousClose": 90.8,
           "changePct": -0.17,
-          "timestamp": "6:24 AM BST",
+          "timestamp": "8:19 AM BST",
           "observationDate": "2026-12-28",
           "dataState": "delayed_or_unspecified",
           "realTime": false,
@@ -221320,8 +221320,8 @@
         "previousLevelScore": -89.6
       },
       "yieldCurve2s10s": {
-        "spreadBp": 17.0,
-        "changeBp": -0.4,
+        "spreadBp": 17.4,
+        "changeBp": 0.0,
         "shape": "upward-sloping"
       },
       "modelPerformance": {
@@ -221336,7 +221336,7 @@
         "trend": "Deteriorating ↓",
         "signal": "mixed",
         "label": "Mixed / Neutral",
-        "confidence": 56,
+        "confidence": 55,
         "coverage": 89,
         "effectiveScore": -14.0
       },
@@ -221395,7 +221395,7 @@
           "Directional edge": 32,
           "Entry quality": 72,
           "Recovery confirmation": 73,
-          "Macro timing": 56,
+          "Macro timing": 54,
           "Catalyst asymmetry": 50
         },
         "entryQualityComponents": {
@@ -221478,8 +221478,8 @@
           "observationDate": "2026-12-24"
         },
         "macroConstraint": {
-          "ratesMacroBucketStrength": -0.447,
-          "effectiveRatesMacroBucketStrength": -0.447,
+          "ratesMacroBucketStrength": -0.448,
+          "effectiveRatesMacroBucketStrength": -0.448,
           "marketResponseAttenuationPct": 0.0
         },
         "directionalScoreUnchanged": true,
@@ -221497,11 +221497,19 @@
             "trend": "Deteriorating ↓",
             "signal": "mixed",
             "label": "Mixed / Neutral",
-            "confidence": 56,
+            "confidence": 55,
             "coverage": 89,
             "effectiveScore": -14.0
           },
           "nasdaqFactorScores": [
+            {
+              "factor": "Semiconductor leadership",
+              "bucket": "Leadership",
+              "strength": -0.98,
+              "effectiveWeight": 3.22,
+              "freshnessWeight": 0.7,
+              "regimeMultiplier": 1.15
+            },
             {
               "factor": "Fed expectations",
               "bucket": "Rates / Macro",
@@ -221529,15 +221537,15 @@
             {
               "factor": "10Y Treasury Yield",
               "bucket": "Rates / Macro",
-              "strength": -0.516,
-              "effectiveWeight": 3.75,
+              "strength": -0.54,
+              "effectiveWeight": 2.5,
               "freshnessWeight": 1.0,
               "regimeMultiplier": 1.25
             },
             {
               "factor": "2Y Treasury yield",
               "bucket": "Rates / Macro",
-              "strength": -0.532,
+              "strength": -0.54,
               "effectiveWeight": 2.5,
               "freshnessWeight": 1.0,
               "regimeMultiplier": 1.25
@@ -221553,18 +221561,10 @@
             {
               "factor": "Oil (WTI / Brent)",
               "bucket": "Rates / Macro",
-              "strength": 0.018,
+              "strength": 0.012,
               "effectiveWeight": 1.25,
               "freshnessWeight": 1.0,
               "regimeMultiplier": 1.25
-            },
-            {
-              "factor": "Semiconductor leadership",
-              "bucket": "Leadership",
-              "strength": -0.98,
-              "effectiveWeight": 3.22,
-              "freshnessWeight": 0.7,
-              "regimeMultiplier": 1.15
             },
             {
               "factor": "Technology earnings calendar",
@@ -221617,10 +221617,17 @@
           ],
           "nasdaqBucketScores": [
             {
+              "bucket": "Leadership",
+              "strength": -0.848,
+              "weight": 5.92,
+              "uncappedWeight": 5.92,
+              "cap": 9.0
+            },
+            {
               "bucket": "Rates / Macro",
-              "strength": -0.447,
+              "strength": -0.448,
               "weight": 9.0,
-              "uncappedWeight": 12.5,
+              "uncappedWeight": 11.25,
               "cap": 9.0
             },
             {
@@ -221636,13 +221643,6 @@
               "weight": 3.0,
               "uncappedWeight": 3.0,
               "cap": 6.0
-            },
-            {
-              "bucket": "Leadership",
-              "strength": -0.848,
-              "weight": 5.92,
-              "uncappedWeight": 5.92,
-              "cap": 9.0
             },
             {
               "bucket": "Event Risk",
@@ -221714,7 +221714,7 @@
               "Directional edge": 32,
               "Entry quality": 72,
               "Recovery confirmation": 73,
-              "Macro timing": 56,
+              "Macro timing": 54,
               "Catalyst asymmetry": 50
             },
             "entryQualityComponents": {
@@ -221797,8 +221797,8 @@
               "observationDate": "2026-12-24"
             },
             "macroConstraint": {
-              "ratesMacroBucketStrength": -0.447,
-              "effectiveRatesMacroBucketStrength": -0.447,
+              "ratesMacroBucketStrength": -0.448,
+              "effectiveRatesMacroBucketStrength": -0.448,
               "marketResponseAttenuationPct": 0.0
             },
             "directionalScoreUnchanged": true,
@@ -221810,7 +221810,7 @@
             "status": "inactive",
             "mode": null,
             "summary": "No persistent divergence between the macro impulse and live market response.",
-            "observedAt": "2026-12-28T00:38:11.027691-05:00",
+            "observedAt": "2026-12-28T02:32:56.570570-05:00",
             "candidateMode": null,
             "candidateSince": null,
             "persistenceMinutes": 0.0,
@@ -221819,8 +221819,8 @@
             "positiveResponseScore": 40,
             "negativeResponseScore": 35,
             "attenuationPct": 0.0,
-            "rawRatesMacroStrength": -0.447,
-            "effectiveRatesMacroStrength": -0.447,
+            "rawRatesMacroStrength": -0.448,
+            "effectiveRatesMacroStrength": -0.448,
             "rawNasdaqScore": -14,
             "effectiveNasdaqScore": -14,
             "components": {},
@@ -221842,7 +221842,7 @@
               "SOXL entry quality": 46,
               "Market confirmation": 74,
               "Volatility / leverage risk": 82,
-              "Rates / macro": 55,
+              "Rates / macro": 54,
               "Catalyst asymmetry": 50
             },
             "semiconductorTrend": {
@@ -221997,16 +221997,16 @@
             "changePct": 0.0
           },
           "us10y": {
-            "close": 5.011,
-            "changeBp": -2.1
+            "close": 5.017,
+            "changeBp": -1.5
           },
           "us2y": {
-            "close": 4.841,
-            "changeBp": -1.7
+            "close": 4.843,
+            "changeBp": -1.5
           },
           "curve2s10s": {
-            "spreadBp": 17.0,
-            "changeBp": -0.4,
+            "spreadBp": 17.4,
+            "changeBp": 0.0,
             "shape": "upward-sloping"
           },
           "nasdaqBreadth": {
@@ -222106,8 +222106,8 @@
           },
           "oil": {
             "wti": {
-              "close": 80.98,
-              "changePct": 0.06
+              "close": 81.01,
+              "changePct": 0.1
             },
             "brent": {
               "close": 90.65,
@@ -222550,6 +222550,12 @@
         }
       },
       "factors": {
+        "Semiconductor leadership": {
+          "signal": "negative",
+          "currentImpact": "Very High",
+          "trend": "Deteriorating ↓",
+          "latest": "Previous regular-session close · SOX -0.90% | Nasdaq +0.63% | SOX vs Nasdaq -1.53 pp | SOXX vs Nasdaq -1.59 pp | SMH vs Nasdaq -1.30 pp"
+        },
         "Fed expectations": {
           "signal": "negative",
           "currentImpact": "High",
@@ -222570,15 +222576,15 @@
         },
         "10Y Treasury Yield": {
           "signal": "mixed",
-          "currentImpact": "High",
+          "currentImpact": "Medium",
           "trend": "Improving ↑",
-          "latest": "5.011% (-2.1 bp vs prev close)"
+          "latest": "5.017% (-1.5 bp vs prev close)"
         },
         "2Y Treasury yield": {
           "signal": "mixed",
           "currentImpact": "Medium",
           "trend": "Improving ↑",
-          "latest": "4.841% (-1.7 bp vs prev close)"
+          "latest": "4.843% (-1.5 bp vs prev close)"
         },
         "Nasdaq volatility (VXN / VIX)": {
           "signal": "positive",
@@ -222590,13 +222596,7 @@
           "signal": "mixed",
           "currentImpact": "Low",
           "trend": "Stable →",
-          "latest": "Brent $90.65 (-0.17%) | WTI $80.98 (+0.06%)"
-        },
-        "Semiconductor leadership": {
-          "signal": "negative",
-          "currentImpact": "Very High",
-          "trend": "Deteriorating ↓",
-          "latest": "Previous regular-session close · SOX -0.90% | Nasdaq +0.63% | SOX vs Nasdaq -1.53 pp | SOXX vs Nasdaq -1.59 pp | SMH vs Nasdaq -1.30 pp"
+          "latest": "Brent $90.65 (-0.17%) | WTI $81.01 (+0.10%)"
         },
         "Technology earnings calendar": {
           "signal": "mixed",
@@ -222640,7 +222640,7 @@
         "status": "inactive",
         "mode": null,
         "summary": "No persistent divergence between the macro impulse and live market response.",
-        "observedAt": "2026-12-28T00:38:11.027691-05:00",
+        "observedAt": "2026-12-28T02:32:56.570570-05:00",
         "candidateMode": null,
         "candidateSince": null,
         "persistenceMinutes": 0.0,
@@ -222649,8 +222649,8 @@
         "positiveResponseScore": 40,
         "negativeResponseScore": 35,
         "attenuationPct": 0.0,
-        "rawRatesMacroStrength": -0.447,
-        "effectiveRatesMacroStrength": -0.447,
+        "rawRatesMacroStrength": -0.448,
+        "effectiveRatesMacroStrength": -0.448,
         "rawNasdaqScore": -14,
         "effectiveNasdaqScore": -14,
         "components": {},
@@ -222672,7 +222672,7 @@
           "SOXL entry quality": 46,
           "Market confirmation": 74,
           "Volatility / leverage risk": 82,
-          "Rates / macro": 55,
+          "Rates / macro": 54,
           "Catalyst asymmetry": 50
         },
         "semiconductorTrend": {
