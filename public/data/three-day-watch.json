@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-27T23:28:00Z",
+  "updated": "2026-12-28T00:28:00Z",
   "horizon": [
     "2026-12-28",
     "2026-12-29",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2026-12-27",
-      "timeET": "18:28",
+      "timeET": "19:28",
       "bias": "Cautiously Negative — semiconductor divergence and restrictive rates",
       "previousBias": "Cautiously Negative — semiconductor divergence and restrictive rates",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Cautiously negative December 28–30; dashboard score deteriorated to -21 from -3 while consolidation risk eased to 9 from 11. Sunday futures reopened at 18:00 ET but no timestamped post-open quote was verified. Chip bill policy unchanged since previous assessment.",
+      "summary": "Cautiously negative December 28–30. Sunday NQ futures down 0.39% at 18:24 ET, providing initial downside confirmation; dashboard score improved from -21 to -19, with consolidation risk 9. Treasury auctions add scheduled rate risk.",
       "bullish": [
         "Holiday rebound: Nasdaq +0.63% Thursday; QQQ +0.43% weekly per TrendSpider.",
         "Trade truce extended through July 10; prior breadth 75/101 advancing.",
@@ -32,7 +32,7 @@
         "SOX lagged QQQ by 1.43 percentage points at prior close; SMH lost over 4% weekly.",
         "Trump now intends to allow chip bill to become law without signature; China retaliation remains a risk, not a confirmed action.",
         "10Y above 5%; reported January hike odds 85%; November PCE 3.8% versus 3.7% expected per secondary reporting.",
-        "Dashboard Nasdaq Score fell to -21 from -3; mega-cap internals negative, semiconductors and breadth mixed."
+        "Dashboard score -19; mega-cap internals negative, chips and breadth mixed; Sunday NQ down 0.39%."
       ],
       "observations": [
         {
@@ -61,10 +61,10 @@
         },
         {
           "metric": "Nasdaq Score",
-          "value": -21,
+          "value": -19,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-27 17:29 ET dashboard",
+          "sourceTime": "2026-12-27 18:28 ET dashboard",
           "quality": "Repository model checkpoint; not live quote"
         },
         {
@@ -228,20 +228,28 @@
           "quality": "Published historical observation"
         },
         {
-          "metric": "Sunday futures",
-          "value": null,
-          "unit": "percent change",
-          "source": "https://www.investing.com/indices/nq-100-futures-contracts/",
-          "sourceTime": "2026-12-27 18:28 ET",
-          "quality": "Scheduled reopen 18:00 ET; post-open quote unavailable; retrieved table still dated Dec 24"
-        },
-        {
           "metric": "S&P 500 breadth",
           "value": 88.07,
           "unit": "percent advancing (443/503)",
           "source": "https://fynxnews.com/research/closing-note/2026-12-24",
           "sourceTime": "2026-12-24 session; published 22:30 ET",
           "quality": "Historical secondary source; not Nasdaq breadth"
+        },
+        {
+          "metric": "Sunday futures",
+          "value": -0.39,
+          "unit": "percent change",
+          "source": "https://www.insiderfinance.io/stock-futures",
+          "sourceTime": "2026-12-27 18:24 ET",
+          "quality": "Timestamped secondary CME quote; not cash market"
+        },
+        {
+          "metric": "NQH27",
+          "value": 28161,
+          "unit": "index points",
+          "source": "https://www.insiderfinance.io/stock-futures",
+          "sourceTime": "2026-12-27 18:24 ET",
+          "quality": "Secondary CME quote"
         }
       ],
       "conditions": {
@@ -252,12 +260,12 @@
       "upcomingEvents": [
         {
           "date": "2026-12-28",
-          "event": "Advance goods trade balance 08:30 ET; wholesale and retail inventories (times unverified).",
+          "event": "Advance goods trade balance 08:30 ET; wholesale and retail inventories (times unverified). Dallas Fed 10:30 ET; 2Y and 5Y auctions 11:30 and 13:00 ET (secondary calendar).",
           "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8"
         },
         {
           "date": "2026-12-29",
-          "event": "FHFA and Case-Shiller home prices 09:00 ET.",
+          "event": "FHFA and Case-Shiller home prices 09:00 ET. 7Y auction 13:00 ET (secondary calendar).",
           "source": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8"
         },
         {
@@ -267,14 +275,14 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-27T23:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-27 17:29 ET",
+        "assessmentTime": "2026-12-28T00:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-27 18:28 ET",
         "openWatchUpdated": "2026-12-26T02:50:39+00:00",
         "curatedEvents": [
           "2026-12-20-us-senate-ai-chip-export-controls",
           "2026-12-17-micron-fy2027-q1-demand-warning"
         ],
-        "dataQuality": "Fresh dashboard and Open Watch read; Open Watch unchanged. Reuters/AP policy reconfirmed, no incremental enactment or response verified. Futures scheduled reopened but retrieved quotes dated Dec 24. Cash quotes historical; Treasury curve 19 bp = (5.04-4.85)*100. Dashboard TNX 5.028% already normalized. Oil, VXN, breadth and Fed odds not live. Calendar reconfirmed via US Bank and secondary earnings calendar.",
+        "dataQuality": "Open Watch unchanged. Fresh timestamped NQ quote from 18:24 ET; cash, oil, yields, breadth and volatility carried from prior observations, not independently refreshed. Treasury curve 19 bp; dashboard 10Y already normalized. Fed odds secondary. Calendar and earnings refreshed; auction times secondary.",
         "sources": [
           "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
           "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
@@ -323,17 +331,21 @@
           "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
           "https://www.investing.com/indices/nq-100-futures-contracts/",
           "https://fynxnews.com/research/closing-note/2026-12-24",
-          "https://www.helloweekends.com/hours/nq-futures"
+          "https://www.helloweekends.com/hours/nq-futures",
+          "https://www.insiderfinance.io/stock-futures",
+          "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+          "https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-dec-27-2026",
+          "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
         ]
       },
       "editorial": {
         "marketOverview": "The Christmas Eve rebound lifted Nasdaq 0.63%, but chip weakness remains a meaningful divergence. QQQ gained 0.43% weekly according to TrendSpider while SMH fell more than 4%. Thin holiday trading reduces confidence in extrapolating the rebound.",
-        "whatChanged": "The 17:29 ET dashboard score fell from -3 to -21, with mixed semiconductors and breadth and negative mega-cap internals; consolidation risk improved from 11 to 9. This is a model update rather than a new cash-market selloff. Reuters/AP reconfirm the previously reported chip bill decision. No new Open Watch event or post-reopen futures quote was verified.",
-        "marketInterpretation": "The weaker model score reinforces the existing cautious bias, but low consolidation risk and the historical broad rebound argue against escalating to outright bearish. Restrictive yields and chip export uncertainty remain the principal headwinds; no new price confirmation exists.",
-        "threeDayPath": "Monday trade and inventory releases provide an initial rates test alongside the first cash response to Sunday policy news. Tuesday housing data are secondary. Wednesday Chicago PMI and the 14:00 ET FOMC minutes are the principal scheduled catalysts. Thin liquidity can magnify surprises.",
+        "whatChanged": "Sunday NQ fell 0.39% at 18:24 ET, versus ES down 0.26%, initial evidence of technology underperformance. Dashboard improved marginally to -19 from -21; Open Watch unchanged. No new enactment or retaliation confirmed.",
+        "marketInterpretation": "Early futures weakness supports caution but does not establish chip-specific causality or Monday cash direction. Historical broad rebound and low consolidation risk temper downside conviction.",
+        "threeDayPath": "Monday trade data and Dallas Fed survey precede 2Y and 5Y auctions; Tuesday housing and 7Y auction test rate sensitivity. Wednesday Chicago PMI and Fed minutes dominate policy risk. No major earnings identified.",
         "bullCase": "A broad holiday rally could persist if chip stocks regain relative strength, the trade truce holds and yields retreat toward 4.95%. The positive prior breadth and subdued volatility offer a starting cushion, not a live signal.",
         "bearCase": "The prospect of new chip restrictions and potential Chinese countermeasures could renew semiconductor selling. A 10Y move above 5.05% or rising VXN would increase the risk that broad technology follows chips lower. No retaliation or market response is assumed.",
-        "watchNext": "Verify live NQ after the Sunday reopening, then Monday cash SOX relative to QQQ, breadth and yields. Watch the Wednesday Fed minutes and actual legislative status. A sustained chip recovery and easing yields would invalidate the cautious view."
+        "watchNext": "Monitor whether NQ weakness persists into Monday cash, SOX relative leadership, breadth and auction demand. Watch Wednesday minutes and actual chip legislation status; sustained chip recovery and easing yields invalidate caution."
       }
     }
   ]
