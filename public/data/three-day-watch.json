@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-30T08:28:03Z",
+  "updated": "2026-12-30T10:28:00Z",
   "horizon": [
     "2026-12-30",
     "2026-12-31",
@@ -16,21 +16,22 @@
   "entries": [
     {
       "date": "2026-12-30",
-      "timeET": "03:28",
+      "timeET": "05:28",
       "bias": "Cautiously Negative — semiconductor weakness persists",
       "previousBias": "Cautiously Negative — semiconductor weakness persists",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Cautiously negative baseline; overnight futures and falling oil offer relief, but prior cash semiconductor weakness and elevated yields remain. Newly curated events reinforce AI security and policy risk.",
+      "summary": "Cautiously negative baseline unchanged; modest futures recovery and cheaper oil offset by rising yields and weak chip participation. New major ASML equipment order supports sector demand visibility.",
       "bullish": [
-        "NQ futures +0.35% at 01:59 ET, delayed.",
-        "Brent and WTI down approximately 1.4% and 1.2% respectively at 02:20 ET; potential inflation relief."
+        "NQ +0.22% at 04:05 ET, delayed.",
+        "Brent $87.90, WTI below $78 in WSJ morning report.",
+        "SK hynix €6.53bn estimated ASML DUV order over two years supports equipment demand."
       ],
       "bearish": [
-        "Prior cash SOX -1.94%, relative underperformance 1.32 percentage points; breadth 39/101.",
-        "Official 10Y 5.07%; Reuters reports markets anticipate at least two 2027 hikes.",
-        "AI security and export restrictions remain risks; Kospi down 1.3% in Reuters Asian-session report."
+        "Prior SOX -1.94% and relative weakness; prior cash breadth 39/101.",
+        "10Y 5.080% and January hike probability 85% in WSJ morning report.",
+        "Korean chip weakness and export restrictions remain risks."
       ],
       "observations": [
         {
@@ -74,14 +75,6 @@
           "quality": "Stale synchronized morning curve; (5.062-4.868)*100; prior observation, not live"
         },
         {
-          "metric": "VXN",
-          "value": 21.02,
-          "unit": "index points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-29 09:29 ET",
-          "quality": "Stale carried forward; underlying time unknown; prior observation, not live"
-        },
-        {
           "metric": "Brent close report",
           "value": 89.37,
           "unit": "USD/barrel",
@@ -117,14 +110,6 @@
           "metric": "SMH vs Nasdaq",
           "value": -1.08,
           "unit": "percentage points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-29 16:42 ET",
-          "quality": "Repository checkpoint; underlying quote time not independently established; semiconductor values labeled regular-session close; prior observation, not live"
-        },
-        {
-          "metric": "10Y",
-          "value": 5.064,
-          "unit": "percent yield",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "sourceTime": "2026-12-29 16:42 ET",
           "quality": "Repository checkpoint; underlying quote time not independently established; semiconductor values labeled regular-session close; prior observation, not live"
@@ -178,28 +163,12 @@
           "quality": "Calculated (5.07-4.85)*100; prior observation, not live; retained completed-session or stale observation, not live; prior observation, not live"
         },
         {
-          "metric": "January Fed hike probability",
-          "value": 85,
-          "unit": "percent",
-          "source": "https://www.cmegroup.com/videos/2026/12/29/crude-gives-back-gains-as-fomc-minutes-loom-12-29-26.html",
-          "sourceTime": "2026-12-29 commentary; exact time unavailable",
-          "quality": "Reported CME FedWatch, not live; prior observation, not live; retained completed-session or stale observation, not live; prior observation, not live"
-        },
-        {
           "metric": "Nasdaq Composite close",
           "value": -0.61,
           "unit": "percent change",
           "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
           "sourceTime": "2026-12-29 close",
           "quality": "Reconfirmed Reuters; prior observation, not live; retained completed-session or stale observation, not live; prior observation, not live"
-        },
-        {
-          "metric": "VIX",
-          "value": 15.55,
-          "unit": "index points",
-          "source": "https://squawkflow.com/premarket",
-          "sourceTime": "2026-12-29 16:15 ET",
-          "quality": "Secondary reported close; retained completed-session or stale observation, not live; prior observation, not live"
         },
         {
           "metric": "Nasdaq-100 breadth",
@@ -227,35 +196,67 @@
         },
         {
           "metric": "NQ futures",
-          "value": 0.35,
+          "value": 0.22,
           "unit": "percent change",
           "source": "https://www.insiderfinance.io/stock-futures",
-          "sourceTime": "2026-12-30 01:59 ET",
+          "sourceTime": "2026-12-30 04:05 ET",
           "quality": "Delayed March contract"
         },
         {
+          "metric": "10Y",
+          "value": 5.08,
+          "unit": "percent yield",
+          "source": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c",
+          "sourceTime": "2026-12-30 morning; exact time unavailable",
+          "quality": "Reported, not synchronized with 2Y"
+        },
+        {
           "metric": "Brent",
-          "value": 88.15,
+          "value": 87.9,
           "unit": "USD/barrel",
-          "source": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
-          "sourceTime": "2026-12-30 02:20 ET",
-          "quality": "Reuters reported intraday"
+          "source": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c",
+          "sourceTime": "2026-12-30 morning; exact time unavailable",
+          "quality": "Reported intraday; AP alternate quote $86.05 not synchronized"
         },
         {
           "metric": "WTI",
-          "value": 77.96,
+          "value": null,
           "unit": "USD/barrel",
-          "source": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
-          "sourceTime": "2026-12-30 02:20 ET",
-          "quality": "Reuters reported intraday"
+          "source": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c",
+          "sourceTime": "2026-12-30 morning; exact time unavailable",
+          "quality": "Reported below $78; exact quote missing"
+        },
+        {
+          "metric": "January Fed hike probability",
+          "value": 85,
+          "unit": "percent",
+          "source": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c",
+          "sourceTime": "2026-12-30 morning; exact time unavailable",
+          "quality": "Reported market pricing, not live feed"
         },
         {
           "metric": "Nasdaq Score",
-          "value": -45,
+          "value": -42,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-29 22:29 ET",
-          "quality": "Repository checkpoint; stale completed-session inputs"
+          "sourceTime": "2026-12-30 03:29 ET",
+          "quality": "Repository checkpoint"
+        },
+        {
+          "metric": "VXN",
+          "value": 21.71,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-30 03:29 ET",
+          "quality": "Repository checkpoint, underlying quote time unknown"
+        },
+        {
+          "metric": "VIX",
+          "value": 15.84,
+          "unit": "index points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2026-12-30 03:29 ET",
+          "quality": "Repository checkpoint, underlying quote time unknown"
         }
       ],
       "conditions": {
@@ -281,10 +282,11 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-30T08:28:03Z",
-        "repositorySnapshotUpdated": "2026-12-29 22:29 ET",
-        "openWatchUpdated": "2026-12-30T08:27:01Z",
+        "assessmentTime": "2026-12-30T10:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-30 03:29 ET",
+        "openWatchUpdated": "2026-12-30T09:30:55Z",
         "curatedEvents": [
+          "2026-12-30-sk-hynix-asml-duv-order",
           "2026-12-29-alphabet-gemini-code-theft",
           "2026-12-20-us-senate-ai-chip-export-controls",
           "2026-12-17-micron-fy2027-q1-demand-warning",
@@ -502,9 +504,9 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [
-          "2026-12-29-alphabet-gemini-code-theft"
+          "2026-12-30-sk-hynix-asml-duv-order"
         ],
-        "dataQuality": "Fresh delayed NQ and timestamped oil; cash inputs from December 29. No synchronized live Treasury curve, VXN, VIX, breadth or Fed probability; prior values retained with timestamps. Earnings calendar carried forward, January 4 unconfirmed.",
+        "dataQuality": "Fresh delayed futures and morning reporting; exact WSJ quote times unavailable. Cash QQQ/SOX/breadth prior session, conflicting secondary QQQ quotes not substituted. No synchronized live 2Y/10Y curve; official prior curve +22bp retained. Volatility from repository checkpoint, underlying time unknown. No verified major earnings; January 4 earnings unconfirmed.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
@@ -526,17 +528,19 @@
           "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
           "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
           "https://www.stocksxray.com/stock-market-today",
-          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c",
+          "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
         ]
       },
       "editorial": {
-        "marketOverview": "Overnight NQ futures rose 0.35% at 01:59 ET, while Brent fell to $88.15 and WTI to $77.96 at 02:20 ET. Prior cash Nasdaq lost 0.61%, SOX lost 1.94% and only 39 of 101 Nasdaq-100 constituents advanced. The latest repository score is -45, based on the completed session.",
-        "whatChanged": "Compared with the persisted assessment, the score is one point lower, but delayed futures are firmer and oil has fallen. Newly curated Open Watch events: Alphabet discloses theft of code from two Gemini 4 models in material cybersecurity filing. These are newly recorded relative to the snapshot, not necessarily newly occurring.",
-        "marketInterpretation": "The futures rebound and cheaper oil reduce immediate pressure, but do not establish a reversal in US cash technology leadership. Reuters reports persistent AI security and export-policy concerns and expectations of further tightening. Actual US cash reaction to today's catalysts is not yet observable.",
-        "threeDayPath": "December 30 Chicago PMI, oil inventories and FOMC minutes are the principal tests. December 31 claims and year-end flows may amplify moves; January 4 manufacturing PMI and construction spending test participation after the holiday. No major earnings verified; January 4 schedule remains unconfirmed.",
-        "bullCase": "A sustained 10Y decline below 5.05%, improving semiconductor relative strength and majority advancing cash breadth would invalidate the negative baseline. Falling oil could help if it translates into lower inflation expectations.",
-        "bearCase": "Hawkish minutes or a renewed move toward 5.10% in the 10Y could reinforce chip and mega-cap weakness. Holiday liquidity and energy supply risks could magnify volatility.",
-        "watchNext": "Monitor cash breadth and SOX relative strength at the open, synchronized Treasury quotes and volatility, EIA inventories and actual post-minutes market reaction. Distinguish expected effects of AI security disclosures from observed prices."
+        "marketOverview": "NQ futures gained 0.22% at 04:05 ET, but the prior cash session saw Nasdaq fall 0.61% and repository SOX fall 1.94%. WSJ reports 10Y at 5.080% and Brent at $87.90. Repository score improved to -42 at 03:29 ET; this is not a fresh cash-session reading.",
+        "whatChanged": "Compared with the last persisted assessment, futures gains moderated from 0.35% to 0.22% and the repository score improved three points. Newly curated SK hynix order for ASML DUV equipment is estimated at €6.53bn over two years; terms can change. No verified post-announcement ASML price reaction.",
+        "marketInterpretation": "The equipment order improves visibility for lithography demand but does not remove memory competition or financing risk. Elevated yields and weak prior cash breadth still outweigh modest futures relief. Falling oil may ease inflation pressure, but the transmission to rates is not confirmed.",
+        "threeDayPath": "December 30 Chicago PMI, EIA inventories and FOMC minutes test inflation and policy expectations. December 31 claims and year-end flows may amplify moves. January 4 final manufacturing PMI and construction spending test participation after the holiday. Major earnings not verified.",
+        "bullCase": "Sustained 10Y below 5.05%, improving chip relative strength and majority advancing cash breadth would invalidate the negative baseline. Equipment order follow-through and cheaper oil could support a broader recovery.",
+        "bearCase": "Hawkish minutes or yields near 5.10% could deepen semiconductor and mega-cap weakness. Thin holiday liquidity and export restrictions increase downside risk; the equipment order alone cannot offset these pressures.",
+        "watchNext": "Check ASML and SOX actual cash reaction, synchronized 2Y/10Y and volatility, QQQ breadth, Chicago PMI and post-minutes repricing. Separate the expected positive equipment impact from observed returns."
       }
     }
   ]
