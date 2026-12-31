@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2026-12-31T14:28:00Z",
+  "updated": "2026-12-31T15:28:02Z",
   "horizon": [
     "2026-12-31",
     "2027-01-04",
@@ -16,69 +16,117 @@
   "entries": [
     {
       "date": "2026-12-31",
-      "timeET": "09:28",
+      "timeET": "10:28",
       "bias": "Strong Negative — hawkish minutes and broad technology selling",
       "previousBias": "Strong Negative — hawkish minutes and broad technology selling",
-      "materialChange": true,
+      "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative persists. Score -69 at 2026-12-31 06:29 ET; oil shock and hawkish rates remain dominant. Claims 188k versus 190k expected, but processing disruptions limit inference. Copper tariff now curated; technology response not isolated.",
+      "summary": "Strong Negative remains; repository score improves from -69 to -64 at 09:29 ET, with mixed internals rather than uniformly negative. Nasdaq Composite fell 0.30% at 09:32 ET. Oil and rates remain elevated; no new curated catalyst.",
       "bullish": [
-        "ASML equipment order supports demand visibility; isolated price reaction unconfirmed.",
-        "Claims rose modestly and oil/yield reversal could support recovery; claims distorted by processing disruptions."
+        "Score improved five points; mixed internals suggest selling is less uniform, but cash leadership is unconfirmed.",
+        "ASML order supports equipment demand; oil reversal and lower yields could aid recovery."
       ],
       "bearish": [
-        "Negative chip, mega-cap and breadth checkpoint; Nasdaq futures down 0.6% at 07:36 ET.",
-        "Oil surge and 10Y above 5.14% reinforce inflation pressure; copper tariff adds input-cost risk."
+        "10Y checkpoint 5.171% and oil futures up roughly 5% maintain inflation and valuation pressure.",
+        "Nasdaq cash index was down 0.30% at 09:32; Fed tightening expectations and holiday gap risk persist."
       ],
       "observations": [
         {
           "metric": "Nasdaq Score",
-          "value": -69,
+          "value": -64,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-31 06:29 ET",
-          "quality": "Repository checkpoint"
+          "sourceTime": "Dec 31 09:29 ET",
+          "quality": "Repository premarket checkpoint"
         },
         {
           "metric": "10Y",
-          "value": 5.142,
+          "value": 5.171,
           "unit": "percent yield",
-          "source": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106",
-          "sourceTime": "Dec 31 report; exact quote time unavailable",
-          "quality": "Indicative; already percent, no scaling"
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 31 09:29 ET",
+          "quality": "Checkpoint; underlying quote time unknown; already percent"
+        },
+        {
+          "metric": "2Y",
+          "value": 4.904,
+          "unit": "percent yield",
+          "source": "https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/",
+          "sourceTime": "Dec 31 08:56 ET report",
+          "quality": "Indicative matched report"
+        },
+        {
+          "metric": "2s10s",
+          "value": 23.4,
+          "unit": "basis points",
+          "source": "https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/",
+          "sourceTime": "Dec 31 08:56 ET report",
+          "quality": "Calculated from matched 5.138% and 4.904%; not live"
         },
         {
           "metric": "VXN",
           "value": 23.05,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-31 06:29 ET",
-          "quality": "Checkpoint; underlying quote time unknown"
+          "sourceTime": "Dec 31 09:29 ET",
+          "quality": "Underlying quote time unknown"
         },
         {
           "metric": "VIX",
-          "value": 17.75,
+          "value": 17.62,
           "unit": "index points",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-31 06:29 ET",
-          "quality": "Checkpoint; underlying quote time unknown"
+          "sourceTime": "Dec 31 09:29 ET",
+          "quality": "Checkpoint"
         },
         {
           "metric": "Brent",
-          "value": 88.9,
+          "value": 88.92,
           "unit": "USD/barrel",
-          "source": "https://www.nasdaq.com/articles/us-stock-futures-point-negative-open-final-trading-day",
-          "sourceTime": "Dec 31 08:24 ET report",
-          "quality": "Indicative +5.3%; quote time unknown"
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "sourceTime": "Dec 31 09:02 ET",
+          "quality": "March futures; secondary report; +5.46%"
         },
         {
           "metric": "WTI",
-          "value": 80.68,
+          "value": 80.86,
           "unit": "USD/barrel",
-          "source": "https://www.nasdaq.com/articles/us-stock-futures-point-negative-open-final-trading-day",
-          "sourceTime": "Dec 31 08:24 ET report",
-          "quality": "Indicative +5.7%; quote time unknown"
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "sourceTime": "Dec 31 06:59 ET",
+          "quality": "February futures; secondary report; +5.89%"
+        },
+        {
+          "metric": "Nasdaq Composite",
+          "value": -0.3,
+          "unit": "percent change",
+          "source": "https://finance.yahoo.com/quote/%5EIXIC/history/?_bhlid=9511eb73377d80c6303499ab256d2f672988a523&p=%5EIXIC",
+          "sourceTime": "Dec 31 09:32:27 ET",
+          "quality": "Cash session observation; delayed relative to run"
+        },
+        {
+          "metric": "QQQ",
+          "value": -0.34,
+          "unit": "percent change",
+          "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "sourceTime": "Dec 31 09:04 ET",
+          "quality": "Premarket; not cash session"
+        },
+        {
+          "metric": "Nasdaq-100 breadth",
+          "value": null,
+          "unit": "percent advancing",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 31 09:29 ET",
+          "quality": "Mixed qualitative checkpoint; exact cash breadth missing"
+        },
+        {
+          "metric": "SOX vs QQQ",
+          "value": null,
+          "unit": "percentage points",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "Dec 31 09:29 ET",
+          "quality": "Mixed semiconductor internals; synchronized cash quotes missing"
         },
         {
           "metric": "Nasdaq futures",
@@ -86,7 +134,7 @@
           "unit": "percent change",
           "source": "https://uk.finance.yahoo.com/news/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
           "sourceTime": "Dec 31 07:36 ET report",
-          "quality": "Premarket; not cash response"
+          "quality": "Carried forward; Premarket; not cash response"
         },
         {
           "metric": "Initial claims",
@@ -94,7 +142,7 @@
           "unit": "persons",
           "source": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
           "sourceTime": "Dec 31 08:30 ET release",
-          "quality": "Actual; processing disruptions"
+          "quality": "Carried forward; Actual; processing disruptions"
         },
         {
           "metric": "SOX",
@@ -102,55 +150,7 @@
           "unit": "percent change",
           "source": "https://tallacoptions.com/Indices/SOX",
           "sourceTime": "Dec 30 cash close",
-          "quality": "Stale prior assessment; Prior close independently corroborated"
-        },
-        {
-          "metric": "2Y",
-          "value": 4.839,
-          "unit": "percent yield",
-          "source": "https://www.wsj.com/finance/jgb-yields-fall-as-chip-stocks-drop-072c0b98",
-          "sourceTime": "Dec 30 close",
-          "quality": "Stale prior assessment; Prior observation; not live. Prior assessment, not live; Prior cash close"
-        },
-        {
-          "metric": "2s10s",
-          "value": 21.6,
-          "unit": "basis points",
-          "source": "https://www.wsj.com/finance/jgb-yields-fall-as-chip-stocks-drop-072c0b98",
-          "sourceTime": "Dec 30 close",
-          "quality": "Stale prior assessment; Prior observation; not live. Prior assessment, not live; Calculated from matched 5.055% and 4.839%"
-        },
-        {
-          "metric": "SOX vs QQQ",
-          "value": null,
-          "unit": "percentage points",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "Dec 31 run",
-          "quality": "Stale prior assessment; Prior observation; not live. Prior assessment, not live; Synchronized quotes unavailable"
-        },
-        {
-          "metric": "Nasdaq Composite",
-          "value": -0.83,
-          "unit": "percent change",
-          "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
-          "sourceTime": "2026-12-30 regular-session close",
-          "quality": "Stale prior assessment; Prior observation; not live. Prior assessment, not live; Carried forward; not live. Reported close"
-        },
-        {
-          "metric": "QQQ",
-          "value": -0.75,
-          "unit": "percent change",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-30 23:29 ET",
-          "quality": "Stale prior assessment; Prior observation; not live. Prior assessment, not live; Carried forward; not live. Repository checkpoint"
-        },
-        {
-          "metric": "Nasdaq-100 breadth",
-          "value": 17,
-          "unit": "percent advancing (17/101)",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-30 23:29 ET",
-          "quality": "Stale prior assessment; Prior observation; not live. Prior assessment, not live; Carried forward; not live. Repository checkpoint"
+          "quality": "Carried forward; Stale prior assessment; Prior close independently corroborated"
         },
         {
           "metric": "Fed hike probability",
@@ -158,7 +158,7 @@
           "unit": "percent",
           "source": "https://www.nasdaq.com/articles/us-stock-futures-point-negative-open-final-trading-day",
           "sourceTime": "Dec 31 08:24 ET report",
-          "quality": "January and March/April hikes anticipated; exact odds unavailable"
+          "quality": "Carried forward; January and March/April hikes anticipated; exact odds unavailable"
         }
       ],
       "conditions": {
@@ -189,8 +189,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2026-12-31T14:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-31 06:29 ET",
+        "assessmentTime": "2026-12-31T15:28:02Z",
+        "repositorySnapshotUpdated": "2026-12-31 09:29 ET",
         "openWatchUpdated": "2026-12-31T14:20:11+00:00",
         "curatedEvents": [
           "2026-12-31-us-refined-copper-tariff",
@@ -412,29 +412,26 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [],
-        "dataQuality": "Cash session not yet open; current matched 2Y/10Y and SOX/QQQ unavailable; prior close retained explicitly. Earnings dates not verified. Claims affected by cyber disruptions.",
+        "dataQuality": "Cash index observation at 09:32 is not a live 10:28 quote. QQQ premarket only; exact cash SOX relative strength and breadth missing. Matched curve uses 08:56 report, not later 10Y. Earnings dates unverified; macro calendar corroborated by Garanti.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-          "https://ca.investing.com/indices/nq-100-futures-historical-data",
-          "https://tallacoptions.com/Indices/SOX",
-          "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
-          "https://www.bls.gov/schedule/2027/01_sched.htm",
+          "https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-31-2026-12-31/",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "https://finance.yahoo.com/quote/%5EIXIC/history/?_bhlid=9511eb73377d80c6303499ab256d2f672988a523&p=%5EIXIC",
+          "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
           "https://www.garantibbvayatirim.com.tr/medium/ResearchReports-Constant-86368.vsf#page=1",
-          "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e"
+          "https://finance.yahoo.com/markets/stocks/articles/stock-market-open-eve-nyse-012128103.html"
         ],
-        "newCuratedEvents": [
-          "2026-12-31-us-refined-copper-tariff"
-        ]
+        "newCuratedEvents": []
       },
       "editorial": {
-        "marketOverview": "The latest repository checkpoint remains strongly negative at -69. Futures were down 0.6% in the 07:36 ET report while oil surged and the 10Y approached 5.142%. Cash breadth and chip leadership are not yet observable.",
-        "whatChanged": "Claims rose to 188k from revised 182k, below Reuters consensus 190k; processing disruptions reduce confidence. Open Watch newly includes US announces 15% refined copper import tariff effective January 1. Copper price response is reported, not isolated Nasdaq impact.",
-        "marketInterpretation": "Oil and copper cost pressure complicate disinflation and reinforce hawkish Fed expectations. Prior semiconductor underperformance and negative breadth remain relevant but stale. Do not combine current 10Y with prior 2Y to calculate a live curve.",
-        "threeDayPath": "December 31 thin liquidity and early bond close can amplify price changes; equities trade normally. January 4 manufacturing PMI and January 5 ISM and JOLTS test whether growth resilience keeps rates elevated. Holiday geopolitical gap risk is substantial.",
-        "bullCase": "An oil reversal and yield relief below 5.05% could support a rebound if semiconductor relative strength and cash breadth recover. ASML order is a sector-specific demand positive, not confirmed broad leadership.",
-        "bearCase": "Persistent energy gains, copper input inflation and further tightening expectations could pressure growth valuations. Weak chip and mega-cap participation would reinforce downside if confirmed after the open.",
-        "watchNext": "Monitor cash-session breadth, SOX versus QQQ, matched Treasury yields and volatility after the open. Watch geopolitical developments and January macro releases; no major earnings date verified."
+        "marketOverview": "The 09:29 repository score improved to -64 from -69, but rates and volatility remain headwinds. Nasdaq Composite was down 0.30% at 09:32; this confirms an early cash decline, not the current level.",
+        "whatChanged": "Internals shifted from negative to mixed in the repository checkpoint. The 10Y rose to 5.171% in that checkpoint, while March Brent traded at $88.92 at 09:02. Open Watch timestamp and event set are unchanged.",
+        "marketInterpretation": "A modest improvement in participation offsets some downside pressure but does not establish a reversal. Oil and copper inflation risk reinforce the hawkish Fed backdrop. The matched morning curve was +23.4 bp; do not combine it with the later 10Y.",
+        "threeDayPath": "December 31 remains exposed to thin year-end liquidity and the 14:00 recommended bond close. January 4 manufacturing PMI and January 5 ISM and JOLTS can reprice tightening expectations after the holiday. Geopolitical gap risk remains high.",
+        "bullCase": "A sustained oil reversal and 10Y below 5.05%, combined with positive semiconductor relative strength and majority advancing breadth, would undermine the bearish thesis. Equipment demand provides a sector-specific support.",
+        "bearCase": "Persistent oil gains and yields above 5.1% could compress technology valuations, especially if mixed internals turn negative again. Copper tariffs are an existing cost risk; isolated technology impact is unconfirmed.",
+        "watchNext": "Check synchronized cash SOX/QQQ, breadth, VXN and Treasury quotes; monitor oil and geopolitical news into the holiday. No major earnings date verified; PMI and JOLTS remain the next scheduled macro tests."
       }
     }
   ]
