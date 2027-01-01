@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2027-01-01T08:28:00Z",
+  "updated": "2027-01-01T09:28:00Z",
   "horizon": [
     "2027-01-04",
     "2027-01-05",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2027-01-01",
-      "timeET": "03:28",
+      "timeET": "04:28",
       "bias": "Strong Negative — hawkish minutes and broad technology selling",
       "previousBias": "Strong Negative — hawkish minutes and broad technology selling",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative unchanged; score -57. Record Korean chip exports provide a major positive fundamental catalyst, without US equity confirmation.",
+      "summary": "Strong Negative unchanged, score -57. No new curated catalyst or US cash reaction on holiday; prior oil and rate pressure corroborated.",
       "bullish": [
         "Korean chip exports $74.45bn, +258.5% YoY; positive memory demand signal, nominal value includes pricing.",
         "Mixed mega-cap internals and potential yield/oil relief support a conditional rebound."
@@ -263,6 +263,30 @@
           "source": "https://pro.thestreet.com/stock-market-today/2026-12-31",
           "sourceTime": "2026-12-31 close",
           "quality": "Corroborated prior session"
+        },
+        {
+          "metric": "Nasdaq exchange decliners/advancers",
+          "value": 3,
+          "unit": "ratio",
+          "source": "https://www.koreatimes.co.kr/amp/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
+          "sourceTime": "2026-12-31 intraday",
+          "quality": "Reuters prior session; not NDX closing breadth"
+        },
+        {
+          "metric": "Nasdaq Score",
+          "value": -57,
+          "unit": "score /100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2027-01-01 03:29 ET",
+          "quality": "Dashboard revision only"
+        },
+        {
+          "metric": "SOX",
+          "value": -1.6,
+          "unit": "percent change",
+          "source": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-31/",
+          "sourceTime": "2026-12-31 close",
+          "quality": "Secondary corroboration; prior session"
         }
       ],
       "conditions": {
@@ -310,11 +334,16 @@
           "date": "2027-01-01",
           "event": "Potential chip export-control bill enactment without signature; unconfirmed",
           "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "date": "2027-01-04",
+          "event": "Tesla deliveries expected; issuer timing unconfirmed",
+          "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-meta-spacex-amazon-tesla-buy-points-2027/"
         }
       ],
       "provenance": {
-        "assessmentTime": "2027-01-01T08:28:00Z",
-        "repositorySnapshotUpdated": "2027-01-01 02:28 ET",
+        "assessmentTime": "2027-01-01T09:28:00Z",
+        "repositorySnapshotUpdated": "2027-01-01 03:29 ET",
         "openWatchUpdated": "2027-01-01T08:27:01Z",
         "curatedEvents": [
           "2027-01-01-south-korea-record-chip-exports",
@@ -536,10 +565,8 @@
           "2026-09-30-amd-hpe-vultr-helios-order",
           "2026-09-30-us-pce-softer-than-expected"
         ],
-        "newEvents": [
-          "2027-01-01-south-korea-record-chip-exports"
-        ],
-        "dataQuality": "Holiday; prior QQQ/SOX secondary quotes carried forward. VXN underlying time unknown; exact Nasdaq breadth and live Fed probability missing. WSJ corroborates yields and reported 87% hike probability; Korean export data actual, equity impact prospective. BLS confirmed, other dates provisional.",
+        "newEvents": [],
+        "dataQuality": "Holiday; prior quotes carried forward. VXN underlying timestamp unknown; exact NDX breadth and live Fed odds missing. Reuters intraday exchange breadth not NDX close. Treasury yields in percent and curve in bp. BLS JOLTS confirmed; other calendar dates provisional.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
@@ -561,17 +588,18 @@
           "https://rahvion.com/news/daily-brief/",
           "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
           "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106",
-          "https://en.yna.co.kr/view/AEN20270101001400320"
+          "https://en.yna.co.kr/view/AEN20270101001400320",
+          "https://www.koreatimes.co.kr/amp/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
+          "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-31/",
+          "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-meta-spacex-amazon-tesla-buy-points-2027/"
         ],
-        "newCuratedEvents": [
-          "2027-01-01-south-korea-record-chip-exports"
-        ]
+        "newCuratedEvents": []
       },
       "editorial": {
         "marketOverview": "US equities are closed January 1. Nasdaq fell 0.96% to 24,493.17 December 31, its fourth consecutive loss, amid energy and rate pressure. Next sessions January 4–6.",
-        "whatChanged": "Dashboard score moved from -56 to -57; chips and breadth remain negative and mega-caps mixed. Open Watch adds Korean record chip exports corroborated by Reuters and Yonhap. No fresh US cash reaction.",
-        "marketInterpretation": "Korean export growth supports memory and AI demand, but nominal values include price effects. Prior SOX lag of 0.54 percentage points and elevated discount rates dominate near-term risk. WSJ 5.208% 10Y and rounded 4.99% 2Y imply 21.8 bp. Brent $90.33 and WTI $80.87 are prior settlements.",
-        "threeDayPath": "Monday reopening and manufacturing PMI test whether demand news offsets selling. Tuesday JOLTS 10 ET confirmed; ISM and Penguin Solutions earnings provisional. Wednesday ADP, services PMI and Fed speakers tentative. Friday payrolls outside horizon may shape positioning.",
+        "whatChanged": "Dashboard remains -57 at 03:29 ET, negative chips and breadth, mixed mega-caps. No new curated Open Watch event. Reuters corroborates prior intraday exchange breadth of three decliners per advancer; no new US cash session.",
+        "marketInterpretation": "Korean export growth supports memory and AI demand, but nominal values include price effects. Prior SOX lag of 0.54 percentage points and elevated discount rates dominate near-term risk. WSJ 5.208% 10Y and rounded 4.99% 2Y imply 21.8 bp. Brent $90.33 and WTI $80.87 are prior settlements. Secondary closing digest corroborates SOX -1.60%; reported par yields 4.98% and 5.21% imply +23 bp. No new holiday quote inferred.",
+        "threeDayPath": "Monday reopening and manufacturing PMI test whether demand news offsets selling. Tuesday JOLTS 10 ET confirmed; ISM and Penguin Solutions earnings provisional. Wednesday ADP, services PMI and Fed speakers tentative. Friday payrolls outside horizon may shape positioning. Tesla deliveries expected Monday per IBD, issuer timing unconfirmed.",
         "bullCase": "Memory and equipment could lead a relief rally if Korean export strength translates into buying and yields and oil retreat. Broad participation and SOX leadership would distinguish durable recovery from short covering.",
         "bearCase": "Energy inflation and hawkish policy may overwhelm chip demand. Negative breadth and chip leadership leave QQQ vulnerable to renewed lows; export controls and copper costs remain risks. No holiday equity reaction is claimed.",
         "watchNext": "Monitor Monday MU and SOX relative performance, QQQ breadth, oil, VXN and yields. Sustained 10Y below 5.05%, breadth above 50% and renewed chip leadership challenge the negative bias. Confirm provisional calendar and export-control enactment."
