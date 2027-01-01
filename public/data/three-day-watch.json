@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2027-01-01T04:28:00Z",
+  "updated": "2027-01-01T05:28:00Z",
   "horizon": [
     "2027-01-04",
     "2027-01-05",
@@ -15,14 +15,14 @@
   },
   "entries": [
     {
-      "date": "2026-12-31",
-      "timeET": "23:28",
+      "date": "2027-01-01",
+      "timeET": "00:28",
       "bias": "Strong Negative — hawkish minutes and broad technology selling",
       "previousBias": "Strong Negative — hawkish minutes and broad technology selling",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative remains; repository score improves from -62 to -56, mega-cap internals mixed, breadth and chips negative. No new cash session; holiday gap risk persists.",
+      "summary": "Strong Negative unchanged; score -56, no new curated events or cash trading. January 4–6 reopening risk remains high.",
       "bullish": [
         "Repository score improved six points and mega-cap internals returned to mixed; not new price action.",
         "Selective ASML equipment demand and potential oil/yield relief could support a reopening rebound."
@@ -61,8 +61,8 @@
           "value": -56,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2026-12-31 21:28 ET",
-          "quality": "Repository revised assessment, not fresh cash trading"
+          "sourceTime": "2026-12-31 23:28 ET",
+          "quality": "Latest repository revision; no new cash trading"
         },
         {
           "metric": "QQQ",
@@ -132,9 +132,9 @@
           "metric": "Brent",
           "value": 90.33,
           "unit": "USD/barrel",
-          "source": "https://edgeconsultancykw.com/us-market-wrap-31-december-2026/",
+          "source": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
           "sourceTime": "2026-12-31 settlement",
-          "quality": "Prior session; March contract reported settlement"
+          "quality": "Prior session; AP corroborates $90.33"
         },
         {
           "metric": "WTI",
@@ -191,6 +191,14 @@
           "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
           "sourceTime": "Dec 31 close",
           "quality": "Reported sector proxy; not Nasdaq constituent breadth"
+        },
+        {
+          "metric": "S&P breadth proxy",
+          "value": 37,
+          "unit": "percent above 50-day SMA",
+          "source": "https://www.bigclawd.com/reports/report-20261231-163304.md",
+          "sourceTime": "2026-12-31 16:33 ET",
+          "quality": "Secondary report; 497 stocks; not Nasdaq advancing breadth"
         }
       ],
       "conditions": {
@@ -236,8 +244,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2027-01-01T04:28:00Z",
-        "repositorySnapshotUpdated": "2026-12-31 21:28 ET",
+        "assessmentTime": "2027-01-01T05:28:00Z",
+        "repositorySnapshotUpdated": "2026-12-31 23:28 ET",
         "openWatchUpdated": "2026-12-31T23:59:27+00:00",
         "curatedEvents": [
           "2026-12-31-us-refined-copper-tariff",
@@ -459,7 +467,7 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [],
-        "dataQuality": "Holiday closure; all market quotes prior session, exact Nasdaq breadth and fresh VXN/Fed probabilities unavailable. QQQ repository return not independently confirmed; conflicting secondary quote excluded. Treasury yields already percentages; market curve 21.7 bp, par curve 23 bp. Calendar non-BLS items provisional.",
+        "dataQuality": "Holiday closure; prior-session prices only. Exact Nasdaq breadth, fresh VXN and Fed probabilities unavailable. Conflicting secondary QQQ return excluded; VIX secondary prints differ (17.69 versus 17.89). Treasury market yields already percent, curve 21.7 bp; secondary par curve 23 bp. Non-BLS calendar items provisional.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
@@ -473,18 +481,21 @@
           "https://www.bls.gov/schedule/2027/01_sched_list.htm",
           "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
           "https://kabutowire.com/en/news/us-close-2026-12-31",
-          "https://www.garantibbvayatirim.com.tr/medium/ResearchReports-Constant-86368.vsf#page=1"
+          "https://www.garantibbvayatirim.com.tr/medium/ResearchReports-Constant-86368.vsf#page=1",
+          "https://www.bls.gov/schedule/2027/",
+          "https://www.bigclawd.com/reports/report-20261231-163304.md",
+          "https://www.thestockcheck.com/pulse"
         ],
         "newCuratedEvents": []
       },
       "editorial": {
-        "marketOverview": "The last cash session ended with Nasdaq down 0.96%, SOX down 1.60% and QQQ down 1.06% according to the repository. Reuters confirms broad losses and oil and yield pressure. Friday is a holiday; these are not live returns.",
-        "whatChanged": "The latest repository checkpoint improved the score from -62 to -56 and mega-cap internals from negative to mixed, while breadth and semiconductors remain negative. This is an internal revision rather than fresh trading. New curated events: 0.",
-        "marketInterpretation": "Oil settlements of $90.33 Brent and $80.87 WTI and market yields of 4.983% and 5.200% maintain inflation and discount-rate pressure. The 21.7 bp market curve is distinct from the rounded 23 bp par curve. Hawkish minutes support tightening expectations, but live odds are unavailable. Copper tariffs are an expected input-cost headwind, not an isolated observed technology reaction.",
-        "threeDayPath": "January 4 reopening and final manufacturing PMI may reveal whether holiday risk is priced. January 5 JOLTS is confirmed at 10 ET; ISM manufacturing and Penguin Solutions earnings remain provisional. January 6 ADP and final services PMI are tentative; payrolls January 8 loom outside the horizon.",
-        "bullCase": "A reversal in oil and yields could support relief after four declining sessions. Require SOX relative leadership and broad participation rather than isolated mega-cap stabilization.",
-        "bearCase": "Persistent semiconductor weakness and broad selling leave reopening exposed to renewed oil or policy shocks. Reported chip export legislation may become law January 1, but enactment is not verified and its incremental price impact remains unknown.",
-        "watchNext": "Verify chip legislation status, holiday energy headlines and Monday reopening breadth, VXN and rates. Confirm earnings with issuer and distinguish fresh price action from repository score revisions."
+        "marketOverview": "The final 2026 cash session saw Nasdaq fall 0.96% to 24,493.17. Reuters confirms a fourth consecutive decline, with oil and yields rising. The repository retains QQQ -1.06%, SOX -1.60% and score -56. January 1 is a market holiday.",
+        "whatChanged": "The 23:28 ET repository checkpoint confirms the previous score and mixed mega-cap, negative chip and negative breadth classifications. Open Watch remains unchanged. No fresh cash-market response is observable during the holiday.",
+        "marketInterpretation": "Elevated discount rates and energy costs remain adverse for growth valuations. Market 2Y 4.983% and 10Y 5.200% imply 21.7 basis points; AP separately reports 4.99% and 5.21%. Brent $90.33 is corroborated; WTI $80.87 is a prior-session secondary quote. Copper tariff cost effects remain expected rather than isolated observed tech losses.",
+        "threeDayPath": "January 4 reopening tests whether year-end selling persists; manufacturing PMI is provisional. January 5 JOLTS at 10 ET is confirmed by BLS, while ISM and Penguin Solutions earnings remain provisional. January 6 ADP and services PMI are tentative. January 8 payrolls may influence positioning before the horizon ends.",
+        "bullCase": "A decline in oil and yields could trigger a rebound following four losing sessions. Mixed mega-cap internals offer limited support, but semiconductor relative strength and broad participation must confirm recovery.",
+        "bearCase": "Persistent chip underperformance and negative breadth make reopening vulnerable to geopolitical escalation or further tightening expectations. The tariff adds potential input-cost pressure; no incremental technology price effect can be measured during closure.",
+        "watchNext": "Monitor holiday energy and policy developments, then Monday QQQ and SOX relative returns, advancing breadth, VXN and Treasury yields. Require sustained 10Y below 5.05% and breadth above 50% for bullish confirmation. Verify issuer earnings and provisional macro dates."
       }
     }
   ]
