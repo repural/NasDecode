@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2027-01-01T14:28:00Z",
+  "updated": "2027-01-01T16:28:00Z",
   "horizon": [
     "2027-01-04",
     "2027-01-05",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2027-01-01",
-      "timeET": "09:28",
+      "timeET": "11:28",
       "bias": "Strong Negative — hawkish minutes and broad technology selling",
       "previousBias": "Strong Negative — hawkish minutes and broad technology selling",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative unchanged; repository score -57. US holiday; no new cash-session confirmation. Reuters and AP corroborate prior chip export and oil catalysts.",
+      "summary": "Strong Negative unchanged; repository score -58/100 at 2027-01-01 09:29 ET. Holiday carry-forward; no new cash-session confirmation. 0 new curated IDs.",
       "bullish": [
         "Korean chip exports $74.45bn, +258.5% YoY; positive memory demand signal, nominal value includes pricing.",
         "Mixed mega-cap internals and potential yield/oil relief support a conditional rebound."
@@ -314,11 +314,27 @@
         },
         {
           "metric": "Nasdaq Score",
-          "value": -57,
+          "value": -58,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2027-01-01 08:29 ET",
-          "quality": "Holiday repository checkpoint, not new trading"
+          "sourceTime": "2027-01-01 09:29 ET",
+          "quality": "Holiday repository checkpoint; not live trading"
+        },
+        {
+          "metric": "QQQ close",
+          "value": 662.52,
+          "unit": "USD/share",
+          "source": "https://optionmind.cloud/options/QQQ/",
+          "sourceTime": "2026-12-31 16:00 ET",
+          "quality": "Secondary close corroboration; prior session"
+        },
+        {
+          "metric": "Broad US breadth proxy",
+          "value": 38.1,
+          "unit": "percent above 50-day SMA",
+          "source": "https://frontierpicks.com/macro/",
+          "sourceTime": "2026-12-31 close",
+          "quality": "Secondary 1000-stock universe, not Nasdaq advancing breadth"
         }
       ],
       "conditions": {
@@ -354,9 +370,9 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2027-01-01T14:28:00Z",
-        "repositorySnapshotUpdated": "2027-01-01 08:29 ET",
-        "openWatchUpdated": "2027-01-01T08:27:01Z",
+        "assessmentTime": "2027-01-01T16:28:00Z",
+        "repositorySnapshotUpdated": "2027-01-01 09:29 ET",
+        "openWatchUpdated": "2027-01-01T15:26:18+00:00",
         "curatedEvents": [
           "2027-01-01-south-korea-record-chip-exports",
           "2026-12-31-us-refined-copper-tariff",
@@ -578,7 +594,7 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [],
-        "dataQuality": "US holiday; all market quotes prior session, not live. QQQ/SOX secondary close estimates; VXN timestamp and exact NDX breadth unavailable. Fed probabilities asynchronous prior reports. Treasury percent and curve bp. BLS confirmed; other calendar entries provisional.",
+        "dataQuality": "US holiday; prior-session quotes carried forward. QQQ close corroborated by secondary options source; SOX prior secondary estimate; VXN underlying timestamp unknown; exact NDX advancing breadth missing. Treasury market yields percent, curve bp. Fed probability prior reports, not live. BLS confirmed; other events provisional.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
@@ -615,18 +631,20 @@
           "https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html",
           "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
           "https://www.bls.gov/schedule/2027/home.htm",
-          "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+          "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus",
+          "https://optionmind.cloud/options/QQQ/",
+          "https://frontierpicks.com/macro/"
         ],
         "newCuratedEvents": []
       },
       "editorial": {
-        "marketOverview": "Nasdaq confirms January 1 closure; Reuters confirms Nasdaq fell 0.96% December 31, fourth consecutive decline. AP January 1 corroborates prior Brent $90.33 and WTI $80.87 settlements. No new Friday cash quotes.",
-        "whatChanged": "Repository checkpoint 2027-01-01 08:29 ET shows score -57. Open Watch has 0 new IDs. Reuters and AP corroborate prior chip exports and oil shock; no fresh US cash reaction.",
+        "marketOverview": "US markets closed January 1. Reuters confirms fourth consecutive Nasdaq decline (-0.96%) December 31; AP reports Brent $90.33 and market yields 2Y 4.99%, 10Y 5.21%, implying approximately 22 bp. These are prior-session observations, not live prices.",
+        "whatChanged": "Repository score -58 at 2027-01-01 09:29 ET; mixed semiconductor and mega-cap internals, negative breadth. Open Watch refreshed 2027-01-01T15:26:18+00:00; 0 new IDs. Secondary QQQ close $662.52 corroborates prior -1.06% move; broad US breadth proxy 38.1% above 50-day average is not Nasdaq advancing breadth. No new US cash reaction.",
         "marketInterpretation": "The prior SOX decline of 1.60% versus QQQ 1.06% implies a 0.54 percentage-point lag. Reported 2Y 4.983% and 10Y 5.200% imply 21.7 bp, not a scaled yield. Elevated oil and rate expectations constrain valuations. VXN is stale and exact Nasdaq-100 breadth unavailable; Reuters intraday exchange breadth was negative.",
-        "threeDayPath": "Monday reopening and manufacturing PMI test chip leadership against rates pressure. Tuesday JOLTS at 10 ET is confirmed by BLS; ISM and Penguin Solutions earnings remain provisional. Wednesday ADP, services PMI and Fed speakers are tentative ahead of Friday payrolls.",
+        "threeDayPath": "Monday reopening and manufacturing PMI test chip leadership against rates pressure. Tuesday JOLTS at 10 ET is confirmed by BLS; ISM and Penguin Solutions earnings remain provisional. Wednesday ADP, services PMI and Fed speakers are tentative ahead of Friday payrolls. Tesla deliveries expected Monday according to IBD; issuer timing unverified.",
         "bullCase": "Record Korean nominal chip exports support memory revenue visibility, although pricing contributes to the increase. A retreat in crude and yields could unlock a relief rally after four down sessions; sustained semiconductor leadership would be stronger confirmation than a single gap higher.",
         "bearCase": "Renewed geopolitical supply risk and hawkish Fed expectations can sustain discount-rate pressure. Weak breadth and semiconductor relative performance suggest the prior selloff was not confined to one name; copper input costs add a further potential headwind.",
-        "watchNext": "Monitor Sunday futures and Monday cash-session breadth, SOX relative strength and oil. A sustained 10Y below 5.05%, advancing breadth above 50% and renewed chip leadership would challenge the negative bias. Verify provisional calendar times and distinguish new trading from holiday carry-forward."
+        "watchNext": "Monitor Sunday futures and Monday cash-session breadth, SOX relative strength and oil. A sustained 10Y below 5.05%, advancing breadth above 50% and renewed chip leadership would challenge the negative bias. Verify provisional calendar times and distinguish new trading from holiday carry-forward. QQQ prior close $662.52 provides a reference for Monday reopening; do not treat holiday model changes as traded moves."
       }
     }
   ]
