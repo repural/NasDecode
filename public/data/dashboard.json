@@ -1,5 +1,5 @@
 {
-  "updatedET": "Jan 01, 2027 · 00:29 ET",
+  "updatedET": "Jan 01, 2027 · 01:29 ET",
   "nextUpdateET": "09:30 / 10:30 ET on trading weekdays",
   "groups": [
     {
@@ -142,7 +142,7 @@
       "latest": "Jan 27: Hike 85% / Hold 15% / Cut 0% · Mar 17: Above current 96% / Same 4% / Below 0% · Apr 28: Above current 98% / Same 2% / Below 0%",
       "direction": "Hawkish / hikes priced",
       "signal": "negative",
-      "freshness": "CME settlement 2026-12-30 · checked 2027-01-01 00:29 ET",
+      "freshness": "CME settlement 2026-12-30 · checked 2027-01-01 01:29 ET",
       "source": "CME Group 30-Day Fed Funds futures settlements; New York Fed EFFR; CME FedWatch methodology",
       "explanation": "Jan 27: Hike 85.0% · Hold 15.0% · Cut 0.0%. By Mar 17: target above current 96.0% · same 4.0% · below 0.0%. By Apr 28: target above current 97.5% · same 2.5% · below 0.0%. The nearest meeting is shown as hike/hold/cut; later meetings are aggregated versus today’s target range.",
       "currentImpact": "High",
@@ -290,7 +290,7 @@
       "latest": "Equity P/C 0.55 | 5D avg 0.57 | → stable | Index 1.15 | Total 0.95",
       "direction": "Balanced",
       "signal": "mixed",
-      "freshness": "Cboe daily · latest session 2026-12-31 · checked 2027-01-01 00:29 ET",
+      "freshness": "Cboe daily · latest session 2026-12-31 · checked 2027-01-01 01:29 ET",
       "source": "Cboe Daily Market Statistics — 5-session equity put/call trend; index/total context; not dealer gamma exposure",
       "explanation": "Equity P/C 0.55 | 5D avg 0.57 | → stable | Index 1.15 | Total 0.95. Equity put/call is compared with its 5-session baseline; Index and Total P/C add context because index puts often reflect institutional hedging. Positioning is balanced and neutral/mixed; this is not dealer gamma.  VXN/VIX are rising together (VXN 23.60 (+2.39%) | VIX 17.69 (+5.17%)), so options positioning and implied volatility together do not currently give the same strong directional signal.",
       "currentImpact": "Medium",
@@ -319,7 +319,7 @@
       "latest": "No active verified release impulse",
       "direction": "Balanced data mix",
       "signal": "mixed",
-      "freshness": "No active verified surprise · checked 2027-01-01 00:29 ET",
+      "freshness": "No active verified surprise · checked 2027-01-01 01:29 ET",
       "source": "NasDecode verified macro-surprise feed",
       "explanation": "No active verified release impulse. No active verified actual-versus-consensus releases remain in the impulse window, so the factor is neutral. Upcoming releases do not affect direction before publication. Current cross-check: 2Y 4.983% (+14.4 bp vs prev close) and 10Y 5.200% (+14.4 bp vs prev close).",
       "currentImpact": "Low",
@@ -378,52 +378,52 @@
     },
     {
       "factor": "Directional Setup · v3 shadow",
-      "latest": "Neutral / Other",
+      "latest": "Washout",
       "direction": "Shadow / prospective validation",
       "signal": "mixed",
-      "freshness": "Completed-session classifier · 2026-12-30",
+      "freshness": "Completed-session classifier · 2026-12-31",
       "source": "Frozen Directional Engine v3.0",
-      "explanation": "Frozen v3 finds no qualifying pullback, washout or continuation setup.",
+      "explanation": "Frozen v3 detects a washed-out semiconductor state. Historical/pseudo-OOS validation was strongest at T+1 to T+5; prospective validation is now running.",
       "currentImpact": "Shadow",
       "trend": "Validation only",
       "signalLabel": "🧪 Shadow",
       "scorecard": {
-        "value": "Neutral / Other",
+        "value": "Washout",
         "arrow": "",
         "change": "does not affect scores"
       },
       "directionalSetup": {
         "engineVersion": "directional-engine-v3.0",
         "specSha256": "cf7ede6ff6312720f2b31d0c9a557c484039bb533fa7e04c3a078cc5583157c3",
-        "setup": "neutral_other",
-        "date": "2026-12-30",
+        "setup": "washout_rebound",
+        "date": "2026-12-31",
         "inputs": {
-          "sox1": -1.4888356554141668,
-          "qqq1": -0.7543870049798507,
-          "sox5": -1.772649360462375,
-          "qqq5": 0.06575113196549687,
-          "sox10": 7.365957627699959,
-          "qqq10": 6.879159816768565,
-          "rs5": -1.8384004924278718,
-          "rs10": 0.4867978109313942,
+          "sox1": -1.5954518244695737,
+          "qqq1": -1.0617803861834196,
+          "sox5": -4.997772126092137,
+          "qqq5": -2.1764167380326604,
+          "sox10": -0.3202727577062525,
+          "qqq10": 3.6904873697060747,
+          "rs5": -2.8213553880594766,
+          "rs10": -4.010760127412327,
           "breadth": 0.0
         },
         "prospectiveStart": "2026-10-07",
         "holdoutT5SOXL": {
-          "n": 49,
-          "meanPct": -8.481,
-          "medianPct": -10.257,
-          "positivePct": 30.6
+          "n": 52,
+          "meanPct": 3.2,
+          "medianPct": -0.144,
+          "positivePct": 50.0
         },
-        "holdoutThrough": "2026-12-30",
+        "holdoutThrough": "2026-12-31",
         "nonOverlappingT5SOXL": {
-          "n": 17,
-          "meanPct": -5.938,
-          "medianPct": -12.356,
-          "positivePct": 29.4,
-          "drawdownObserved": 17,
-          "meanMaxDrawdownPct": -20.982,
-          "worstDrawdownPct": -50.3729
+          "n": 13,
+          "meanPct": -7.153,
+          "medianPct": -4.248,
+          "positivePct": 23.1,
+          "drawdownObserved": 13,
+          "meanMaxDrawdownPct": -22.5,
+          "worstDrawdownPct": -54.4267
         }
       }
     }
@@ -2804,7 +2804,7 @@
     "status": "inactive",
     "mode": null,
     "summary": "No persistent divergence between the macro impulse and live market response.",
-    "observedAt": "2027-01-01T00:32:54.989202-05:00",
+    "observedAt": "2027-01-01T01:32:45.997808-05:00",
     "candidateMode": null,
     "candidateSince": null,
     "persistenceMinutes": 0.0,
@@ -3298,7 +3298,7 @@
       "changePct": 0.0,
       "source": "CNBC quote service",
       "quoteTime": "12/31/26 EST",
-      "collectedAtET": "2027-01-01T00:29:10.974074-05:00",
+      "collectedAtET": "2027-01-01T01:29:10.637780-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     },
@@ -3308,7 +3308,7 @@
       "changePct": 0.0,
       "source": "CNBC quote service",
       "quoteTime": "12/31/26 EST",
-      "collectedAtET": "2027-01-01T00:29:10.974101-05:00",
+      "collectedAtET": "2027-01-01T01:29:10.637811-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     }
