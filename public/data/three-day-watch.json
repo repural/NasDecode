@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2027-01-01T18:28:00Z",
+  "updated": "2027-01-01T19:28:00Z",
   "horizon": [
     "2027-01-04",
     "2027-01-05",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2027-01-01",
-      "timeET": "13:28",
+      "timeET": "14:28",
       "bias": "Strong Negative — hawkish minutes and broad technology selling",
       "previousBias": "Strong Negative — hawkish minutes and broad technology selling",
-      "materialChange": true,
+      "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative unchanged; score -63 at 12:29 ET, unchanged. Reuters January 1 reports previously anticipated chip export controls expected to become law today without signature; implementation and retaliation risk increase, no US market response yet.",
+      "summary": "Strong Negative unchanged; repository score -63 at 2027-01-01 14:02 ET. Holiday cash markets closed; fresh reporting corroborates existing oil/rate pressure and chip-control risks. No independently confirmed new market response.",
       "bullish": [
         "Korean chip exports $74.45bn, +258.5% YoY; positive memory demand signal, nominal value includes pricing.",
         "Mixed mega-cap internals and potential yield/oil relief support a conditional rebound."
@@ -342,16 +342,24 @@
           "value": -63,
           "unit": "score /100",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2027-01-01 12:29 ET",
-          "quality": "Holiday model checkpoint; unchanged"
+          "sourceTime": "2027-01-01 14:02 ET",
+          "quality": "Holiday repository checkpoint; previous close, not live; breadth not independently verified"
         },
         {
           "metric": "Nasdaq-100 breadth",
           "value": 14.85148514851485,
           "unit": "percent advancing",
           "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2027-01-01 12:29 ET",
-          "quality": "Previous close 15/101; not independently verified"
+          "sourceTime": "2027-01-01 14:02 ET",
+          "quality": "Holiday repository checkpoint; previous close, not live; breadth not independently verified"
+        },
+        {
+          "metric": "VIX corroboration",
+          "value": 17.69,
+          "unit": "index points",
+          "source": "https://tormere.com/articles/after-market-digest-2026-12-31",
+          "sourceTime": "2026-12-31 16:00 ET",
+          "quality": "Secondary prior close; not live"
         }
       ],
       "conditions": {
@@ -387,9 +395,9 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2027-01-01T18:28:00Z",
-        "repositorySnapshotUpdated": "2027-01-01 12:29 ET",
-        "openWatchUpdated": "2027-01-01T17:16:58+00:00",
+        "assessmentTime": "2027-01-01T19:28:00Z",
+        "repositorySnapshotUpdated": "2027-01-01 14:02 ET",
+        "openWatchUpdated": "2027-01-01T18:54:11+00:00",
         "curatedEvents": [
           "2027-01-01-south-korea-record-chip-exports",
           "2026-12-31-us-refined-copper-tariff",
@@ -611,7 +619,7 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [],
-        "dataQuality": "Holiday: prior close observations only; VXN and Fed probability stale; breadth repository-only. Reuters legal report describes expected enactment, not independently confirmed effective law. Calendar BLS confirmed; other dates provisional.",
+        "dataQuality": "US holiday; all prices prior session, VXN underlying timestamp unknown, Fed probability stale, breadth repository-only. Secondary reports describe chip law as effective but primary legal confirmation unavailable; no market reaction. Calendar non-BLS items provisional.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
@@ -652,18 +660,20 @@
           "https://optionmind.cloud/options/QQQ/",
           "https://frontierpicks.com/macro/",
           "https://www.investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
-          "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+          "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "https://tormere.com/articles/after-market-digest-2026-12-31",
+          "https://www.financialexpress.com/world-news/how-the-new-us-chip-law-could-hit-china-nvidia-and-global-trade/4424006/"
         ],
         "newCuratedEvents": []
       },
       "editorial": {
-        "marketOverview": "US cash markets are closed January 1. Reuters confirms a fourth consecutive decline on December 31, Nasdaq down 0.96%. AP reports Brent $90.33 and market yields 4.99% and 5.21% for 2Y and 10Y. These are prior-session observations, not live prices.",
-        "whatChanged": "Score remains -63 at 12:29 ET, breadth unchanged at 15/101 advancing. Open Watch new IDs: 0. Reuters January 1 reports previously anticipated US chip controls expected to become law today without presidential signature. This is an implementation milestone, not a wholly new policy or observed cash-market reaction.",
+        "marketOverview": "January 1 holiday leaves December 31 as the latest cash session. Reuters confirms Nasdaq fell 0.96% on the fourth consecutive down day; AP reports Brent $90.33 and market yields 4.99% and 5.21%. Secondary closing digest corroborates WTI $80.87 and VIX 17.69. Thin year-end participation may exaggerate moves.",
+        "whatChanged": "Repository score -63 at 2027-01-01 14:02 ET; previous-close breadth remains 15/101. New curated IDs: 0. Secondary coverage describes chip restrictions as law, while Reuters reports conditional enactment; official confirmation remains unavailable. No new cash session or independently confirmed major catalyst.",
         "marketInterpretation": "SOX lost 1.60% versus QQQ 1.06%, a 0.54 percentage-point lag. Repository market yields 4.983% and 5.200% imply a positive 21.7 bp curve. The oil shock and hawkish policy expectations weigh on valuations; VIX 17.69 is not panic territory but VXN 23.6 is stale. Weak breadth suggests a broad rather than isolated decline.",
         "threeDayPath": "Monday reopening and manufacturing PMI test whether semiconductor demand news can overcome rate pressure. Tuesday JOLTS at 10 ET is confirmed by BLS; ISM manufacturing and Penguin Solutions earnings are provisional. Wednesday ADP, services PMI and Fed speakers are tentative; Friday payrolls sit outside the horizon but may influence positioning. Monday also tests whether export-control implementation offsets the Korean demand signal.",
         "bullCase": "Record Korean nominal chip exports support memory demand visibility, although pricing contributes and no US equity response is confirmed. A retreat in oil and yields could permit a relief rally after four declining sessions. Sustained SOX leadership and broader participation would make that rebound more credible.",
         "bearCase": "The prior close had only 15 of 101 Nasdaq-100 constituents advancing, alongside chip underperformance and elevated yields. Further oil supply risk or hawkish data could sustain discount-rate pressure. Copper tariffs may raise infrastructure costs; the specific technology impact is not isolated. The expected enactment adds compliance and China retaliation risk for advanced chips and equipment, including Nvidia, AMD, Broadcom and ASML; the magnitude is uncertain.",
-        "watchNext": "Watch Sunday futures, Monday breadth and relative SOX performance. Sustained 10Y below 5.05%, advancing breadth above 50% and renewed chip leadership would challenge the negative bias. Verify provisional calendar times and distinguish actual cash moves from holiday model changes. Verify actual enactment and Chinese response before attributing any Monday move to the legislation."
+        "watchNext": "Watch Sunday futures, Monday breadth and relative SOX performance. Sustained 10Y below 5.05%, advancing breadth above 50% and renewed chip leadership would challenge the negative bias. Verify provisional calendar times and distinguish actual cash moves from holiday model changes. Verify actual enactment and Chinese response before attributing any Monday move to the legislation. Tesla deliveries are expected Monday according to IBD; issuer timing remains unverified."
       }
     }
   ]
