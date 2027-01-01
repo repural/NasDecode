@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2027-01-01T09:28:00Z",
+  "updated": "2027-01-01T10:28:04Z",
   "horizon": [
     "2027-01-04",
     "2027-01-05",
@@ -16,13 +16,13 @@
   "entries": [
     {
       "date": "2027-01-01",
-      "timeET": "04:28",
+      "timeET": "05:28",
       "bias": "Strong Negative — hawkish minutes and broad technology selling",
       "previousBias": "Strong Negative — hawkish minutes and broad technology selling",
       "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative unchanged, score -57. No new curated catalyst or US cash reaction on holiday; prior oil and rate pressure corroborated.",
+      "summary": "Strong Negative unchanged; score -57 at 04:28 ET. Holiday, no new US cash reaction. Reuters corroborates prior oil settlements and year-end selling.",
       "bullish": [
         "Korean chip exports $74.45bn, +258.5% YoY; positive memory demand signal, nominal value includes pricing.",
         "Mixed mega-cap internals and potential yield/oil relief support a conditional rebound."
@@ -201,14 +201,6 @@
           "quality": "Rounded reported market yield; carried forward on US holiday"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": -57,
-          "unit": "score /100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2027-01-01 02:28 ET",
-          "quality": "Dashboard revision, not new trading"
-        },
-        {
           "metric": "VXN",
           "value": 23.6,
           "unit": "index points",
@@ -273,20 +265,36 @@
           "quality": "Reuters prior session; not NDX closing breadth"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": -57,
-          "unit": "score /100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2027-01-01 03:29 ET",
-          "quality": "Dashboard revision only"
-        },
-        {
           "metric": "SOX",
           "value": -1.6,
           "unit": "percent change",
           "source": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-31/",
           "sourceTime": "2026-12-31 close",
           "quality": "Secondary corroboration; prior session"
+        },
+        {
+          "metric": "Nasdaq Score",
+          "value": -57,
+          "unit": "score /100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2027-01-01 04:28 ET",
+          "quality": "Repository checkpoint; no new cash trading"
+        },
+        {
+          "metric": "Brent settlement corroboration",
+          "value": 90.33,
+          "unit": "USD/barrel",
+          "source": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc",
+          "sourceTime": "2026-12-31 settlement; Reuters republished Jan 1",
+          "quality": "Actual prior settlement"
+        },
+        {
+          "metric": "WTI settlement corroboration",
+          "value": 80.87,
+          "unit": "USD/barrel",
+          "source": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc",
+          "sourceTime": "2026-12-31 settlement; Reuters republished Jan 1",
+          "quality": "Actual prior settlement"
         }
       ],
       "conditions": {
@@ -342,8 +350,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2027-01-01T09:28:00Z",
-        "repositorySnapshotUpdated": "2027-01-01 03:29 ET",
+        "assessmentTime": "2027-01-01T10:28:04Z",
+        "repositorySnapshotUpdated": "2027-01-01 04:28 ET",
         "openWatchUpdated": "2027-01-01T08:27:01Z",
         "curatedEvents": [
           "2027-01-01-south-korea-record-chip-exports",
@@ -566,7 +574,7 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [],
-        "dataQuality": "Holiday; prior quotes carried forward. VXN underlying timestamp unknown; exact NDX breadth and live Fed odds missing. Reuters intraday exchange breadth not NDX close. Treasury yields in percent and curve in bp. BLS JOLTS confirmed; other calendar dates provisional.",
+        "dataQuality": "Holiday; prior observations retain original timestamps. VXN timestamp, exact NDX breadth and live Fed odds unavailable. Reuters corroborates prior oil settlements. Yields in percent, curve in bp. BLS confirmed; other calendar dates provisional.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
@@ -591,18 +599,21 @@
           "https://en.yna.co.kr/view/AEN20270101001400320",
           "https://www.koreatimes.co.kr/amp/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
           "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-31/",
-          "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-meta-spacex-amazon-tesla-buy-points-2027/"
+          "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-meta-spacex-amazon-tesla-buy-points-2027/",
+          "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc",
+          "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+          "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?display=b2b"
         ],
         "newCuratedEvents": []
       },
       "editorial": {
-        "marketOverview": "US equities are closed January 1. Nasdaq fell 0.96% to 24,493.17 December 31, its fourth consecutive loss, amid energy and rate pressure. Next sessions January 4–6.",
-        "whatChanged": "Dashboard remains -57 at 03:29 ET, negative chips and breadth, mixed mega-caps. No new curated Open Watch event. Reuters corroborates prior intraday exchange breadth of three decliners per advancer; no new US cash session.",
-        "marketInterpretation": "Korean export growth supports memory and AI demand, but nominal values include price effects. Prior SOX lag of 0.54 percentage points and elevated discount rates dominate near-term risk. WSJ 5.208% 10Y and rounded 4.99% 2Y imply 21.8 bp. Brent $90.33 and WTI $80.87 are prior settlements. Secondary closing digest corroborates SOX -1.60%; reported par yields 4.98% and 5.21% imply +23 bp. No new holiday quote inferred.",
-        "threeDayPath": "Monday reopening and manufacturing PMI test whether demand news offsets selling. Tuesday JOLTS 10 ET confirmed; ISM and Penguin Solutions earnings provisional. Wednesday ADP, services PMI and Fed speakers tentative. Friday payrolls outside horizon may shape positioning. Tesla deliveries expected Monday per IBD, issuer timing unconfirmed.",
-        "bullCase": "Memory and equipment could lead a relief rally if Korean export strength translates into buying and yields and oil retreat. Broad participation and SOX leadership would distinguish durable recovery from short covering.",
-        "bearCase": "Energy inflation and hawkish policy may overwhelm chip demand. Negative breadth and chip leadership leave QQQ vulnerable to renewed lows; export controls and copper costs remain risks. No holiday equity reaction is claimed.",
-        "watchNext": "Monitor Monday MU and SOX relative performance, QQQ breadth, oil, VXN and yields. Sustained 10Y below 5.05%, breadth above 50% and renewed chip leadership challenge the negative bias. Confirm provisional calendar and export-control enactment."
+        "marketOverview": "US equities and bonds are closed January 1. Reuters confirms Nasdaq fell 0.96% December 31, its fourth consecutive loss, amid oil and rate pressure. Next sessions January 4–6.",
+        "whatChanged": "Repository score remains -57 at 04:28 ET; chips and breadth negative, mega-caps mixed. New curated IDs: none. Reuters confirms Thursday Brent $90.33 (+7.1%) and WTI $80.87 (+5.9%); these are not Friday trades. China equipment dependency investigation adds context to existing export-control risk, not a new enactment.",
+        "marketInterpretation": "Korean nominal export growth supports memory demand but does not establish unit growth. Prior SOX lag of 0.54 percentage points and elevated discount rates dominate. Reported 4.983% two-year and 5.200% ten-year imply +21.7 bp. VXN 23.60 underlying timestamp unknown; VIX 17.69 prior close. Chinese dependence on imported equipment adds conditional service and capacity risk.",
+        "threeDayPath": "Monday reopening and manufacturing PMI test chip leadership. Tuesday JOLTS at 10 ET confirmed by BLS; ISM and Penguin Solutions earnings provisional. Wednesday ADP and services PMI tentative. Friday payrolls outside horizon may influence positioning.",
+        "bullCase": "Oil and yield relief could allow memory and equipment shares to lead a rebound after four declining sessions. Broad participation would distinguish sustained recovery from short covering.",
+        "bearCase": "Energy inflation and hawkish policy may overwhelm positive chip fundamentals. Export restrictions and copper input costs compound risk; weak breadth and chip leadership leave QQQ vulnerable to renewed lows.",
+        "watchNext": "Monitor Monday SOX relative strength, MU, QQQ breadth, VXN and oil. Sustained 10Y below 5.05%, breadth above 50% and renewed chip leadership challenge negative bias. Verify provisional calendar and export-control implementation."
       }
     }
   ]
