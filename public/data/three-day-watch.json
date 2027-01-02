@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "three-day-watch-history",
-  "updated": "2027-01-02T04:28:00Z",
+  "updated": "2027-01-02T05:28:00Z",
   "horizon": [
     "2027-01-04",
     "2027-01-05",
@@ -15,14 +15,14 @@
   },
   "entries": [
     {
-      "date": "2027-01-01",
-      "timeET": "23:28",
+      "date": "2027-01-02",
+      "timeET": "00:28",
       "bias": "Strong Negative — renewed Iran conflict, elevated yields and weak technology breadth",
       "previousBias": "Strong Negative — renewed Iran conflict, elevated yields and weak technology breadth",
-      "materialChange": true,
+      "materialChange": false,
       "confidence": "Moderate",
       "eventRisk": "High",
-      "summary": "Strong Negative retained. Offshore crude perpetuals and bitcoin show initial risk-off response to renewed Iran conflict; regulated futures and US equities remain closed. Repository score -59 is a carried-forward checkpoint.",
+      "summary": "Strong Negative retained; Reuters corroborates weekend oil pressure via IG near +8%, not regulated futures. Repository score -57 versus -59, without new cash trading.",
       "bullish": [
         "Korean chip exports $74.45bn, +258.5% YoY; positive memory demand signal, nominal value includes pricing.",
         "Mixed mega-cap internals and potential yield/oil relief support a conditional rebound."
@@ -32,7 +32,8 @@
         "Elevated oil, yields and hawkish Fed pricing remain valuation headwinds.",
         "Reuters January 1: advanced chip and equipment controls expected to become law today; potential China retaliation and compliance costs, not a confirmed post-holiday market reaction.",
         "Reuters reports renewed US-Israel strikes on Iran January 1; potential energy supply disruption and higher inflation risk; market response pending.",
-        "Offshore oil perpetuals rose over 6% to approximately $85 and bitcoin fell over 4%; initial cross-asset risk-off confirmation, not a regulated futures or equity response."
+        "Offshore oil perpetuals rose over 6% to approximately $85 and bitcoin fell over 4%; initial cross-asset risk-off confirmation, not a regulated futures or equity response.",
+        "Independent Reuters report of weekend IG oil strength corroborates existing energy risk."
       ],
       "observations": [
         {
@@ -372,14 +373,6 @@
           "quality": "Secondary proxy, not Nasdaq breadth"
         },
         {
-          "metric": "Nasdaq Score",
-          "value": -59,
-          "unit": "score /100",
-          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
-          "sourceTime": "2027-01-01 19:34 ET",
-          "quality": "Repository checkpoint; not live cash trading"
-        },
-        {
           "metric": "Offshore crude perpetual",
           "value": 85,
           "unit": "USD/barrel",
@@ -394,6 +387,22 @@
           "source": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
           "sourceTime": "January 1 evening ET report; exact quote time unavailable",
           "quality": "Reported actual crypto trade, down over 4%; not Nasdaq confirmation"
+        },
+        {
+          "metric": "Nasdaq Score",
+          "value": -57,
+          "unit": "score /100",
+          "source": "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
+          "sourceTime": "2027-01-01 23:29 ET",
+          "quality": "Holiday checkpoint, not live cash trading"
+        },
+        {
+          "metric": "IG weekend WTI indication",
+          "value": 8,
+          "unit": "approximate percent change",
+          "source": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "sourceTime": "Jan 1 23:37 ET Reuters report",
+          "quality": "Nearly 8%; brokerage indication, not regulated futures or comparable with offshore perpetual quote"
         }
       ],
       "conditions": {
@@ -429,8 +438,8 @@
         }
       ],
       "provenance": {
-        "assessmentTime": "2027-01-02T04:28:00Z",
-        "repositorySnapshotUpdated": "2027-01-01 19:34 ET",
+        "assessmentTime": "2027-01-02T05:28:00Z",
+        "repositorySnapshotUpdated": "2027-01-01 23:29 ET",
         "openWatchUpdated": "2027-01-02T00:58:40+00:00",
         "curatedEvents": [
           "2027-01-01-south-korea-record-chip-exports",
@@ -653,7 +662,7 @@
           "2026-09-30-us-pce-softer-than-expected"
         ],
         "newEvents": [],
-        "dataQuality": "December 31 cash and regulated futures observations carried forward; VXN and Fed probabilities stale, breadth repository-only. Offshore oil and crypto quotes approximate and venue-specific. No fresh regulated futures or cash response. Calendar outside BLS provisional.",
+        "dataQuality": "December 31 cash and regulated futures carried forward; VXN and Fed probabilities stale, breadth repository-only. Weekend oil quotes venue-specific. Yields in percent, curve 21.7 bp. Non-BLS calendar provisional.",
         "sources": [
           "https://github.com/repural/NasDecode/blob/main/public/data/premarket.json",
           "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
@@ -706,18 +715,20 @@
           "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
           "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
           "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a",
-          "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+          "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/",
+          "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
         ],
         "newCuratedEvents": []
       },
       "editorial": {
-        "marketOverview": "The final 2026 session saw Nasdaq fall 0.96%, QQQ 1.06% and SOX 1.60%. The holiday prevents a new cash-market assessment. Reuters confirms broad selling and oil-driven yield pressure; the repository score is -59.",
-        "whatChanged": "Compared with the latest persisted assessment, MarketWatch now reports offshore crude perpetuals rising over 6% to roughly $85 and bitcoin falling over 4% to $46,684 following the renewed conflict. AP reports regional retaliation. This is partial cross-asset confirmation, not a fresh Nasdaq or regulated oil futures print. Curated Open Watch changes: none.",
-        "marketInterpretation": "The prior SOX lag of 0.54 percentage points and repository breadth of 14.9% advancing indicate fragile participation. The 2Y 4.983% and 10Y 5.200% imply 21.7 basis points, without additional scaling. VIX 17.69 is prior close and VXN 23.6 and Fed pricing remain stale. Offshore oil strength raises inflation risk but safe-haven Treasury buying could offset it.",
-        "threeDayPath": "Monday January 4 is the first cash-session test after Sunday futures reopening. Tuesday JOLTS and provisional ISM manufacturing will test the rate narrative, alongside provisional Penguin Solutions earnings. Wednesday ADP provides a labor signal; ISM services is reported for Thursday outside the horizon. Payrolls Friday remain a major subsequent risk.",
-        "bullCase": "Record Korean chip export revenue supports AI memory demand, though nominal revenue includes pricing. A contained conflict, falling regulated oil prices and yield relief could trigger a broad rebound from four declining sessions.",
-        "bearCase": "Regional escalation and early offshore oil and crypto moves increase gap risk. Sustained energy inflation could reinforce hawkish Fed pricing while weak semiconductor leadership and breadth amplify selling. Actual Nasdaq confirmation must await reopening.",
-        "watchNext": "Check regulated oil and Nasdaq futures Sunday, then Monday breadth and SOX relative strength. Sustained 10Y below 5.05%, advancing breadth above 50%, easing oil and renewed chip leadership would challenge the negative bias. Verify provisional calendar items and live Fed pricing."
+        "marketOverview": "Holiday closure leaves December 31 as the latest cash session. QQQ fell 1.06%, SOX 1.60%, Nasdaq 0.96%; repository score is -57 with only 15 of 101 Nasdaq-100 constituents advancing. Elevated rates and oil remain headwinds.",
+        "whatChanged": "Reuters reports IG weekend crude indication nearly 8% higher, independently corroborating prior offshore oil strength. Different venues prevent interpreting this as a further two-point increase. Repository score improved two points without new cash trading. New curated IDs: none.",
+        "marketInterpretation": "SOX lagged QQQ by 0.54 percentage points. Market yields 4.983% and 5.200% imply 21.7 bp, without further scaling. VIX 17.69 is prior close; VXN and Fed probabilities stale. Oil inflation risk may raise yields, although safe-haven buying could offset this.",
+        "threeDayPath": "Monday reopening tests weekend risk, alongside manufacturing PMI and expected Tesla deliveries. Tuesday JOLTS at 10 ET and provisional ISM manufacturing and Penguin Solutions earnings test the outlook. Wednesday ADP and services PMI precede Thursday ISM services and Friday payrolls.",
+        "bullCase": "Korean chip export revenue and equipment investment support AI demand. Containment of conflict and easing oil and yields could allow a broad rebound from weak positioning.",
+        "bearCase": "Weekend oil strength and renewed conflict compound high yields, weak breadth and chip underperformance. Sustained supply disruption could worsen inflation and valuations; actual Nasdaq reaction awaits reopening.",
+        "watchNext": "Check regulated oil and Nasdaq futures Sunday, then Monday SOX leadership and breadth. Sustained 10Y below 5.05%, breadth above 50% and easing oil would challenge the bias. Verify live Fed pricing and provisional earnings dates."
       }
     }
   ]
