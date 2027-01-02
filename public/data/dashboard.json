@@ -1,5 +1,5 @@
 {
-  "updatedET": "Jan 01, 2027 · 23:29 ET",
+  "updatedET": "Jan 02, 2027 · 00:29 ET",
   "nextUpdateET": "09:30 / 10:30 ET on trading weekdays",
   "groups": [
     {
@@ -45,7 +45,7 @@
       "latest": "Brent $90.33 (+0.00%) | WTI $80.64 (+5.61%)",
       "direction": "Rising",
       "signal": "negative",
-      "freshness": "Brent: CNBC intraday · 2027-01-01T06:00:00.000+0100 | WTI: CNBC previous close · 2026-12-31",
+      "freshness": "Brent: CNBC previous close · 2027-01-01 | WTI: CNBC previous close · 2027-01-01",
       "source": "CNBC futures quotes",
       "explanation": "Brent $90.33 (+0.00%) | WTI $80.64 (+5.61%). Oil is rising. Large energy moves can alter inflation expectations and therefore Treasury yields/Fed expectations. Current implication: a headwind. The 10Y yield is 5.200% (+14.4 bp vs prev close); oil matters for Nasdaq mainly through inflation expectations and the rate path.",
       "currentImpact": "Very High",
@@ -142,7 +142,7 @@
       "latest": "Jan 27: Hike 90% / Hold 10% / Cut 0% · Mar 17: Above current 98% / Same 2% / Below 0% · Apr 28: Above current 99% / Same 1% / Below 0%",
       "direction": "Hawkish / hikes priced",
       "signal": "negative",
-      "freshness": "CME settlement 2026-12-31 · checked 2027-01-01 23:29 ET",
+      "freshness": "CME settlement 2026-12-31 · checked 2027-01-02 00:29 ET",
       "source": "CME Group 30-Day Fed Funds futures settlements; New York Fed EFFR; CME FedWatch methodology",
       "explanation": "Jan 27: Hike 89.6% · Hold 10.4% · Cut 0.0%. By Mar 17: target above current 98.0% · same 2.0% · below 0.0%. By Apr 28: target above current 98.9% · same 1.0% · below 0.0%. The nearest meeting is shown as hike/hold/cut; later meetings are aggregated versus today’s target range.",
       "currentImpact": "High",
@@ -201,11 +201,11 @@
           }
         }
       ],
-      "debug": "Trade date: 2026-12-31 · Current target: 4.00%-4.25% · EFFR: 4.14 · Engine: cme-fedwatch 0.2.1 · Policy score: -69.3 · Repricing score: -13.9",
+      "debug": "Trade date: 2026-12-31 · Current target: 4.00%-4.25% · EFFR: 4.14 · Engine: cme-fedwatch 0.2.1 · Policy score: -65.2 · Repricing score: +0.0",
       "fedLevelScore": -93.1,
-      "fedRepricingScore": -13.9,
-      "fedPolicyScore": -69.3,
-      "fedPreviousLevelScore": -89.6
+      "fedRepricingScore": 0.0,
+      "fedPolicyScore": -65.2,
+      "fedPreviousLevelScore": -93.1
     },
     {
       "factor": "Earnings AVWAP leadership",
@@ -255,7 +255,7 @@
       "latest": "Equity P/C 0.55 | 5D avg 0.57 | → stable | Index 1.15 | Total 0.95",
       "direction": "Balanced",
       "signal": "mixed",
-      "freshness": "Cboe daily · latest session 2026-12-31 · checked 2027-01-01 23:29 ET",
+      "freshness": "Cboe daily · latest session 2026-12-31 · checked 2027-01-02 00:29 ET",
       "source": "Cboe Daily Market Statistics — 5-session equity put/call trend; index/total context; not dealer gamma exposure",
       "explanation": "Equity P/C 0.55 | 5D avg 0.57 | → stable | Index 1.15 | Total 0.95. Equity put/call is compared with its 5-session baseline; Index and Total P/C add context because index puts often reflect institutional hedging. Positioning is balanced and neutral/mixed; this is not dealer gamma.  VXN/VIX are mixed / flat (VXN 23.60 (+2.39%) | VIX 17.69 (+0.00%)), so options positioning and implied volatility together do not currently give the same strong directional signal.",
       "currentImpact": "Medium",
@@ -319,7 +319,7 @@
       "latest": "No active verified release impulse",
       "direction": "Balanced data mix",
       "signal": "mixed",
-      "freshness": "No active verified surprise · checked 2027-01-01 23:29 ET",
+      "freshness": "No active verified surprise · checked 2027-01-02 00:29 ET",
       "source": "NasDecode verified macro-surprise feed",
       "explanation": "No active verified release impulse. No active verified actual-versus-consensus releases remain in the impulse window, so the factor is neutral. Upcoming releases do not affect direction before publication. Current cross-check: 2Y 4.983% (+14.4 bp vs prev close) and 10Y 5.200% (+14.4 bp vs prev close).",
       "currentImpact": "Low",
@@ -514,9 +514,9 @@
           }
         }
       ],
-      "policyScore": -69.3,
+      "policyScore": -65.2,
       "levelScore": -93.1,
-      "repricingScore": -13.9
+      "repricingScore": 0.0
     },
     "cnbcFreshness": {
       ".IXIC": {
@@ -709,8 +709,8 @@
         "provider": "CNBC Quote Cache"
       },
       "@CL.1": {
-        "timestamp": "12/31/26 EST",
-        "observationDate": "2026-12-31",
+        "timestamp": "01/01/27 EST",
+        "observationDate": "2027-01-01",
         "dataState": "previous_close",
         "realTime": false,
         "marketStatus": "REG_MKT",
@@ -718,9 +718,9 @@
         "provider": "CNBC Quote Cache"
       },
       "@LCO.1": {
-        "timestamp": "6:00 AM BST",
+        "timestamp": "01/01/27 BST",
         "observationDate": "2027-01-01",
-        "dataState": "delayed_or_unspecified",
+        "dataState": "previous_close",
         "realTime": false,
         "marketStatus": "REG_MKT",
         "quoteSource": "Exchange",
@@ -778,7 +778,7 @@
       "qqqRsi14": 48.9,
       "qqqDistanceFrom20dHighPct": -2.69,
       "soxxMa20DistancePct": -1.94,
-      "soxxRsi14": 45.1,
+      "soxxRsi14": 45.2,
       "soxxDistanceFrom20dHighPct": -8.81
     },
     "intradayGivebackPp": 0.0,
@@ -798,7 +798,7 @@
       "return5d": -2.1764167380326604,
       "ma20Distance": 0.529,
       "ma50Distance": -0.98,
-      "rsi14": 48.88777299884195,
+      "rsi14": 48.94113750080897,
       "rsi14Source": "Massive native RSI API",
       "atr14": 14.357112497121241,
       "atr14Pct": 2.1670459000666003,
@@ -831,7 +831,7 @@
       "return5d": -5.212044994061349,
       "ma20Distance": -1.936,
       "ma50Distance": -5.919,
-      "rsi14": 45.145669607267486,
+      "rsi14": 45.18933448378593,
       "rsi14Source": "Massive native RSI API",
       "atr14": 6.605733656272905,
       "atr14Pct": 4.8689715163801175,
@@ -864,7 +864,7 @@
       "return5d": -15.855181023720332,
       "ma20Distance": -9.714408187322498,
       "ma50Distance": -34.83616225602233,
-      "rsi14": 40.93356506152085,
+      "rsi14": 41.04030932950845,
       "rsi14Source": "Massive native RSI API",
       "atr14": 6.051182332586531,
       "atr14Pct": 17.956030660494154,
@@ -952,7 +952,7 @@
       "Directional edge": 0,
       "Entry quality": 96,
       "Recovery confirmation": 21,
-      "Macro timing": 11,
+      "Macro timing": 12,
       "Catalyst asymmetry": 50
     },
     "entryQualityComponents": {
@@ -980,9 +980,9 @@
     ],
     "weakestDrivers": [
       "Directional edge 0",
-      "Macro timing 11"
+      "Macro timing 12"
     ],
-    "explanation": "Long-entry quality is wait for confirmation (44/100; Wait for confirmation). Raw weighted score 45/100. Strongest inputs: Entry quality 96, Catalyst asymmetry 50. Weakest: Directional edge 0, Macro timing 11. Active gate: Weak direction + weak recovery caps opportunity at 44.",
+    "explanation": "Long-entry quality is wait for confirmation (44/100; Wait for confirmation). Raw weighted score 45/100. Strongest inputs: Entry quality 96, Catalyst asymmetry 50. Weakest: Directional edge 0, Macro timing 12. Active gate: Weak direction + weak recovery caps opportunity at 44.",
     "note": "This is an entry-quality score, not a forecast of the next session return. Strong internals can support the trend without making an extended price a good new entry."
   },
   "schemaVersion": 2,
@@ -1033,7 +1033,7 @@
         {
           "factor": "Fed expectations",
           "bucket": "Rates / Macro",
-          "strength": -0.693,
+          "strength": -0.652,
           "effectiveWeight": 3.75,
           "freshnessWeight": 1.0,
           "regimeMultiplier": 1.25
@@ -1114,12 +1114,12 @@
       "buckets": [
         {
           "bucket": "Rates / Macro",
-          "strength": -0.858,
+          "strength": -0.85,
           "weight": 9.0,
           "uncappedWeight": 18.5,
           "cap": 9.0,
-          "rawStrength": -0.858,
-          "effectiveStrength": -0.858,
+          "rawStrength": -0.85,
+          "effectiveStrength": -0.85,
           "marketResponseAttenuationPct": 0.0
         },
         {
@@ -1163,26 +1163,7 @@
     },
     "effectiveScore": -57.0
   },
-  "marketAnalysis": {
-    "version": 2,
-    "asOfET": "2027-01-01 23:29 ET",
-    "score": -57.0,
-    "preMarketScore": -58.0,
-    "openScore": -63.0,
-    "qqqChangePct": -1.06,
-    "paragraphs": [
-      "QQQ is -1.06% versus the prior close. The Nasdaq Score is -57/100 (Strong Negative). Score path: pre-market -58 → now -57; open -63 → now -57 (improved 6 points).",
-      "The main live drivers are Rates are a headwind: the 10Y is 5.200%, +0.0 bp since the opening snapshot. The 2Y rate signal is a headwind: 4.983% (+14.4 bp vs prev close). Breadth are a headwind: Previous close · Nasdaq-100 breadth: 15/101 advancing (15%) · 86 declining · 0 flat.",
-      "QQQ and its internal leadership are diverging, so the index move has weaker confirmation (semiconductors mixed, mega-caps mixed, breadth negative).",
-      "What would change the view: improvement would require a sustained 10Y move back below roughly 5.05%, semiconductors regaining leadership versus QQQ, broader participation. Deterioration would be reinforced by the 10Y remaining above 5.05% or extending higher."
-    ],
-    "confirmation": "QQQ and its internal leadership are diverging, so the index move has weaker confirmation",
-    "catalysts": [],
-    "baseline": {
-      "preMarketAvailable": true,
-      "openAvailable": true
-    }
-  },
+  "marketAnalysis": null,
   "confirmationLayer": {
     "internalConfirmation": {
       "score": 6,
@@ -1211,7 +1192,7 @@
         "directionalScoreUnchanged": true
       },
       "broadLeadershipTrigger": false,
-      "accelerationFromOpenPoints": 0,
+      "accelerationFromOpenPoints": null,
       "relativeStrengthPp": {
         "soxVsNasdaqPp": -0.64,
         "soxxVsNasdaqPp": -0.6,
@@ -1235,12 +1216,12 @@
       "observationDate": "2026-12-31"
     },
     "macroConstraint": {
-      "ratesMacroBucketStrength": -0.858,
-      "effectiveRatesMacroBucketStrength": -0.858,
+      "ratesMacroBucketStrength": -0.85,
+      "effectiveRatesMacroBucketStrength": -0.85,
       "marketResponseAttenuationPct": 0.0
     },
     "directionalScoreUnchanged": true,
-    "checkpoint": "afterhours",
+    "checkpoint": "intraday",
     "marketResponseApplied": false
   },
   "catalystMomentum": {
@@ -1252,8 +1233,8 @@
   },
   "upcomingEarnings": {
     "windowDays": 28,
-    "asOfDate": "2027-01-01",
-    "windowEnd": "2027-01-29",
+    "asOfDate": "2027-01-02",
+    "windowEnd": "2027-01-30",
     "events": []
   },
   "macroSurprises": [
@@ -2818,7 +2799,7 @@
     "status": "inactive",
     "mode": null,
     "summary": "No persistent divergence between the macro impulse and live market response.",
-    "observedAt": "2027-01-01T23:32:49.796125-05:00",
+    "observedAt": "2027-01-02T00:32:39.019819-05:00",
     "candidateMode": null,
     "candidateSince": null,
     "persistenceMinutes": 0.0,
@@ -2827,8 +2808,8 @@
     "positiveResponseScore": 7,
     "negativeResponseScore": 60,
     "attenuationPct": 0.0,
-    "rawRatesMacroStrength": -0.858,
-    "effectiveRatesMacroStrength": -0.858,
+    "rawRatesMacroStrength": -0.85,
+    "effectiveRatesMacroStrength": -0.85,
     "rawNasdaqScore": -57,
     "effectiveNasdaqScore": -57,
     "components": {},
@@ -2850,7 +2831,7 @@
       "SOXL entry quality": 28,
       "Market confirmation": 14,
       "Volatility / leverage risk": 47,
-      "Rates / macro": 19,
+      "Rates / macro": 20,
       "Catalyst asymmetry": 50
     },
     "semiconductorTrend": {
@@ -2876,7 +2857,7 @@
         "components": {
           "SOXX vs 20DMA": 40,
           "SOXX 5D momentum": 0,
-          "SOXX RSI14 trend": 35,
+          "SOXX RSI14 trend": 36,
           "SOXX ADX/DMI trend strength": 50
         },
         "weights": {
@@ -2888,7 +2869,7 @@
         "context": {
           "ma20DistancePct": -1.94,
           "return5dPct": -5.21,
-          "rsi14": 45.1,
+          "rsi14": 45.2,
           "adx14": 13.7,
           "plusDI14": 21.2,
           "minusDI14": 26.4
@@ -2902,7 +2883,7 @@
     "intradayGivebackPp": null,
     "indicatorSnapshot": {
       "RSI14": {
-        "value": 40.9,
+        "value": 41.0,
         "meaning": "Weak Momentum",
         "entryScore": 43,
         "role": "SOXL entry-quality momentum / overheating input"
@@ -2980,7 +2961,7 @@
     "technicalContext": {
       "ma20DistancePct": -9.71,
       "return5dPct": -15.86,
-      "rsi14": 40.9,
+      "rsi14": 41.0,
       "distanceFrom20dHighPct": -29.23
     },
     "strongestDrivers": [
@@ -2989,9 +2970,9 @@
     ],
     "weakestDrivers": [
       "Market confirmation 14",
-      "Rates / macro 19"
+      "Rates / macro 20"
     ],
-    "explanation": "SOXL tactical entry quality is poor entry (28/100) for a 1–5 session horizon. Raw score 28; extension/overheating penalty 0.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Catalyst asymmetry 50, Volatility / leverage risk 47. Weakest: Market confirmation 14, Rates / macro 19.",
+    "explanation": "SOXL tactical entry quality is poor entry (28/100) for a 1–5 session horizon. Raw score 28; extension/overheating penalty 0.0. Active gates: Weak semiconductor trend caps score at 45; Broad semiconductor underperformance caps score at 50. Strongest inputs: Catalyst asymmetry 50, Volatility / leverage risk 47. Weakest: Market confirmation 14, Rates / macro 20.",
     "note": "Experimental tactical score for a daily 3x leveraged ETF. It measures entry quality, not expected return or position size."
   },
   "avwapStrategyCards": {
@@ -3312,7 +3293,7 @@
       "changePct": -0.957,
       "source": "CNBC quote service",
       "quoteTime": "12/31/26 EST",
-      "collectedAtET": "2027-01-01T23:29:15.991062-05:00",
+      "collectedAtET": "2027-01-02T00:29:07.251293-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     },
@@ -3322,7 +3303,7 @@
       "changePct": -0.898,
       "source": "CNBC quote service",
       "quoteTime": "12/31/26 EST",
-      "collectedAtET": "2027-01-01T23:29:15.991095-05:00",
+      "collectedAtET": "2027-01-02T00:29:07.251322-05:00",
       "status": "available",
       "realtimeGuaranteed": false
     }
